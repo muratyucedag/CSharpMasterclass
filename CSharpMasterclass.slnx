@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Module01_WindowsFormsFundamentals/Module01_WindowsFormsFundamentals.csproj" Id="4b6def85-9c4a-413e-b48b-acb08cddbec8" />
+  <Project Path="Module02_Variables/Module02_Variables.csproj" Id="cfe3e6d3-0156-423b-8285-ae154e3cd3d3" />
+  <Project Path="Module03_DecisionStructures/Module03_DecisionStructures.csproj" Id="45590e00-6b5c-471b-bce8-dedd11b9dc4e" />
+</Solution>

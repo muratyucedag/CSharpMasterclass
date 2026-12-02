@@ -1,0 +1,669 @@
+﻿namespace Module03_DecisionStructures
+{
+    partial class FrmFastFoodOrder
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.SuspendLayout();
+            this.pnlHeader = new System.Windows.Forms.Panel();
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Location = new System.Drawing.Point(0, 0);
+            this.pnlHeader.Size = new System.Drawing.Size(1100, 91);
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.Controls.Add(this.pnlHeader);
+
+            this.pnlAccent = new System.Windows.Forms.Panel();
+            this.pnlAccent.Name = "pnlAccent";
+            this.pnlAccent.Location = new System.Drawing.Point(24, 18);
+            this.pnlAccent.Size = new System.Drawing.Size(5, 55);
+            this.pnlAccent.BackColor = System.Drawing.Color.FromArgb(251, 191, 36);
+            this.pnlHeader.Controls.Add(this.pnlAccent);
+
+            this.lblBrand = new System.Windows.Forms.Label();
+            this.lblBrand.Name = "lblBrand";
+            this.lblBrand.Location = new System.Drawing.Point(45, 9);
+            this.lblBrand.Size = new System.Drawing.Size(850, 44);
+            this.lblBrand.Text = "URBAN BURGER";
+            this.lblBrand.Font = new System.Drawing.Font("Segoe UI", 27F, System.Drawing.FontStyle.Bold);
+            this.lblBrand.ForeColor = System.Drawing.Color.White;
+            this.lblBrand.BackColor = System.Drawing.Color.Transparent;
+            this.lblBrand.AutoSize = false;
+            this.lblBrand.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlHeader.Controls.Add(this.lblBrand);
+
+            this.lblSubtitle = new System.Windows.Forms.Label();
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Location = new System.Drawing.Point(47, 51);
+            this.lblSubtitle.Size = new System.Drawing.Size(850, 30);
+            this.lblSubtitle.Text = "Fast Food Sipariş Yönetim Sistemi";
+            this.lblSubtitle.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(251, 191, 36);
+            this.lblSubtitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblSubtitle.AutoSize = false;
+            this.lblSubtitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlHeader.Controls.Add(this.lblSubtitle);
+
+            this.pnlOrder = new System.Windows.Forms.Panel();
+            this.pnlOrder.Name = "pnlOrder";
+            this.pnlOrder.Location = new System.Drawing.Point(20, 108);
+            this.pnlOrder.Size = new System.Drawing.Size(520, 305);
+            this.pnlOrder.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.pnlOrder);
+
+            this.lblOrderHeader = new System.Windows.Forms.Label();
+            this.lblOrderHeader.Name = "lblOrderHeader";
+            this.lblOrderHeader.Location = new System.Drawing.Point(16, 8);
+            this.lblOrderHeader.Size = new System.Drawing.Size(480, 30);
+            this.lblOrderHeader.Text = "01 — SİPARİŞ BİLGİLERİ";
+            this.lblOrderHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblOrderHeader.ForeColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.lblOrderHeader.BackColor = System.Drawing.Color.Transparent;
+            this.lblOrderHeader.AutoSize = false;
+            this.lblOrderHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOrder.Controls.Add(this.lblOrderHeader);
+
+            this.lblCustomer = new System.Windows.Forms.Label();
+            this.lblCustomer.Name = "lblCustomer";
+            this.lblCustomer.Location = new System.Drawing.Point(16, 48);
+            this.lblCustomer.Size = new System.Drawing.Size(190, 29);
+            this.lblCustomer.Text = "Müşteri Adı Soyadı";
+            this.lblCustomer.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.lblCustomer.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblCustomer.BackColor = System.Drawing.Color.Transparent;
+            this.lblCustomer.AutoSize = false;
+            this.lblCustomer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOrder.Controls.Add(this.lblCustomer);
+
+            this.lblMenu = new System.Windows.Forms.Label();
+            this.lblMenu.Name = "lblMenu";
+            this.lblMenu.Location = new System.Drawing.Point(16, 96);
+            this.lblMenu.Size = new System.Drawing.Size(190, 29);
+            this.lblMenu.Text = "Menü Seçimi";
+            this.lblMenu.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.lblMenu.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblMenu.BackColor = System.Drawing.Color.Transparent;
+            this.lblMenu.AutoSize = false;
+            this.lblMenu.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOrder.Controls.Add(this.lblMenu);
+
+            this.lblSize = new System.Windows.Forms.Label();
+            this.lblSize.Name = "lblSize";
+            this.lblSize.Location = new System.Drawing.Point(16, 144);
+            this.lblSize.Size = new System.Drawing.Size(190, 29);
+            this.lblSize.Text = "Menü Boyutu";
+            this.lblSize.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.lblSize.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblSize.BackColor = System.Drawing.Color.Transparent;
+            this.lblSize.AutoSize = false;
+            this.lblSize.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOrder.Controls.Add(this.lblSize);
+
+            this.lblQuantity = new System.Windows.Forms.Label();
+            this.lblQuantity.Name = "lblQuantity";
+            this.lblQuantity.Location = new System.Drawing.Point(16, 192);
+            this.lblQuantity.Size = new System.Drawing.Size(190, 29);
+            this.lblQuantity.Text = "Sipariş Adedi";
+            this.lblQuantity.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.lblQuantity.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblQuantity.BackColor = System.Drawing.Color.Transparent;
+            this.lblQuantity.AutoSize = false;
+            this.lblQuantity.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOrder.Controls.Add(this.lblQuantity);
+
+            this.txtCustomerName = new System.Windows.Forms.TextBox();
+            this.txtCustomerName.Name = "txtCustomerName";
+            this.txtCustomerName.Location = new System.Drawing.Point(210, 48);
+            this.txtCustomerName.Size = new System.Drawing.Size(290, 29);
+            this.txtCustomerName.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.txtCustomerName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlOrder.Controls.Add(this.txtCustomerName);
+
+            this.cmbMenu = new System.Windows.Forms.ComboBox();
+            this.cmbMenu.Name = "cmbMenu";
+            this.cmbMenu.Location = new System.Drawing.Point(210, 96);
+            this.cmbMenu.Size = new System.Drawing.Size(290, 29);
+            this.cmbMenu.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.cmbMenu.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.pnlOrder.Controls.Add(this.cmbMenu);
+
+            this.cmbMenu.Items.AddRange(new object[] {"Classic Burger Menü", "Cheese Burger Menü", "Chicken Burger Menü", "Double Burger Menü" });
+            this.cmbMenu.SelectedIndex = 0;
+            this.cmbMenuSize = new System.Windows.Forms.ComboBox();
+            this.cmbMenuSize.Name = "cmbMenuSize";
+            this.cmbMenuSize.Location = new System.Drawing.Point(210, 144);
+            this.cmbMenuSize.Size = new System.Drawing.Size(290, 29);
+            this.cmbMenuSize.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.cmbMenuSize.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbMenuSize.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.pnlOrder.Controls.Add(this.cmbMenuSize);
+
+            this.cmbMenuSize.Items.AddRange(new object[] {"Küçük Boy", "Orta Boy", "Büyük Boy" });
+            this.cmbMenuSize.SelectedIndex = 0;
+            this.nudQuantity = new System.Windows.Forms.NumericUpDown();
+            this.nudQuantity.Name = "nudQuantity";
+            this.nudQuantity.Location = new System.Drawing.Point(210, 192);
+            this.nudQuantity.Size = new System.Drawing.Size(120, 29);
+            this.nudQuantity.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.nudQuantity.Minimum = 1;
+            this.nudQuantity.Maximum = 50;
+            this.nudQuantity.Value = 1;
+            this.pnlOrder.Controls.Add(this.nudQuantity);
+
+            this.lblOrderHint = new System.Windows.Forms.Label();
+            this.lblOrderHint.Name = "lblOrderHint";
+            this.lblOrderHint.Location = new System.Drawing.Point(16, 245);
+            this.lblOrderHint.Size = new System.Drawing.Size(480, 35);
+            this.lblOrderHint.Text = "Menü, boyut ve adet seçerek siparişinizi oluşturun.";
+            this.lblOrderHint.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblOrderHint.ForeColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.lblOrderHint.BackColor = System.Drawing.Color.Transparent;
+            this.lblOrderHint.AutoSize = false;
+            this.lblOrderHint.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOrder.Controls.Add(this.lblOrderHint);
+
+            this.pnlOptions = new System.Windows.Forms.Panel();
+            this.pnlOptions.Name = "pnlOptions";
+            this.pnlOptions.Location = new System.Drawing.Point(560, 108);
+            this.pnlOptions.Size = new System.Drawing.Size(520, 305);
+            this.pnlOptions.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.pnlOptions);
+
+            this.lblDeliveryHeader = new System.Windows.Forms.Label();
+            this.lblDeliveryHeader.Name = "lblDeliveryHeader";
+            this.lblDeliveryHeader.Location = new System.Drawing.Point(16, 8);
+            this.lblDeliveryHeader.Size = new System.Drawing.Size(480, 30);
+            this.lblDeliveryHeader.Text = "02 — TESLİMAT VE ÖDEME";
+            this.lblDeliveryHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblDeliveryHeader.ForeColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.lblDeliveryHeader.BackColor = System.Drawing.Color.Transparent;
+            this.lblDeliveryHeader.AutoSize = false;
+            this.lblDeliveryHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOptions.Controls.Add(this.lblDeliveryHeader);
+
+            this.grpOrderType = new System.Windows.Forms.GroupBox();
+            this.grpOrderType.Name = "grpOrderType";
+            this.grpOrderType.Location = new System.Drawing.Point(16, 43);
+            this.grpOrderType.Size = new System.Drawing.Size(235, 85);
+            this.grpOrderType.Text = "Sipariş Türü";
+            this.grpOrderType.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.grpOrderType.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.pnlOptions.Controls.Add(this.grpOrderType);
+
+            this.rdbDineIn = new System.Windows.Forms.RadioButton();
+            this.rdbDineIn.Name = "rdbDineIn";
+            this.rdbDineIn.Location = new System.Drawing.Point(10, 22);
+            this.rdbDineIn.Size = new System.Drawing.Size(210, 28);
+            this.rdbDineIn.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.rdbDineIn.Text = "Restoranda";
+            this.rdbDineIn.Checked = true;
+            this.rdbDineIn.UseVisualStyleBackColor = true;
+            this.grpOrderType.Controls.Add(this.rdbDineIn);
+
+            this.rdbTakeaway = new System.Windows.Forms.RadioButton();
+            this.rdbTakeaway.Name = "rdbTakeaway";
+            this.rdbTakeaway.Location = new System.Drawing.Point(10, 49);
+            this.rdbTakeaway.Size = new System.Drawing.Size(210, 28);
+            this.rdbTakeaway.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.rdbTakeaway.Text = "Paket Servis";
+            this.rdbTakeaway.Checked = false;
+            this.rdbTakeaway.UseVisualStyleBackColor = true;
+            this.grpOrderType.Controls.Add(this.rdbTakeaway);
+
+            this.grpPayment = new System.Windows.Forms.GroupBox();
+            this.grpPayment.Name = "grpPayment";
+            this.grpPayment.Location = new System.Drawing.Point(266, 43);
+            this.grpPayment.Size = new System.Drawing.Size(235, 85);
+            this.grpPayment.Text = "Ödeme Yöntemi";
+            this.grpPayment.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.grpPayment.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.pnlOptions.Controls.Add(this.grpPayment);
+
+            this.rdbCard = new System.Windows.Forms.RadioButton();
+            this.rdbCard.Name = "rdbCard";
+            this.rdbCard.Location = new System.Drawing.Point(10, 22);
+            this.rdbCard.Size = new System.Drawing.Size(210, 28);
+            this.rdbCard.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.rdbCard.Text = "Kredi Kartı";
+            this.rdbCard.Checked = true;
+            this.rdbCard.UseVisualStyleBackColor = true;
+            this.grpPayment.Controls.Add(this.rdbCard);
+
+            this.rdbCash = new System.Windows.Forms.RadioButton();
+            this.rdbCash.Name = "rdbCash";
+            this.rdbCash.Location = new System.Drawing.Point(10, 49);
+            this.rdbCash.Size = new System.Drawing.Size(210, 28);
+            this.rdbCash.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.rdbCash.Text = "Nakit";
+            this.rdbCash.Checked = false;
+            this.rdbCash.UseVisualStyleBackColor = true;
+            this.grpPayment.Controls.Add(this.rdbCash);
+
+            this.lblCampaignHeader = new System.Windows.Forms.Label();
+            this.lblCampaignHeader.Name = "lblCampaignHeader";
+            this.lblCampaignHeader.Location = new System.Drawing.Point(16, 143);
+            this.lblCampaignHeader.Size = new System.Drawing.Size(480, 30);
+            this.lblCampaignHeader.Text = "03 — KAMPANYA BİLGİLERİ";
+            this.lblCampaignHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblCampaignHeader.ForeColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.lblCampaignHeader.BackColor = System.Drawing.Color.Transparent;
+            this.lblCampaignHeader.AutoSize = false;
+            this.lblCampaignHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOptions.Controls.Add(this.lblCampaignHeader);
+
+            this.chkStudent = new System.Windows.Forms.CheckBox();
+            this.chkStudent.Name = "chkStudent";
+            this.chkStudent.Location = new System.Drawing.Point(16, 183);
+            this.chkStudent.Size = new System.Drawing.Size(235, 28);
+            this.chkStudent.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.chkStudent.Text = "Öğrenci İndirimi";
+            this.chkStudent.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.chkStudent.UseVisualStyleBackColor = true;
+            this.pnlOptions.Controls.Add(this.chkStudent);
+
+            this.chkLoyaltyCard = new System.Windows.Forms.CheckBox();
+            this.chkLoyaltyCard.Name = "chkLoyaltyCard";
+            this.chkLoyaltyCard.Location = new System.Drawing.Point(266, 183);
+            this.chkLoyaltyCard.Size = new System.Drawing.Size(235, 28);
+            this.chkLoyaltyCard.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.chkLoyaltyCard.Text = "Sadakat Kartı";
+            this.chkLoyaltyCard.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.chkLoyaltyCard.UseVisualStyleBackColor = true;
+            this.pnlOptions.Controls.Add(this.chkLoyaltyCard);
+
+            this.lblCoupon = new System.Windows.Forms.Label();
+            this.lblCoupon.Name = "lblCoupon";
+            this.lblCoupon.Location = new System.Drawing.Point(16, 230);
+            this.lblCoupon.Size = new System.Drawing.Size(150, 29);
+            this.lblCoupon.Text = "Kupon Kodu";
+            this.lblCoupon.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.lblCoupon.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblCoupon.BackColor = System.Drawing.Color.Transparent;
+            this.lblCoupon.AutoSize = false;
+            this.lblCoupon.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlOptions.Controls.Add(this.lblCoupon);
+
+            this.txtCouponCode = new System.Windows.Forms.TextBox();
+            this.txtCouponCode.Name = "txtCouponCode";
+            this.txtCouponCode.Location = new System.Drawing.Point(170, 230);
+            this.txtCouponCode.Size = new System.Drawing.Size(330, 29);
+            this.txtCouponCode.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.txtCouponCode.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtCouponCode.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
+            this.pnlOptions.Controls.Add(this.txtCouponCode);
+
+            this.pnlExtras = new System.Windows.Forms.Panel();
+            this.pnlExtras.Name = "pnlExtras";
+            this.pnlExtras.Location = new System.Drawing.Point(20, 429);
+            this.pnlExtras.Size = new System.Drawing.Size(520, 218);
+            this.pnlExtras.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.pnlExtras);
+
+            this.lblExtrasHeader = new System.Windows.Forms.Label();
+            this.lblExtrasHeader.Name = "lblExtrasHeader";
+            this.lblExtrasHeader.Location = new System.Drawing.Point(16, 8);
+            this.lblExtrasHeader.Size = new System.Drawing.Size(480, 30);
+            this.lblExtrasHeader.Text = "04 — EKSTRA ÜRÜNLER";
+            this.lblExtrasHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblExtrasHeader.ForeColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.lblExtrasHeader.BackColor = System.Drawing.Color.Transparent;
+            this.lblExtrasHeader.AutoSize = false;
+            this.lblExtrasHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlExtras.Controls.Add(this.lblExtrasHeader);
+
+            this.chkExtraFries = new System.Windows.Forms.CheckBox();
+            this.chkExtraFries.Name = "chkExtraFries";
+            this.chkExtraFries.Location = new System.Drawing.Point(16, 48);
+            this.chkExtraFries.Size = new System.Drawing.Size(480, 28);
+            this.chkExtraFries.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.chkExtraFries.Text = "Ekstra Patates Kızartması";
+            this.chkExtraFries.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.chkExtraFries.UseVisualStyleBackColor = true;
+            this.pnlExtras.Controls.Add(this.chkExtraFries);
+
+            this.chkOnionRings = new System.Windows.Forms.CheckBox();
+            this.chkOnionRings.Name = "chkOnionRings";
+            this.chkOnionRings.Location = new System.Drawing.Point(16, 85);
+            this.chkOnionRings.Size = new System.Drawing.Size(480, 28);
+            this.chkOnionRings.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.chkOnionRings.Text = "Soğan Halkası";
+            this.chkOnionRings.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.chkOnionRings.UseVisualStyleBackColor = true;
+            this.pnlExtras.Controls.Add(this.chkOnionRings);
+
+            this.chkExtraDrink = new System.Windows.Forms.CheckBox();
+            this.chkExtraDrink.Name = "chkExtraDrink";
+            this.chkExtraDrink.Location = new System.Drawing.Point(16, 122);
+            this.chkExtraDrink.Size = new System.Drawing.Size(480, 28);
+            this.chkExtraDrink.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.chkExtraDrink.Text = "Ekstra İçecek";
+            this.chkExtraDrink.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.chkExtraDrink.UseVisualStyleBackColor = true;
+            this.pnlExtras.Controls.Add(this.chkExtraDrink);
+
+            this.chkDessert = new System.Windows.Forms.CheckBox();
+            this.chkDessert.Name = "chkDessert";
+            this.chkDessert.Location = new System.Drawing.Point(16, 159);
+            this.chkDessert.Size = new System.Drawing.Size(480, 28);
+            this.chkDessert.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.chkDessert.Text = "Tatlı";
+            this.chkDessert.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.chkDessert.UseVisualStyleBackColor = true;
+            this.pnlExtras.Controls.Add(this.chkDessert);
+
+            this.pnlSummary = new System.Windows.Forms.Panel();
+            this.pnlSummary.Name = "pnlSummary";
+            this.pnlSummary.Location = new System.Drawing.Point(560, 429);
+            this.pnlSummary.Size = new System.Drawing.Size(520, 218);
+            this.pnlSummary.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.pnlSummary);
+
+            this.lblSummaryHeader = new System.Windows.Forms.Label();
+            this.lblSummaryHeader.Name = "lblSummaryHeader";
+            this.lblSummaryHeader.Location = new System.Drawing.Point(16, 5);
+            this.lblSummaryHeader.Size = new System.Drawing.Size(480, 30);
+            this.lblSummaryHeader.Text = "05 — SİPARİŞ ÖZETİ";
+            this.lblSummaryHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblSummaryHeader.ForeColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.lblSummaryHeader.BackColor = System.Drawing.Color.Transparent;
+            this.lblSummaryHeader.AutoSize = false;
+            this.lblSummaryHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlSummary.Controls.Add(this.lblSummaryHeader);
+
+            this.lblMenuPriceTitle = new System.Windows.Forms.Label();
+            this.lblMenuPriceTitle.Name = "lblMenuPriceTitle";
+            this.lblMenuPriceTitle.Location = new System.Drawing.Point(16, 38);
+            this.lblMenuPriceTitle.Size = new System.Drawing.Size(260, 24);
+            this.lblMenuPriceTitle.Text = "Menü Tutarı";
+            this.lblMenuPriceTitle.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblMenuPriceTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblMenuPriceTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblMenuPriceTitle.AutoSize = false;
+            this.lblMenuPriceTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlSummary.Controls.Add(this.lblMenuPriceTitle);
+
+            this.lblMenuPrice = new System.Windows.Forms.Label();
+            this.lblMenuPrice.Name = "lblMenuPrice";
+            this.lblMenuPrice.Location = new System.Drawing.Point(280, 38);
+            this.lblMenuPrice.Size = new System.Drawing.Size(220, 24);
+            this.lblMenuPrice.Text = "0,00 TL";
+            this.lblMenuPrice.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblMenuPrice.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblMenuPrice.BackColor = System.Drawing.Color.Transparent;
+            this.lblMenuPrice.AutoSize = false;
+            this.lblMenuPrice.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.pnlSummary.Controls.Add(this.lblMenuPrice);
+
+            this.lblExtrasPriceTitle = new System.Windows.Forms.Label();
+            this.lblExtrasPriceTitle.Name = "lblExtrasPriceTitle";
+            this.lblExtrasPriceTitle.Location = new System.Drawing.Point(16, 62);
+            this.lblExtrasPriceTitle.Size = new System.Drawing.Size(260, 24);
+            this.lblExtrasPriceTitle.Text = "Ekstra Ürünler";
+            this.lblExtrasPriceTitle.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblExtrasPriceTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblExtrasPriceTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblExtrasPriceTitle.AutoSize = false;
+            this.lblExtrasPriceTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlSummary.Controls.Add(this.lblExtrasPriceTitle);
+
+            this.lblExtrasPrice = new System.Windows.Forms.Label();
+            this.lblExtrasPrice.Name = "lblExtrasPrice";
+            this.lblExtrasPrice.Location = new System.Drawing.Point(280, 62);
+            this.lblExtrasPrice.Size = new System.Drawing.Size(220, 24);
+            this.lblExtrasPrice.Text = "0,00 TL";
+            this.lblExtrasPrice.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblExtrasPrice.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblExtrasPrice.BackColor = System.Drawing.Color.Transparent;
+            this.lblExtrasPrice.AutoSize = false;
+            this.lblExtrasPrice.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.pnlSummary.Controls.Add(this.lblExtrasPrice);
+
+            this.lblDeliveryFeeTitle = new System.Windows.Forms.Label();
+            this.lblDeliveryFeeTitle.Name = "lblDeliveryFeeTitle";
+            this.lblDeliveryFeeTitle.Location = new System.Drawing.Point(16, 86);
+            this.lblDeliveryFeeTitle.Size = new System.Drawing.Size(260, 24);
+            this.lblDeliveryFeeTitle.Text = "Teslimat Ücreti";
+            this.lblDeliveryFeeTitle.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblDeliveryFeeTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblDeliveryFeeTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblDeliveryFeeTitle.AutoSize = false;
+            this.lblDeliveryFeeTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlSummary.Controls.Add(this.lblDeliveryFeeTitle);
+
+            this.lblDeliveryFee = new System.Windows.Forms.Label();
+            this.lblDeliveryFee.Name = "lblDeliveryFee";
+            this.lblDeliveryFee.Location = new System.Drawing.Point(280, 86);
+            this.lblDeliveryFee.Size = new System.Drawing.Size(220, 24);
+            this.lblDeliveryFee.Text = "0,00 TL";
+            this.lblDeliveryFee.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblDeliveryFee.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblDeliveryFee.BackColor = System.Drawing.Color.Transparent;
+            this.lblDeliveryFee.AutoSize = false;
+            this.lblDeliveryFee.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.pnlSummary.Controls.Add(this.lblDeliveryFee);
+
+            this.lblSubtotalTitle = new System.Windows.Forms.Label();
+            this.lblSubtotalTitle.Name = "lblSubtotalTitle";
+            this.lblSubtotalTitle.Location = new System.Drawing.Point(16, 110);
+            this.lblSubtotalTitle.Size = new System.Drawing.Size(260, 24);
+            this.lblSubtotalTitle.Text = "Ara Toplam";
+            this.lblSubtotalTitle.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblSubtotalTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblSubtotalTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblSubtotalTitle.AutoSize = false;
+            this.lblSubtotalTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlSummary.Controls.Add(this.lblSubtotalTitle);
+
+            this.lblSubtotal = new System.Windows.Forms.Label();
+            this.lblSubtotal.Name = "lblSubtotal";
+            this.lblSubtotal.Location = new System.Drawing.Point(280, 110);
+            this.lblSubtotal.Size = new System.Drawing.Size(220, 24);
+            this.lblSubtotal.Text = "0,00 TL";
+            this.lblSubtotal.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblSubtotal.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblSubtotal.BackColor = System.Drawing.Color.Transparent;
+            this.lblSubtotal.AutoSize = false;
+            this.lblSubtotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.pnlSummary.Controls.Add(this.lblSubtotal);
+
+            this.lblDiscountAmountTitle = new System.Windows.Forms.Label();
+            this.lblDiscountAmountTitle.Name = "lblDiscountAmountTitle";
+            this.lblDiscountAmountTitle.Location = new System.Drawing.Point(16, 134);
+            this.lblDiscountAmountTitle.Size = new System.Drawing.Size(260, 24);
+            this.lblDiscountAmountTitle.Text = "İndirim Tutarı";
+            this.lblDiscountAmountTitle.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblDiscountAmountTitle.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblDiscountAmountTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblDiscountAmountTitle.AutoSize = false;
+            this.lblDiscountAmountTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlSummary.Controls.Add(this.lblDiscountAmountTitle);
+
+            this.lblDiscountAmount = new System.Windows.Forms.Label();
+            this.lblDiscountAmount.Name = "lblDiscountAmount";
+            this.lblDiscountAmount.Location = new System.Drawing.Point(280, 134);
+            this.lblDiscountAmount.Size = new System.Drawing.Size(220, 24);
+            this.lblDiscountAmount.Text = "0,00 TL";
+            this.lblDiscountAmount.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblDiscountAmount.ForeColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.lblDiscountAmount.BackColor = System.Drawing.Color.Transparent;
+            this.lblDiscountAmount.AutoSize = false;
+            this.lblDiscountAmount.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.pnlSummary.Controls.Add(this.lblDiscountAmount);
+
+            this.pnlTotal = new System.Windows.Forms.Panel();
+            this.pnlTotal.Name = "pnlTotal";
+            this.pnlTotal.Location = new System.Drawing.Point(16, 162);
+            this.pnlTotal.Size = new System.Drawing.Size(488, 46);
+            this.pnlTotal.BackColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.pnlSummary.Controls.Add(this.pnlTotal);
+
+            this.lblTotalTitle = new System.Windows.Forms.Label();
+            this.lblTotalTitle.Name = "lblTotalTitle";
+            this.lblTotalTitle.Location = new System.Drawing.Point(10, 0);
+            this.lblTotalTitle.Size = new System.Drawing.Size(260, 46);
+            this.lblTotalTitle.Text = "ÖDENECEK TOPLAM TUTAR";
+            this.lblTotalTitle.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblTotalTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTotalTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblTotalTitle.AutoSize = false;
+            this.lblTotalTitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlTotal.Controls.Add(this.lblTotalTitle);
+
+            this.lblTotalPrice = new System.Windows.Forms.Label();
+            this.lblTotalPrice.Name = "lblTotalPrice";
+            this.lblTotalPrice.Location = new System.Drawing.Point(275, 0);
+            this.lblTotalPrice.Size = new System.Drawing.Size(200, 46);
+            this.lblTotalPrice.Text = "0,00 TL";
+            this.lblTotalPrice.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
+            this.lblTotalPrice.ForeColor = System.Drawing.Color.White;
+            this.lblTotalPrice.BackColor = System.Drawing.Color.Transparent;
+            this.lblTotalPrice.AutoSize = false;
+            this.lblTotalPrice.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.pnlTotal.Controls.Add(this.lblTotalPrice);
+
+            this.btnCalculate = new System.Windows.Forms.Button();
+            this.btnCalculate.Name = "btnCalculate";
+            this.btnCalculate.Location = new System.Drawing.Point(20, 663);
+            this.btnCalculate.Size = new System.Drawing.Size(340, 45);
+            this.btnCalculate.Text = "Siparişi Hesapla";
+            this.btnCalculate.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.btnCalculate.BackColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.btnCalculate.ForeColor = System.Drawing.Color.White;
+            this.btnCalculate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCalculate.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnCalculate.UseVisualStyleBackColor = false;
+            this.Controls.Add(this.btnCalculate);
+
+            this.btnCalculate.FlatAppearance.BorderSize = 0;
+            this.btnSummary = new System.Windows.Forms.Button();
+            this.btnSummary.Name = "btnSummary";
+            this.btnSummary.Location = new System.Drawing.Point(380, 663);
+            this.btnSummary.Size = new System.Drawing.Size(340, 45);
+            this.btnSummary.Text = "Sipariş Özeti";
+            this.btnSummary.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.btnSummary.BackColor = System.Drawing.Color.FromArgb(180, 83, 9);
+            this.btnSummary.ForeColor = System.Drawing.Color.White;
+            this.btnSummary.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSummary.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSummary.UseVisualStyleBackColor = false;
+            this.Controls.Add(this.btnSummary);
+
+            this.btnSummary.FlatAppearance.BorderSize = 0;
+            this.btnClear = new System.Windows.Forms.Button();
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Location = new System.Drawing.Point(740, 663);
+            this.btnClear.Size = new System.Drawing.Size(340, 45);
+            this.btnClear.Text = "Temizle";
+            this.btnClear.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.btnClear.BackColor = System.Drawing.Color.FromArgb(55, 65, 81);
+            this.btnClear.ForeColor = System.Drawing.Color.White;
+            this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClear.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClear.UseVisualStyleBackColor = false;
+            this.Controls.Add(this.btnClear);
+
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.pnlFooter = new System.Windows.Forms.Panel();
+            this.pnlFooter.Name = "pnlFooter";
+            this.pnlFooter.Location = new System.Drawing.Point(0, 724);
+            this.pnlFooter.Size = new System.Drawing.Size(1100, 34);
+            this.pnlFooter.BackColor = System.Drawing.Color.FromArgb(31, 41, 55);
+            this.Controls.Add(this.pnlFooter);
+
+            this.lblFooter = new System.Windows.Forms.Label();
+            this.lblFooter.Name = "lblFooter";
+            this.lblFooter.Location = new System.Drawing.Point(20, 0);
+            this.lblFooter.Size = new System.Drawing.Size(1060, 34);
+            this.lblFooter.Text = "Urban Burger | Order Management System";
+            this.lblFooter.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblFooter.ForeColor = System.Drawing.Color.White;
+            this.lblFooter.BackColor = System.Drawing.Color.Transparent;
+            this.lblFooter.AutoSize = false;
+            this.lblFooter.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlFooter.Controls.Add(this.lblFooter);
+
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.BackColor = System.Drawing.Color.FromArgb(255, 247, 237);
+            this.ClientSize = new System.Drawing.Size(1100, 758);
+            this.Font = new System.Drawing.Font("Segoe UI", 11F);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.AutoScroll = true;
+            this.Name = "FrmFastFoodOrder";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Urban Burger - Sipariş Yönetim Sistemi";
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel pnlHeader;
+        private System.Windows.Forms.Panel pnlAccent;
+        private System.Windows.Forms.Label lblBrand;
+        private System.Windows.Forms.Label lblSubtitle;
+        private System.Windows.Forms.Panel pnlOrder;
+        private System.Windows.Forms.Label lblOrderHeader;
+        private System.Windows.Forms.Label lblCustomer;
+        private System.Windows.Forms.Label lblMenu;
+        private System.Windows.Forms.Label lblSize;
+        private System.Windows.Forms.Label lblQuantity;
+        private System.Windows.Forms.TextBox txtCustomerName;
+        private System.Windows.Forms.ComboBox cmbMenu;
+        private System.Windows.Forms.ComboBox cmbMenuSize;
+        private System.Windows.Forms.NumericUpDown nudQuantity;
+        private System.Windows.Forms.Label lblOrderHint;
+        private System.Windows.Forms.Panel pnlOptions;
+        private System.Windows.Forms.Label lblDeliveryHeader;
+        private System.Windows.Forms.GroupBox grpOrderType;
+        private System.Windows.Forms.RadioButton rdbDineIn;
+        private System.Windows.Forms.RadioButton rdbTakeaway;
+        private System.Windows.Forms.GroupBox grpPayment;
+        private System.Windows.Forms.RadioButton rdbCard;
+        private System.Windows.Forms.RadioButton rdbCash;
+        private System.Windows.Forms.Label lblCampaignHeader;
+        private System.Windows.Forms.CheckBox chkStudent;
+        private System.Windows.Forms.CheckBox chkLoyaltyCard;
+        private System.Windows.Forms.Label lblCoupon;
+        private System.Windows.Forms.TextBox txtCouponCode;
+        private System.Windows.Forms.Panel pnlExtras;
+        private System.Windows.Forms.Label lblExtrasHeader;
+        private System.Windows.Forms.CheckBox chkExtraFries;
+        private System.Windows.Forms.CheckBox chkOnionRings;
+        private System.Windows.Forms.CheckBox chkExtraDrink;
+        private System.Windows.Forms.CheckBox chkDessert;
+        private System.Windows.Forms.Panel pnlSummary;
+        private System.Windows.Forms.Label lblSummaryHeader;
+        private System.Windows.Forms.Label lblMenuPriceTitle;
+        private System.Windows.Forms.Label lblMenuPrice;
+        private System.Windows.Forms.Label lblExtrasPriceTitle;
+        private System.Windows.Forms.Label lblExtrasPrice;
+        private System.Windows.Forms.Label lblDeliveryFeeTitle;
+        private System.Windows.Forms.Label lblDeliveryFee;
+        private System.Windows.Forms.Label lblSubtotalTitle;
+        private System.Windows.Forms.Label lblSubtotal;
+        private System.Windows.Forms.Label lblDiscountAmountTitle;
+        private System.Windows.Forms.Label lblDiscountAmount;
+        private System.Windows.Forms.Panel pnlTotal;
+        private System.Windows.Forms.Label lblTotalTitle;
+        private System.Windows.Forms.Label lblTotalPrice;
+        private System.Windows.Forms.Button btnCalculate;
+        private System.Windows.Forms.Button btnSummary;
+        private System.Windows.Forms.Button btnClear;
+        private System.Windows.Forms.Panel pnlFooter;
+        private System.Windows.Forms.Label lblFooter;
+    }
+}

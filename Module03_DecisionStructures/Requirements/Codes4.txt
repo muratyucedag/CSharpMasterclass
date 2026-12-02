@@ -1,0 +1,295 @@
+﻿namespace Module03_DecisionStructures
+{
+    partial class FrmLogin
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+                components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+        private void InitializeComponent()
+        {
+            this.pnlBrand = new System.Windows.Forms.Panel();
+            this.pnlLogin = new System.Windows.Forms.Panel();
+            this.pnlFooter = new System.Windows.Forms.Panel();
+            this.lblBrandSmall = new System.Windows.Forms.Label();
+            this.lblBrand = new System.Windows.Forms.Label();
+            this.pnlAccent = new System.Windows.Forms.Panel();
+            this.lblBrandSubtitle = new System.Windows.Forms.Label();
+            this.lblBrandInfo = new System.Windows.Forms.Label();
+            this.lblTerminal = new System.Windows.Forms.Label();
+            this.lblWelcome = new System.Windows.Forms.Label();
+            this.lblInstruction = new System.Windows.Forms.Label();
+            this.lblUsername = new System.Windows.Forms.Label();
+            this.txtUsername = new System.Windows.Forms.TextBox();
+            this.lblPassword = new System.Windows.Forms.Label();
+            this.txtPassword = new System.Windows.Forms.TextBox();
+            this.chkShowPassword = new System.Windows.Forms.CheckBox();
+            this.btnLogin = new System.Windows.Forms.Button();
+            this.btnExit = new System.Windows.Forms.Button();
+            this.lblStatus = new System.Windows.Forms.Label();
+            this.lblFooter = new System.Windows.Forms.Label();
+            this.pnlBrand.SuspendLayout();
+            this.pnlLogin.SuspendLayout();
+            this.pnlFooter.SuspendLayout();
+            this.SuspendLayout();
+            // pnlBrand
+            this.pnlBrand.Name = "pnlBrand";
+            this.pnlBrand.Location = new System.Drawing.Point(0, 0);
+            this.pnlBrand.Size = new System.Drawing.Size(292, 428);
+            this.pnlBrand.BackColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            // pnlLogin
+            this.pnlLogin.Name = "pnlLogin";
+            this.pnlLogin.Location = new System.Drawing.Point(292, 0);
+            this.pnlLogin.Size = new System.Drawing.Size(468, 428);
+            this.pnlLogin.BackColor = System.Drawing.Color.FromArgb(255, 247, 237);
+            // pnlFooter
+            this.pnlFooter.Name = "pnlFooter";
+            this.pnlFooter.Location = new System.Drawing.Point(0, 428);
+            this.pnlFooter.Size = new System.Drawing.Size(760, 32);
+            this.pnlFooter.BackColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            // lblBrandSmall
+            this.lblBrandSmall.Name = "lblBrandSmall";
+            this.lblBrandSmall.Location = new System.Drawing.Point(28, 65);
+            this.lblBrandSmall.Size = new System.Drawing.Size(230, 25);
+            this.lblBrandSmall.Text = "URBAN / POS";
+            this.lblBrandSmall.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblBrandSmall.ForeColor = System.Drawing.Color.FromArgb(252, 211, 77);
+            this.lblBrandSmall.BackColor = System.Drawing.Color.Transparent;
+            this.lblBrandSmall.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblBrandSmall.AutoSize = false;
+            // lblBrand
+            this.lblBrand.Name = "lblBrand";
+            this.lblBrand.Location = new System.Drawing.Point(28, 99);
+            this.lblBrand.Size = new System.Drawing.Size(240, 82);
+            this.lblBrand.Text = "URBAN\r\nBURGER";
+            this.lblBrand.Font = new System.Drawing.Font("Segoe UI", 28F, System.Drawing.FontStyle.Bold);
+            this.lblBrand.ForeColor = System.Drawing.Color.White;
+            this.lblBrand.BackColor = System.Drawing.Color.Transparent;
+            this.lblBrand.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblBrand.AutoSize = false;
+            // pnlAccent
+            this.pnlAccent.Name = "pnlAccent";
+            this.pnlAccent.Location = new System.Drawing.Point(28, 194);
+            this.pnlAccent.Size = new System.Drawing.Size(58, 4);
+            this.pnlAccent.BackColor = System.Drawing.Color.FromArgb(245, 158, 11);
+            // lblBrandSubtitle
+            this.lblBrandSubtitle.Name = "lblBrandSubtitle";
+            this.lblBrandSubtitle.Location = new System.Drawing.Point(28, 215);
+            this.lblBrandSubtitle.Size = new System.Drawing.Size(240, 48);
+            this.lblBrandSubtitle.Text = "RESTORAN\r\nYÖNETİM SİSTEMİ";
+            this.lblBrandSubtitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblBrandSubtitle.ForeColor = System.Drawing.Color.FromArgb(252, 211, 77);
+            this.lblBrandSubtitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblBrandSubtitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblBrandSubtitle.AutoSize = false;
+            // lblBrandInfo
+            this.lblBrandInfo.Name = "lblBrandInfo";
+            this.lblBrandInfo.Location = new System.Drawing.Point(28, 276);
+            this.lblBrandInfo.Size = new System.Drawing.Size(232, 55);
+            this.lblBrandInfo.Text = "Sipariş, satış ve kasa işlemleri tek noktada.";
+            this.lblBrandInfo.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.lblBrandInfo.ForeColor = System.Drawing.Color.White;
+            this.lblBrandInfo.BackColor = System.Drawing.Color.Transparent;
+            this.lblBrandInfo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblBrandInfo.AutoSize = false;
+            // lblTerminal
+            this.lblTerminal.Name = "lblTerminal";
+            this.lblTerminal.Location = new System.Drawing.Point(28, 370);
+            this.lblTerminal.Size = new System.Drawing.Size(236, 28);
+            this.lblTerminal.Text = "PERSONEL ERİŞİM PANELİ";
+            this.lblTerminal.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblTerminal.ForeColor = System.Drawing.Color.FromArgb(252, 211, 77);
+            this.lblTerminal.BackColor = System.Drawing.Color.Transparent;
+            this.lblTerminal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblTerminal.AutoSize = false;
+            // lblWelcome
+            this.lblWelcome.Name = "lblWelcome";
+            this.lblWelcome.Location = new System.Drawing.Point(40, 22);
+            this.lblWelcome.Size = new System.Drawing.Size(388, 42);
+            this.lblWelcome.Text = "Hoş Geldiniz";
+            this.lblWelcome.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
+            this.lblWelcome.ForeColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            this.lblWelcome.BackColor = System.Drawing.Color.Transparent;
+            this.lblWelcome.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblWelcome.AutoSize = false;
+            // lblInstruction
+            this.lblInstruction.Name = "lblInstruction";
+            this.lblInstruction.Location = new System.Drawing.Point(40, 67);
+            this.lblInstruction.Size = new System.Drawing.Size(388, 25);
+            this.lblInstruction.Text = "Devam etmek için hesabınıza giriş yapın.";
+            this.lblInstruction.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblInstruction.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
+            this.lblInstruction.BackColor = System.Drawing.Color.Transparent;
+            this.lblInstruction.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblInstruction.AutoSize = false;
+            // lblUsername
+            this.lblUsername.Name = "lblUsername";
+            this.lblUsername.Location = new System.Drawing.Point(40, 108);
+            this.lblUsername.Size = new System.Drawing.Size(388, 24);
+            this.lblUsername.Text = "Kullanıcı Adı";
+            this.lblUsername.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblUsername.ForeColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            this.lblUsername.BackColor = System.Drawing.Color.Transparent;
+            this.lblUsername.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblUsername.AutoSize = false;
+            // txtUsername
+            this.txtUsername.Name = "txtUsername";
+            this.txtUsername.Location = new System.Drawing.Point(40, 136);
+            this.txtUsername.Size = new System.Drawing.Size(388, 29);
+            this.txtUsername.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular);
+            this.txtUsername.BackColor = System.Drawing.Color.White;
+            this.txtUsername.ForeColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            this.txtUsername.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtUsername.MaxLength = 50;
+            this.txtUsername.TabIndex = 0;
+            // lblPassword
+            this.lblPassword.Name = "lblPassword";
+            this.lblPassword.Location = new System.Drawing.Point(40, 181);
+            this.lblPassword.Size = new System.Drawing.Size(388, 24);
+            this.lblPassword.Text = "Şifre";
+            this.lblPassword.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lblPassword.ForeColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            this.lblPassword.BackColor = System.Drawing.Color.Transparent;
+            this.lblPassword.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblPassword.AutoSize = false;
+            // txtPassword
+            this.txtPassword.Name = "txtPassword";
+            this.txtPassword.Location = new System.Drawing.Point(40, 209);
+            this.txtPassword.Size = new System.Drawing.Size(388, 29);
+            this.txtPassword.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular);
+            this.txtPassword.BackColor = System.Drawing.Color.White;
+            this.txtPassword.ForeColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            this.txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtPassword.UseSystemPasswordChar = true;
+            this.txtPassword.MaxLength = 100;
+            this.txtPassword.TabIndex = 1;
+            // chkShowPassword
+            this.chkShowPassword.Name = "chkShowPassword";
+            this.chkShowPassword.Location = new System.Drawing.Point(40, 251);
+            this.chkShowPassword.Size = new System.Drawing.Size(220, 26);
+            this.chkShowPassword.Text = "Şifreyi Göster";
+            this.chkShowPassword.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.chkShowPassword.ForeColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            this.chkShowPassword.UseVisualStyleBackColor = true;
+            this.chkShowPassword.TabIndex = 2;
+            // btnLogin
+            this.btnLogin.Name = "btnLogin";
+            this.btnLogin.Location = new System.Drawing.Point(40, 288);
+            this.btnLogin.Size = new System.Drawing.Size(388, 40);
+            this.btnLogin.Text = "Giriş Yap";
+            this.btnLogin.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.btnLogin.BackColor = System.Drawing.Color.FromArgb(153, 27, 27);
+            this.btnLogin.ForeColor = System.Drawing.Color.White;
+            this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLogin.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnLogin.UseVisualStyleBackColor = false;
+            this.btnLogin.TabIndex = 3;
+            this.btnLogin.FlatAppearance.BorderSize = 0;
+            this.btnLogin.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(185, 28, 28);
+            this.btnLogin.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(127, 29, 29);
+            // btnExit
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Location = new System.Drawing.Point(40, 338);
+            this.btnExit.Size = new System.Drawing.Size(388, 40);
+            this.btnExit.Text = "Çıkış";
+            this.btnExit.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.btnExit.BackColor = System.Drawing.Color.FromArgb(231, 229, 228);
+            this.btnExit.ForeColor = System.Drawing.Color.FromArgb(41, 37, 36);
+            this.btnExit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnExit.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnExit.UseVisualStyleBackColor = false;
+            this.btnExit.TabIndex = 4;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+            this.btnExit.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(214, 211, 209);
+            this.btnExit.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(192, 188, 185);
+            // lblStatus
+            this.lblStatus.Name = "lblStatus";
+            this.lblStatus.Location = new System.Drawing.Point(40, 388);
+            this.lblStatus.Size = new System.Drawing.Size(388, 26);
+            this.lblStatus.Text = "Lütfen kullanıcı bilgilerinizi giriniz.";
+            this.lblStatus.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular);
+            this.lblStatus.ForeColor = System.Drawing.Color.FromArgb(120, 113, 108);
+            this.lblStatus.BackColor = System.Drawing.Color.Transparent;
+            this.lblStatus.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblStatus.AutoSize = false;
+            // lblFooter
+            this.lblFooter.Name = "lblFooter";
+            this.lblFooter.Location = new System.Drawing.Point(0, 0);
+            this.lblFooter.Size = new System.Drawing.Size(760, 32);
+            this.lblFooter.Text = "Urban Burger | Personel Giriş Sistemi • V1.0";
+            this.lblFooter.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblFooter.ForeColor = System.Drawing.Color.White;
+            this.lblFooter.BackColor = System.Drawing.Color.Transparent;
+            this.lblFooter.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblFooter.AutoSize = false;
+            this.pnlBrand.TabIndex = 1;
+            this.pnlLogin.TabIndex = 0;
+            this.pnlFooter.TabIndex = 2;
+            this.Controls.Add(this.pnlBrand);
+            this.Controls.Add(this.pnlLogin);
+            this.Controls.Add(this.pnlFooter);
+            this.pnlBrand.Controls.Add(this.lblBrandSmall);
+            this.pnlBrand.Controls.Add(this.lblBrand);
+            this.pnlBrand.Controls.Add(this.pnlAccent);
+            this.pnlBrand.Controls.Add(this.lblBrandSubtitle);
+            this.pnlBrand.Controls.Add(this.lblBrandInfo);
+            this.pnlBrand.Controls.Add(this.lblTerminal);
+            this.pnlLogin.Controls.Add(this.lblWelcome);
+            this.pnlLogin.Controls.Add(this.lblInstruction);
+            this.pnlLogin.Controls.Add(this.lblUsername);
+            this.pnlLogin.Controls.Add(this.txtUsername);
+            this.pnlLogin.Controls.Add(this.lblPassword);
+            this.pnlLogin.Controls.Add(this.txtPassword);
+            this.pnlLogin.Controls.Add(this.chkShowPassword);
+            this.pnlLogin.Controls.Add(this.btnLogin);
+            this.pnlLogin.Controls.Add(this.btnExit);
+            this.pnlLogin.Controls.Add(this.lblStatus);
+            this.pnlFooter.Controls.Add(this.lblFooter);
+            // FrmLogin
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.ClientSize = new System.Drawing.Size(760, 460);
+            this.BackColor = System.Drawing.Color.FromArgb(255, 247, 237);
+            this.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.AcceptButton = this.btnLogin;
+            this.Name = "FrmLogin";
+            this.Text = "Urban Burger - Personel Girişi";
+            this.pnlBrand.ResumeLayout(false);
+            this.pnlLogin.ResumeLayout(false);
+            this.pnlLogin.PerformLayout();
+            this.pnlFooter.ResumeLayout(false);
+            this.ResumeLayout(false);
+        }
+        #endregion
+
+        private System.Windows.Forms.Panel pnlBrand;
+        private System.Windows.Forms.Panel pnlLogin;
+        private System.Windows.Forms.Panel pnlFooter;
+        private System.Windows.Forms.Label lblBrandSmall;
+        private System.Windows.Forms.Label lblBrand;
+        private System.Windows.Forms.Panel pnlAccent;
+        private System.Windows.Forms.Label lblBrandSubtitle;
+        private System.Windows.Forms.Label lblBrandInfo;
+        private System.Windows.Forms.Label lblTerminal;
+        private System.Windows.Forms.Label lblWelcome;
+        private System.Windows.Forms.Label lblInstruction;
+        private System.Windows.Forms.Label lblUsername;
+        private System.Windows.Forms.TextBox txtUsername;
+        private System.Windows.Forms.Label lblPassword;
+        private System.Windows.Forms.TextBox txtPassword;
+        private System.Windows.Forms.CheckBox chkShowPassword;
+        private System.Windows.Forms.Button btnLogin;
+        private System.Windows.Forms.Button btnExit;
+        private System.Windows.Forms.Label lblStatus;
+        private System.Windows.Forms.Label lblFooter;
+    }
+}
