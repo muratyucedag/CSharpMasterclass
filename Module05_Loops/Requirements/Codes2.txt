@@ -1,0 +1,24 @@
+﻿  timerWash.Stop();
+    timerElapsedTime.Stop();
+
+    prgPreWash.Value = 0;
+    prgFoam.Value = 0;
+    prgBrush.Value = 0;
+    prgRinse.Value = 0;
+    prgPolish.Value = 0;
+    prgDry.Value = 0;
+    prgOverall.Value = 0;
+
+    lblPreWashPercent.Text = "%0";
+    lblFoamPercent.Text = "%0";
+    lblBrushPercent.Text = "%0";
+    lblRinsePercent.Text = "%0";
+    lblPolishPercent.Text = "%0";
+    lblDryPercent.Text = "%0";
+    lblOverallPercent.Text = "%0";
+
+    second = 0;
+    minute = 0;
+
+    lblElapsedTime.Text = "00:00";
+    lblCurrentStage.Text = "Yıkama İptal Edildi";

@@ -1,0 +1,1234 @@
+﻿using System.Drawing;
+using System.Windows.Forms;
+
+namespace Module04_ConditionalStatements
+{
+    partial class FrmFastFoodOrder
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.pnlHeader = new Panel();
+            this.pnlHeaderAccent = new Panel();
+            this.lblBrand = new Label();
+            this.lblSubtitle = new Label();
+            this.lblCashierTitle = new Label();
+            this.lblCashierName = new Label();
+            this.lblRoleTitle = new Label();
+            this.lblCashierRole = new Label();
+            this.grpMenu = new GroupBox();
+            this.lblMenu = new Label();
+            this.cmbMenu = new ComboBox();
+            this.lblQuantity = new Label();
+            this.nudQuantity = new NumericUpDown();
+            this.grpSize = new GroupBox();
+            this.rdbRegular = new RadioButton();
+            this.rdbLarge = new RadioButton();
+            this.rdbXLarge = new RadioButton();
+            this.lblMenuPriceHeader = new Label();
+            this.lblHamburgerPrice = new Label();
+            this.lblChickenPrice = new Label();
+            this.lblVegetarianPrice = new Label();
+            this.picMenu = new PictureBox();
+            this.lblMenuImage = new Label();
+            this.grpExtras = new GroupBox();
+            this.chkCheese = new CheckBox();
+            this.chkFries = new CheckBox();
+            this.chkDrink = new CheckBox();
+            this.lblSpiceTitle = new Label();
+            this.lblSpiceLevel = new Label();
+            this.trkSpiceLevel = new TrackBar();
+            this.lblSpiceMin = new Label();
+            this.lblSpiceMax = new Label();
+            this.grpOrderInfo = new GroupBox();
+            this.lblCustomerName = new Label();
+            this.txtCustomerName = new TextBox();
+            this.lblPhone = new Label();
+            this.mskPhone = new MaskedTextBox();
+            this.lblOrderType = new Label();
+            this.cmbOrderType = new ComboBox();
+            this.lblPaymentType = new Label();
+            this.cmbPaymentType = new ComboBox();
+            this.lblCashReceived = new Label();
+            this.txtCashReceived = new TextBox();
+            this.chkLoyaltyMember = new CheckBox();
+            this.lblDeliveryRule = new Label();
+            this.grpNotesSummary = new GroupBox();
+            this.lblOrderNotes = new Label();
+            this.rtbOrderNotes = new RichTextBox();
+            this.lblReceipt = new Label();
+            this.lstOrderSummary = new ListBox();
+            this.grpCampaign = new GroupBox();
+            this.lblCouponCode = new Label();
+            this.txtCouponCode = new TextBox();
+            this.pnlCampaignRules = new Panel();
+            this.lblCampaignBurger = new Label();
+            this.lblCampaignMenu = new Label();
+            this.lblCampaignLoyalty = new Label();
+            this.lblCampaignNote = new Label();
+            this.grpTotals = new GroupBox();
+            this.lblMenuTotalTitle = new Label();
+            this.lblMenuTotal = new Label();
+            this.lblExtrasTotalTitle = new Label();
+            this.lblExtrasTotal = new Label();
+            this.lblDeliveryFeeTitle = new Label();
+            this.lblDeliveryFee = new Label();
+            this.lblSubtotalTitle = new Label();
+            this.lblSubtotal = new Label();
+            this.lblDiscountTitle = new Label();
+            this.lblDiscount = new Label();
+            this.pnlGrandTotal = new Panel();
+            this.lblTotalTitle = new Label();
+            this.lblTotalPrice = new Label();
+            this.lblChangeTitle = new Label();
+            this.lblChange = new Label();
+            this.pnlActions = new Panel();
+            this.btnCalculate = new Button();
+            this.btnConfirmOrder = new Button();
+            this.btnClear = new Button();
+            this.btnLogout = new Button();
+            this.pnlHeader.SuspendLayout();
+            this.pnlHeaderAccent.SuspendLayout();
+            this.grpMenu.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.nudQuantity)).BeginInit();
+            this.grpSize.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picMenu)).BeginInit();
+            this.grpExtras.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.trkSpiceLevel)).BeginInit();
+            this.grpOrderInfo.SuspendLayout();
+            this.grpNotesSummary.SuspendLayout();
+            this.grpCampaign.SuspendLayout();
+            this.pnlCampaignRules.SuspendLayout();
+            this.grpTotals.SuspendLayout();
+            this.pnlGrandTotal.SuspendLayout();
+            this.pnlActions.SuspendLayout();
+            this.SuspendLayout();
+
+            // pnlHeader
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Location = new Point(0, 0);
+            this.pnlHeader.Size = new Size(1150, 74);
+            this.pnlHeader.TabIndex = 0;
+            this.pnlHeader.BackColor = Color.FromArgb(35, 39, 35);
+            this.pnlHeader.TabStop = false;
+
+            // pnlHeaderAccent
+            this.pnlHeaderAccent.Name = "pnlHeaderAccent";
+            this.pnlHeaderAccent.Location = new Point(0, 0);
+            this.pnlHeaderAccent.Size = new Size(9, 74);
+            this.pnlHeaderAccent.TabIndex = 0;
+            this.pnlHeaderAccent.BackColor = Color.FromArgb(224, 88, 39);
+            this.pnlHeaderAccent.TabStop = false;
+
+            // lblBrand
+            this.lblBrand.Name = "lblBrand";
+            this.lblBrand.Location = new Point(23, 8);
+            this.lblBrand.Size = new Size(390, 34);
+            this.lblBrand.TabIndex = 1;
+            this.lblBrand.Text = "BUN & BITE";
+            this.lblBrand.Font = new Font("Segoe UI", 22F, FontStyle.Bold);
+            this.lblBrand.ForeColor = Color.White;
+            this.lblBrand.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBrand.AutoSize = false;
+            this.lblBrand.TabStop = false;
+
+            // lblSubtitle
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Location = new Point(25, 43);
+            this.lblSubtitle.Size = new Size(620, 22);
+            this.lblSubtitle.TabIndex = 2;
+            this.lblSubtitle.Text = "Fast Food Sipariş ve Kampanya Sistemi";
+            this.lblSubtitle.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lblSubtitle.ForeColor = Color.FromArgb(247, 181, 133);
+            this.lblSubtitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSubtitle.AutoSize = false;
+            this.lblSubtitle.TabStop = false;
+
+            // lblCashierTitle
+            this.lblCashierTitle.Name = "lblCashierTitle";
+            this.lblCashierTitle.Location = new Point(820, 8);
+            this.lblCashierTitle.Size = new Size(150, 24);
+            this.lblCashierTitle.TabIndex = 3;
+            this.lblCashierTitle.Text = "Personel:";
+            this.lblCashierTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCashierTitle.ForeColor = Color.FromArgb(206, 206, 200);
+            this.lblCashierTitle.TextAlign = ContentAlignment.MiddleRight;
+            this.lblCashierTitle.AutoSize = false;
+            this.lblCashierTitle.TabStop = false;
+
+            // lblCashierName
+            this.lblCashierName.Name = "lblCashierName";
+            this.lblCashierName.Location = new Point(978, 8);
+            this.lblCashierName.Size = new Size(150, 24);
+            this.lblCashierName.TabIndex = 4;
+            this.lblCashierName.Text = "—";
+            this.lblCashierName.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblCashierName.ForeColor = Color.White;
+            this.lblCashierName.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCashierName.AutoSize = false;
+            this.lblCashierName.TabStop = false;
+
+            // lblRoleTitle
+            this.lblRoleTitle.Name = "lblRoleTitle";
+            this.lblRoleTitle.Location = new Point(820, 36);
+            this.lblRoleTitle.Size = new Size(150, 24);
+            this.lblRoleTitle.TabIndex = 5;
+            this.lblRoleTitle.Text = "Rol:";
+            this.lblRoleTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRoleTitle.ForeColor = Color.FromArgb(206, 206, 200);
+            this.lblRoleTitle.TextAlign = ContentAlignment.MiddleRight;
+            this.lblRoleTitle.AutoSize = false;
+            this.lblRoleTitle.TabStop = false;
+
+            // lblCashierRole
+            this.lblCashierRole.Name = "lblCashierRole";
+            this.lblCashierRole.Location = new Point(978, 36);
+            this.lblCashierRole.Size = new Size(150, 24);
+            this.lblCashierRole.TabIndex = 6;
+            this.lblCashierRole.Text = "—";
+            this.lblCashierRole.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblCashierRole.ForeColor = Color.White;
+            this.lblCashierRole.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCashierRole.AutoSize = false;
+            this.lblCashierRole.TabStop = false;
+
+            // grpMenu
+            this.grpMenu.Name = "grpMenu";
+            this.grpMenu.Location = new Point(16, 86);
+            this.grpMenu.Size = new Size(360, 314);
+            this.grpMenu.TabIndex = 1;
+            this.grpMenu.Text = "Menü Seçimi";
+            this.grpMenu.BackColor = Color.White;
+            this.grpMenu.ForeColor = Color.FromArgb(35, 39, 35);
+            this.grpMenu.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpMenu.TabStop = false;
+
+            // lblMenu
+            this.lblMenu.Name = "lblMenu";
+            this.lblMenu.Location = new Point(12, 28);
+            this.lblMenu.Size = new Size(95, 25);
+            this.lblMenu.TabIndex = 0;
+            this.lblMenu.Text = "Menü:";
+            this.lblMenu.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblMenu.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblMenu.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblMenu.AutoSize = false;
+            this.lblMenu.TabStop = false;
+
+            // cmbMenu
+            this.cmbMenu.Name = "cmbMenu";
+            this.cmbMenu.Location = new Point(110, 28);
+            this.cmbMenu.Size = new Size(236, 26);
+            this.cmbMenu.TabIndex = 1;
+            this.cmbMenu.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.cmbMenu.ForeColor = Color.FromArgb(44, 44, 40);
+            this.cmbMenu.BackColor = Color.White;
+            this.cmbMenu.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbMenu.Items.AddRange(new object[] { "Klasik Hamburger", "Tavuk Burger", "Vejetaryen Burger" });
+            this.cmbMenu.SelectedIndex = 0;
+
+            // lblQuantity
+            this.lblQuantity.Name = "lblQuantity";
+            this.lblQuantity.Location = new Point(12, 61);
+            this.lblQuantity.Size = new Size(95, 25);
+            this.lblQuantity.TabIndex = 2;
+            this.lblQuantity.Text = "Adet:";
+            this.lblQuantity.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblQuantity.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblQuantity.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblQuantity.AutoSize = false;
+            this.lblQuantity.TabStop = false;
+
+            // nudQuantity
+            this.nudQuantity.Name = "nudQuantity";
+            this.nudQuantity.Location = new Point(110, 61);
+            this.nudQuantity.Size = new Size(100, 26);
+            this.nudQuantity.TabIndex = 3;
+            this.nudQuantity.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.nudQuantity.ForeColor = Color.FromArgb(44, 44, 40);
+            this.nudQuantity.BackColor = Color.White;
+            this.nudQuantity.Minimum = 1M;
+            this.nudQuantity.Maximum = 10M;
+            this.nudQuantity.Value = 1M;
+            this.nudQuantity.TextAlign = HorizontalAlignment.Center;
+
+            // grpSize
+            this.grpSize.Name = "grpSize";
+            this.grpSize.Location = new Point(12, 96);
+            this.grpSize.Size = new Size(334, 66);
+            this.grpSize.TabIndex = 4;
+            this.grpSize.Text = "Menü Boyutu";
+            this.grpSize.BackColor = Color.White;
+            this.grpSize.ForeColor = Color.FromArgb(35, 39, 35);
+            this.grpSize.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpSize.TabStop = false;
+
+            // rdbRegular
+            this.rdbRegular.Name = "rdbRegular";
+            this.rdbRegular.Location = new Point(10, 26);
+            this.rdbRegular.Size = new Size(99, 24);
+            this.rdbRegular.TabIndex = 0;
+            this.rdbRegular.Text = "Normal";
+            this.rdbRegular.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.rdbRegular.ForeColor = Color.FromArgb(44, 44, 40);
+            this.rdbRegular.Checked = true;
+            this.rdbRegular.UseVisualStyleBackColor = true;
+
+            // rdbLarge
+            this.rdbLarge.Name = "rdbLarge";
+            this.rdbLarge.Location = new Point(111, 26);
+            this.rdbLarge.Size = new Size(107, 24);
+            this.rdbLarge.TabIndex = 1;
+            this.rdbLarge.Text = "Büyük +40";
+            this.rdbLarge.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.rdbLarge.ForeColor = Color.FromArgb(44, 44, 40);
+            this.rdbLarge.Checked = false;
+            this.rdbLarge.UseVisualStyleBackColor = true;
+
+            // rdbXLarge
+            this.rdbXLarge.Name = "rdbXLarge";
+            this.rdbXLarge.Location = new Point(220, 26);
+            this.rdbXLarge.Size = new Size(108, 24);
+            this.rdbXLarge.TabIndex = 2;
+            this.rdbXLarge.Text = "XL +70";
+            this.rdbXLarge.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.rdbXLarge.ForeColor = Color.FromArgb(44, 44, 40);
+            this.rdbXLarge.Checked = false;
+            this.rdbXLarge.UseVisualStyleBackColor = true;
+
+            // lblMenuPriceHeader
+            this.lblMenuPriceHeader.Name = "lblMenuPriceHeader";
+            this.lblMenuPriceHeader.Location = new Point(12, 171);
+            this.lblMenuPriceHeader.Size = new Size(194, 22);
+            this.lblMenuPriceHeader.TabIndex = 5;
+            this.lblMenuPriceHeader.Text = "Başlangıç fiyatları";
+            this.lblMenuPriceHeader.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblMenuPriceHeader.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblMenuPriceHeader.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblMenuPriceHeader.AutoSize = false;
+            this.lblMenuPriceHeader.TabStop = false;
+
+            // lblHamburgerPrice
+            this.lblHamburgerPrice.Name = "lblHamburgerPrice";
+            this.lblHamburgerPrice.Location = new Point(12, 197);
+            this.lblHamburgerPrice.Size = new Size(194, 25);
+            this.lblHamburgerPrice.TabIndex = 6;
+            this.lblHamburgerPrice.Text = "Klasik Hamburger · 250 TL";
+            this.lblHamburgerPrice.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblHamburgerPrice.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblHamburgerPrice.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblHamburgerPrice.AutoSize = false;
+            this.lblHamburgerPrice.TabStop = false;
+
+            // lblChickenPrice
+            this.lblChickenPrice.Name = "lblChickenPrice";
+            this.lblChickenPrice.Location = new Point(12, 226);
+            this.lblChickenPrice.Size = new Size(194, 25);
+            this.lblChickenPrice.TabIndex = 7;
+            this.lblChickenPrice.Text = "Tavuk Burger · 220 TL";
+            this.lblChickenPrice.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblChickenPrice.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblChickenPrice.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblChickenPrice.AutoSize = false;
+            this.lblChickenPrice.TabStop = false;
+
+            // lblVegetarianPrice
+            this.lblVegetarianPrice.Name = "lblVegetarianPrice";
+            this.lblVegetarianPrice.Location = new Point(12, 255);
+            this.lblVegetarianPrice.Size = new Size(194, 25);
+            this.lblVegetarianPrice.TabIndex = 8;
+            this.lblVegetarianPrice.Text = "Vejetaryen · 200 TL";
+            this.lblVegetarianPrice.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblVegetarianPrice.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblVegetarianPrice.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblVegetarianPrice.AutoSize = false;
+            this.lblVegetarianPrice.TabStop = false;
+
+            // picMenu
+            this.picMenu.Name = "picMenu";
+            this.picMenu.Location = new Point(212, 175);
+            this.picMenu.Size = new Size(134, 106);
+            this.picMenu.TabIndex = 9;
+            this.picMenu.BackColor = Color.FromArgb(252, 245, 233);
+            this.picMenu.BorderStyle = BorderStyle.FixedSingle;
+            this.picMenu.SizeMode = PictureBoxSizeMode.Zoom;
+            this.picMenu.TabStop = false;
+
+            // lblMenuImage
+            this.lblMenuImage.Name = "lblMenuImage";
+            this.lblMenuImage.Location = new Point(212, 284);
+            this.lblMenuImage.Size = new Size(134, 20);
+            this.lblMenuImage.TabIndex = 10;
+            this.lblMenuImage.Text = "Menü görseli";
+            this.lblMenuImage.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblMenuImage.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblMenuImage.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblMenuImage.AutoSize = false;
+            this.lblMenuImage.TabStop = false;
+
+            // grpExtras
+            this.grpExtras.Name = "grpExtras";
+            this.grpExtras.Location = new Point(388, 86);
+            this.grpExtras.Size = new Size(354, 228);
+            this.grpExtras.TabIndex = 2;
+            this.grpExtras.Text = "Ekstralar ve Sos";
+            this.grpExtras.BackColor = Color.White;
+            this.grpExtras.ForeColor = Color.FromArgb(35, 39, 35);
+            this.grpExtras.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpExtras.TabStop = false;
+
+            // chkCheese
+            this.chkCheese.Name = "chkCheese";
+            this.chkCheese.Location = new Point(12, 27);
+            this.chkCheese.Size = new Size(330, 24);
+            this.chkCheese.TabIndex = 0;
+            this.chkCheese.Text = "Ekstra peynir (+25 TL)";
+            this.chkCheese.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkCheese.ForeColor = Color.FromArgb(44, 44, 40);
+            this.chkCheese.Checked = false;
+            this.chkCheese.UseVisualStyleBackColor = true;
+
+            // chkFries
+            this.chkFries.Name = "chkFries";
+            this.chkFries.Location = new Point(12, 56);
+            this.chkFries.Size = new Size(330, 24);
+            this.chkFries.TabIndex = 1;
+            this.chkFries.Text = "Ekstra patates (+35 TL)";
+            this.chkFries.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkFries.ForeColor = Color.FromArgb(44, 44, 40);
+            this.chkFries.Checked = false;
+            this.chkFries.UseVisualStyleBackColor = true;
+
+            // chkDrink
+            this.chkDrink.Name = "chkDrink";
+            this.chkDrink.Location = new Point(12, 85);
+            this.chkDrink.Size = new Size(330, 24);
+            this.chkDrink.TabIndex = 2;
+            this.chkDrink.Text = "Ekstra içecek (+30 TL)";
+            this.chkDrink.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkDrink.ForeColor = Color.FromArgb(44, 44, 40);
+            this.chkDrink.Checked = false;
+            this.chkDrink.UseVisualStyleBackColor = true;
+
+            // lblSpiceTitle
+            this.lblSpiceTitle.Name = "lblSpiceTitle";
+            this.lblSpiceTitle.Location = new Point(12, 118);
+            this.lblSpiceTitle.Size = new Size(140, 25);
+            this.lblSpiceTitle.TabIndex = 3;
+            this.lblSpiceTitle.Text = "Acı seviyesi:";
+            this.lblSpiceTitle.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblSpiceTitle.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblSpiceTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSpiceTitle.AutoSize = false;
+            this.lblSpiceTitle.TabStop = false;
+
+            // lblSpiceLevel
+            this.lblSpiceLevel.Name = "lblSpiceLevel";
+            this.lblSpiceLevel.Location = new Point(160, 118);
+            this.lblSpiceLevel.Size = new Size(182, 25);
+            this.lblSpiceLevel.TabIndex = 4;
+            this.lblSpiceLevel.Text = "Hafif";
+            this.lblSpiceLevel.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblSpiceLevel.ForeColor = Color.FromArgb(176, 62, 24);
+            this.lblSpiceLevel.TextAlign = ContentAlignment.MiddleRight;
+            this.lblSpiceLevel.AutoSize = false;
+            this.lblSpiceLevel.TabStop = false;
+
+            // trkSpiceLevel
+            this.trkSpiceLevel.Name = "trkSpiceLevel";
+            this.trkSpiceLevel.Location = new Point(12, 146);
+            this.trkSpiceLevel.Size = new Size(330, 45);
+            this.trkSpiceLevel.TabIndex = 5;
+            this.trkSpiceLevel.BackColor = Color.White;
+            this.trkSpiceLevel.Minimum = 0;
+            this.trkSpiceLevel.Maximum = 3;
+            this.trkSpiceLevel.Value = 1;
+            this.trkSpiceLevel.TickFrequency = 1;
+            this.trkSpiceLevel.SmallChange = 1;
+            this.trkSpiceLevel.LargeChange = 1;
+
+            // lblSpiceMin
+            this.lblSpiceMin.Name = "lblSpiceMin";
+            this.lblSpiceMin.Location = new Point(12, 193);
+            this.lblSpiceMin.Size = new Size(115, 22);
+            this.lblSpiceMin.TabIndex = 6;
+            this.lblSpiceMin.Text = "0 · Acısız";
+            this.lblSpiceMin.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSpiceMin.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblSpiceMin.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSpiceMin.AutoSize = false;
+            this.lblSpiceMin.TabStop = false;
+
+            // lblSpiceMax
+            this.lblSpiceMax.Name = "lblSpiceMax";
+            this.lblSpiceMax.Location = new Point(222, 193);
+            this.lblSpiceMax.Size = new Size(120, 22);
+            this.lblSpiceMax.TabIndex = 7;
+            this.lblSpiceMax.Text = "3 · Çok acı";
+            this.lblSpiceMax.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSpiceMax.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblSpiceMax.TextAlign = ContentAlignment.MiddleRight;
+            this.lblSpiceMax.AutoSize = false;
+            this.lblSpiceMax.TabStop = false;
+
+            // grpOrderInfo
+            this.grpOrderInfo.Name = "grpOrderInfo";
+            this.grpOrderInfo.Location = new Point(388, 326);
+            this.grpOrderInfo.Size = new Size(354, 299);
+            this.grpOrderInfo.TabIndex = 3;
+            this.grpOrderInfo.Text = "Müşteri ve Ödeme";
+            this.grpOrderInfo.BackColor = Color.White;
+            this.grpOrderInfo.ForeColor = Color.FromArgb(35, 39, 35);
+            this.grpOrderInfo.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpOrderInfo.TabStop = false;
+
+            // lblCustomerName
+            this.lblCustomerName.Name = "lblCustomerName";
+            this.lblCustomerName.Location = new Point(12, 28);
+            this.lblCustomerName.Size = new Size(130, 25);
+            this.lblCustomerName.TabIndex = 0;
+            this.lblCustomerName.Text = "Müşteri adı:";
+            this.lblCustomerName.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCustomerName.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblCustomerName.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCustomerName.AutoSize = false;
+            this.lblCustomerName.TabStop = false;
+
+            // txtCustomerName
+            this.txtCustomerName.Name = "txtCustomerName";
+            this.txtCustomerName.Location = new Point(145, 28);
+            this.txtCustomerName.Size = new Size(197, 26);
+            this.txtCustomerName.TabIndex = 1;
+            this.txtCustomerName.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtCustomerName.ForeColor = Color.FromArgb(44, 44, 40);
+            this.txtCustomerName.BackColor = Color.White;
+            this.txtCustomerName.Text = "";
+
+            // lblPhone
+            this.lblPhone.Name = "lblPhone";
+            this.lblPhone.Location = new Point(12, 62);
+            this.lblPhone.Size = new Size(130, 25);
+            this.lblPhone.TabIndex = 2;
+            this.lblPhone.Text = "Telefon:";
+            this.lblPhone.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPhone.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblPhone.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPhone.AutoSize = false;
+            this.lblPhone.TabStop = false;
+
+            // mskPhone
+            this.mskPhone.Name = "mskPhone";
+            this.mskPhone.Location = new Point(145, 62);
+            this.mskPhone.Size = new Size(197, 25);
+            this.mskPhone.TabIndex = 3;
+            this.mskPhone.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.mskPhone.ForeColor = Color.FromArgb(44, 44, 40);
+            this.mskPhone.BackColor = Color.White;
+            this.mskPhone.Mask = "(000) 000 00 00";
+
+            // lblOrderType
+            this.lblOrderType.Name = "lblOrderType";
+            this.lblOrderType.Location = new Point(12, 96);
+            this.lblOrderType.Size = new Size(130, 25);
+            this.lblOrderType.TabIndex = 4;
+            this.lblOrderType.Text = "Sipariş türü:";
+            this.lblOrderType.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblOrderType.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblOrderType.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblOrderType.AutoSize = false;
+            this.lblOrderType.TabStop = false;
+
+            // cmbOrderType
+            this.cmbOrderType.Name = "cmbOrderType";
+            this.cmbOrderType.Location = new Point(145, 96);
+            this.cmbOrderType.Size = new Size(197, 26);
+            this.cmbOrderType.TabIndex = 5;
+            this.cmbOrderType.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.cmbOrderType.ForeColor = Color.FromArgb(44, 44, 40);
+            this.cmbOrderType.BackColor = Color.White;
+            this.cmbOrderType.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbOrderType.Items.AddRange(new object[] { "Restoranda", "Paket Servis", "Adrese Teslim" });
+            this.cmbOrderType.SelectedIndex = 0;
+
+            // lblPaymentType
+            this.lblPaymentType.Name = "lblPaymentType";
+            this.lblPaymentType.Location = new Point(12, 130);
+            this.lblPaymentType.Size = new Size(130, 25);
+            this.lblPaymentType.TabIndex = 6;
+            this.lblPaymentType.Text = "Ödeme türü:";
+            this.lblPaymentType.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPaymentType.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblPaymentType.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPaymentType.AutoSize = false;
+            this.lblPaymentType.TabStop = false;
+
+            // cmbPaymentType
+            this.cmbPaymentType.Name = "cmbPaymentType";
+            this.cmbPaymentType.Location = new Point(145, 130);
+            this.cmbPaymentType.Size = new Size(197, 26);
+            this.cmbPaymentType.TabIndex = 7;
+            this.cmbPaymentType.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.cmbPaymentType.ForeColor = Color.FromArgb(44, 44, 40);
+            this.cmbPaymentType.BackColor = Color.White;
+            this.cmbPaymentType.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbPaymentType.Items.AddRange(new object[] { "Nakit", "Kredi Kartı" });
+            this.cmbPaymentType.SelectedIndex = 0;
+
+            // lblCashReceived
+            this.lblCashReceived.Name = "lblCashReceived";
+            this.lblCashReceived.Location = new Point(12, 164);
+            this.lblCashReceived.Size = new Size(130, 25);
+            this.lblCashReceived.TabIndex = 8;
+            this.lblCashReceived.Text = "Alınan nakit (TL):";
+            this.lblCashReceived.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCashReceived.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblCashReceived.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCashReceived.AutoSize = false;
+            this.lblCashReceived.TabStop = false;
+
+            // txtCashReceived
+            this.txtCashReceived.Name = "txtCashReceived";
+            this.txtCashReceived.Location = new Point(145, 164);
+            this.txtCashReceived.Size = new Size(197, 26);
+            this.txtCashReceived.TabIndex = 9;
+            this.txtCashReceived.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtCashReceived.ForeColor = Color.FromArgb(44, 44, 40);
+            this.txtCashReceived.BackColor = Color.White;
+            this.txtCashReceived.Text = "0";
+
+            // chkLoyaltyMember
+            this.chkLoyaltyMember.Name = "chkLoyaltyMember";
+            this.chkLoyaltyMember.Location = new Point(12, 205);
+            this.chkLoyaltyMember.Size = new Size(330, 25);
+            this.chkLoyaltyMember.TabIndex = 10;
+            this.chkLoyaltyMember.Text = "Sadakat üyesi";
+            this.chkLoyaltyMember.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkLoyaltyMember.ForeColor = Color.FromArgb(44, 44, 40);
+            this.chkLoyaltyMember.Checked = false;
+            this.chkLoyaltyMember.UseVisualStyleBackColor = true;
+
+            // lblDeliveryRule
+            this.lblDeliveryRule.Name = "lblDeliveryRule";
+            this.lblDeliveryRule.Location = new Point(12, 240);
+            this.lblDeliveryRule.Size = new Size(330, 40);
+            this.lblDeliveryRule.TabIndex = 11;
+            this.lblDeliveryRule.Text = "Adrese teslim: +50 TL\nRestoranda / paket servis: ücretsiz";
+            this.lblDeliveryRule.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDeliveryRule.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblDeliveryRule.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDeliveryRule.AutoSize = false;
+            this.lblDeliveryRule.TabStop = false;
+
+            // grpNotesSummary
+            this.grpNotesSummary.Name = "grpNotesSummary";
+            this.grpNotesSummary.Location = new Point(16, 412);
+            this.grpNotesSummary.Size = new Size(360, 213);
+            this.grpNotesSummary.TabIndex = 4;
+            this.grpNotesSummary.Text = "Sipariş Notu ve Özeti";
+            this.grpNotesSummary.BackColor = Color.White;
+            this.grpNotesSummary.ForeColor = Color.FromArgb(35, 39, 35);
+            this.grpNotesSummary.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpNotesSummary.TabStop = false;
+
+            // lblOrderNotes
+            this.lblOrderNotes.Name = "lblOrderNotes";
+            this.lblOrderNotes.Location = new Point(12, 24);
+            this.lblOrderNotes.Size = new Size(334, 20);
+            this.lblOrderNotes.TabIndex = 0;
+            this.lblOrderNotes.Text = "Müşteri notu";
+            this.lblOrderNotes.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblOrderNotes.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblOrderNotes.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblOrderNotes.AutoSize = false;
+            this.lblOrderNotes.TabStop = false;
+
+            // rtbOrderNotes
+            this.rtbOrderNotes.Name = "rtbOrderNotes";
+            this.rtbOrderNotes.Location = new Point(12, 46);
+            this.rtbOrderNotes.Size = new Size(334, 52);
+            this.rtbOrderNotes.TabIndex = 1;
+            this.rtbOrderNotes.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.rtbOrderNotes.ForeColor = Color.FromArgb(44, 44, 40);
+            this.rtbOrderNotes.BackColor = Color.White;
+            this.rtbOrderNotes.Text = "";
+            this.rtbOrderNotes.BorderStyle = BorderStyle.FixedSingle;
+
+            // lblReceipt
+            this.lblReceipt.Name = "lblReceipt";
+            this.lblReceipt.Location = new Point(12, 102);
+            this.lblReceipt.Size = new Size(334, 20);
+            this.lblReceipt.TabIndex = 2;
+            this.lblReceipt.Text = "Sipariş özeti";
+            this.lblReceipt.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblReceipt.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblReceipt.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblReceipt.AutoSize = false;
+            this.lblReceipt.TabStop = false;
+
+            // lstOrderSummary
+            this.lstOrderSummary.Name = "lstOrderSummary";
+            this.lstOrderSummary.Location = new Point(12, 125);
+            this.lstOrderSummary.Size = new Size(334, 75);
+            this.lstOrderSummary.TabIndex = 3;
+            this.lstOrderSummary.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lstOrderSummary.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lstOrderSummary.BackColor = Color.White;
+            this.lstOrderSummary.IntegralHeight = false;
+            this.lstOrderSummary.HorizontalScrollbar = true;
+
+            // grpCampaign
+            this.grpCampaign.Name = "grpCampaign";
+            this.grpCampaign.Location = new Point(754, 86);
+            this.grpCampaign.Size = new Size(380, 214);
+            this.grpCampaign.TabIndex = 5;
+            this.grpCampaign.Text = "Kampanyalar";
+            this.grpCampaign.BackColor = Color.White;
+            this.grpCampaign.ForeColor = Color.FromArgb(35, 39, 35);
+            this.grpCampaign.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpCampaign.TabStop = false;
+
+            // lblCouponCode
+            this.lblCouponCode.Name = "lblCouponCode";
+            this.lblCouponCode.Location = new Point(12, 26);
+            this.lblCouponCode.Size = new Size(113, 26);
+            this.lblCouponCode.TabIndex = 0;
+            this.lblCouponCode.Text = "Kupon kodu:";
+            this.lblCouponCode.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCouponCode.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblCouponCode.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCouponCode.AutoSize = false;
+            this.lblCouponCode.TabStop = false;
+
+            // txtCouponCode
+            this.txtCouponCode.Name = "txtCouponCode";
+            this.txtCouponCode.Location = new Point(128, 26);
+            this.txtCouponCode.Size = new Size(240, 26);
+            this.txtCouponCode.TabIndex = 1;
+            this.txtCouponCode.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtCouponCode.ForeColor = Color.FromArgb(44, 44, 40);
+            this.txtCouponCode.BackColor = Color.White;
+            this.txtCouponCode.Text = "";
+            this.txtCouponCode.CharacterCasing = CharacterCasing.Upper;
+
+            // pnlCampaignRules
+            this.pnlCampaignRules.Name = "pnlCampaignRules";
+            this.pnlCampaignRules.Location = new Point(12, 64);
+            this.pnlCampaignRules.Size = new Size(356, 104);
+            this.pnlCampaignRules.TabIndex = 2;
+            this.pnlCampaignRules.BackColor = Color.FromArgb(252, 245, 233);
+            this.pnlCampaignRules.TabStop = false;
+
+            // lblCampaignBurger
+            this.lblCampaignBurger.Name = "lblCampaignBurger";
+            this.lblCampaignBurger.Location = new Point(10, 6);
+            this.lblCampaignBurger.Size = new Size(336, 27);
+            this.lblCampaignBurger.TabIndex = 0;
+            this.lblCampaignBurger.Text = "BURGER10  ·  Klasik Hamburger, 2+ adet: %10";
+            this.lblCampaignBurger.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblCampaignBurger.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblCampaignBurger.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCampaignBurger.AutoSize = false;
+            this.lblCampaignBurger.TabStop = false;
+
+            // lblCampaignMenu
+            this.lblCampaignMenu.Name = "lblCampaignMenu";
+            this.lblCampaignMenu.Location = new Point(10, 37);
+            this.lblCampaignMenu.Size = new Size(336, 27);
+            this.lblCampaignMenu.TabIndex = 1;
+            this.lblCampaignMenu.Text = "MENU15  ·  Ara toplam ≥ 750 TL: %15";
+            this.lblCampaignMenu.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblCampaignMenu.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblCampaignMenu.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCampaignMenu.AutoSize = false;
+            this.lblCampaignMenu.TabStop = false;
+
+            // lblCampaignLoyalty
+            this.lblCampaignLoyalty.Name = "lblCampaignLoyalty";
+            this.lblCampaignLoyalty.Location = new Point(10, 68);
+            this.lblCampaignLoyalty.Size = new Size(336, 27);
+            this.lblCampaignLoyalty.TabIndex = 2;
+            this.lblCampaignLoyalty.Text = "Sadakat üyesi, kuponsuz: %5";
+            this.lblCampaignLoyalty.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblCampaignLoyalty.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblCampaignLoyalty.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCampaignLoyalty.AutoSize = false;
+            this.lblCampaignLoyalty.TabStop = false;
+
+            // lblCampaignNote
+            this.lblCampaignNote.Name = "lblCampaignNote";
+            this.lblCampaignNote.Location = new Point(12, 173);
+            this.lblCampaignNote.Size = new Size(356, 28);
+            this.lblCampaignNote.TabIndex = 3;
+            this.lblCampaignNote.Text = "İndirimler birleştirilemez.";
+            this.lblCampaignNote.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCampaignNote.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblCampaignNote.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCampaignNote.AutoSize = false;
+            this.lblCampaignNote.TabStop = false;
+
+            // grpTotals
+            this.grpTotals.Name = "grpTotals";
+            this.grpTotals.Location = new Point(754, 312);
+            this.grpTotals.Size = new Size(380, 313);
+            this.grpTotals.TabIndex = 6;
+            this.grpTotals.Text = "Hesap ve Tahsilat";
+            this.grpTotals.BackColor = Color.White;
+            this.grpTotals.ForeColor = Color.FromArgb(35, 39, 35);
+            this.grpTotals.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpTotals.TabStop = false;
+
+            // lblMenuTotalTitle
+            this.lblMenuTotalTitle.Name = "lblMenuTotalTitle";
+            this.lblMenuTotalTitle.Location = new Point(12, 27);
+            this.lblMenuTotalTitle.Size = new Size(222, 26);
+            this.lblMenuTotalTitle.TabIndex = 0;
+            this.lblMenuTotalTitle.Text = "Menü bedeli:";
+            this.lblMenuTotalTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblMenuTotalTitle.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblMenuTotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblMenuTotalTitle.AutoSize = false;
+            this.lblMenuTotalTitle.TabStop = false;
+
+            // lblMenuTotal
+            this.lblMenuTotal.Name = "lblMenuTotal";
+            this.lblMenuTotal.Location = new Point(236, 27);
+            this.lblMenuTotal.Size = new Size(130, 26);
+            this.lblMenuTotal.TabIndex = 1;
+            this.lblMenuTotal.Text = "0,00 TL";
+            this.lblMenuTotal.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblMenuTotal.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblMenuTotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblMenuTotal.AutoSize = false;
+            this.lblMenuTotal.TabStop = false;
+
+            // lblExtrasTotalTitle
+            this.lblExtrasTotalTitle.Name = "lblExtrasTotalTitle";
+            this.lblExtrasTotalTitle.Location = new Point(12, 58);
+            this.lblExtrasTotalTitle.Size = new Size(222, 26);
+            this.lblExtrasTotalTitle.TabIndex = 2;
+            this.lblExtrasTotalTitle.Text = "Ekstralar:";
+            this.lblExtrasTotalTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblExtrasTotalTitle.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblExtrasTotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblExtrasTotalTitle.AutoSize = false;
+            this.lblExtrasTotalTitle.TabStop = false;
+
+            // lblExtrasTotal
+            this.lblExtrasTotal.Name = "lblExtrasTotal";
+            this.lblExtrasTotal.Location = new Point(236, 58);
+            this.lblExtrasTotal.Size = new Size(130, 26);
+            this.lblExtrasTotal.TabIndex = 3;
+            this.lblExtrasTotal.Text = "0,00 TL";
+            this.lblExtrasTotal.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblExtrasTotal.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblExtrasTotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblExtrasTotal.AutoSize = false;
+            this.lblExtrasTotal.TabStop = false;
+
+            // lblDeliveryFeeTitle
+            this.lblDeliveryFeeTitle.Name = "lblDeliveryFeeTitle";
+            this.lblDeliveryFeeTitle.Location = new Point(12, 89);
+            this.lblDeliveryFeeTitle.Size = new Size(222, 26);
+            this.lblDeliveryFeeTitle.TabIndex = 4;
+            this.lblDeliveryFeeTitle.Text = "Teslimat bedeli:";
+            this.lblDeliveryFeeTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDeliveryFeeTitle.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblDeliveryFeeTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDeliveryFeeTitle.AutoSize = false;
+            this.lblDeliveryFeeTitle.TabStop = false;
+
+            // lblDeliveryFee
+            this.lblDeliveryFee.Name = "lblDeliveryFee";
+            this.lblDeliveryFee.Location = new Point(236, 89);
+            this.lblDeliveryFee.Size = new Size(130, 26);
+            this.lblDeliveryFee.TabIndex = 5;
+            this.lblDeliveryFee.Text = "0,00 TL";
+            this.lblDeliveryFee.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblDeliveryFee.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblDeliveryFee.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDeliveryFee.AutoSize = false;
+            this.lblDeliveryFee.TabStop = false;
+
+            // lblSubtotalTitle
+            this.lblSubtotalTitle.Name = "lblSubtotalTitle";
+            this.lblSubtotalTitle.Location = new Point(12, 120);
+            this.lblSubtotalTitle.Size = new Size(222, 26);
+            this.lblSubtotalTitle.TabIndex = 6;
+            this.lblSubtotalTitle.Text = "Ara toplam:";
+            this.lblSubtotalTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSubtotalTitle.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblSubtotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSubtotalTitle.AutoSize = false;
+            this.lblSubtotalTitle.TabStop = false;
+
+            // lblSubtotal
+            this.lblSubtotal.Name = "lblSubtotal";
+            this.lblSubtotal.Location = new Point(236, 120);
+            this.lblSubtotal.Size = new Size(130, 26);
+            this.lblSubtotal.TabIndex = 7;
+            this.lblSubtotal.Text = "0,00 TL";
+            this.lblSubtotal.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblSubtotal.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblSubtotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblSubtotal.AutoSize = false;
+            this.lblSubtotal.TabStop = false;
+
+            // lblDiscountTitle
+            this.lblDiscountTitle.Name = "lblDiscountTitle";
+            this.lblDiscountTitle.Location = new Point(12, 151);
+            this.lblDiscountTitle.Size = new Size(222, 26);
+            this.lblDiscountTitle.TabIndex = 8;
+            this.lblDiscountTitle.Text = "İndirim:";
+            this.lblDiscountTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDiscountTitle.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblDiscountTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDiscountTitle.AutoSize = false;
+            this.lblDiscountTitle.TabStop = false;
+
+            // lblDiscount
+            this.lblDiscount.Name = "lblDiscount";
+            this.lblDiscount.Location = new Point(236, 151);
+            this.lblDiscount.Size = new Size(130, 26);
+            this.lblDiscount.TabIndex = 9;
+            this.lblDiscount.Text = "0,00 TL";
+            this.lblDiscount.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblDiscount.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblDiscount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDiscount.AutoSize = false;
+            this.lblDiscount.TabStop = false;
+
+            // pnlGrandTotal
+            this.pnlGrandTotal.Name = "pnlGrandTotal";
+            this.pnlGrandTotal.Location = new Point(12, 190);
+            this.pnlGrandTotal.Size = new Size(356, 65);
+            this.pnlGrandTotal.TabIndex = 10;
+            this.pnlGrandTotal.BackColor = Color.FromArgb(35, 39, 35);
+            this.pnlGrandTotal.TabStop = false;
+
+            // lblTotalTitle
+            this.lblTotalTitle.Name = "lblTotalTitle";
+            this.lblTotalTitle.Location = new Point(12, 5);
+            this.lblTotalTitle.Size = new Size(332, 22);
+            this.lblTotalTitle.TabIndex = 0;
+            this.lblTotalTitle.Text = "ÖDENECEK TUTAR";
+            this.lblTotalTitle.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblTotalTitle.ForeColor = Color.FromArgb(247, 181, 133);
+            this.lblTotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblTotalTitle.AutoSize = false;
+            this.lblTotalTitle.TabStop = false;
+
+            // lblTotalPrice
+            this.lblTotalPrice.Name = "lblTotalPrice";
+            this.lblTotalPrice.Location = new Point(12, 27);
+            this.lblTotalPrice.Size = new Size(332, 33);
+            this.lblTotalPrice.TabIndex = 1;
+            this.lblTotalPrice.Text = "0,00 TL";
+            this.lblTotalPrice.Font = new Font("Segoe UI", 21F, FontStyle.Bold);
+            this.lblTotalPrice.ForeColor = Color.White;
+            this.lblTotalPrice.TextAlign = ContentAlignment.MiddleRight;
+            this.lblTotalPrice.AutoSize = false;
+            this.lblTotalPrice.TabStop = false;
+
+            // lblChangeTitle
+            this.lblChangeTitle.Name = "lblChangeTitle";
+            this.lblChangeTitle.Location = new Point(12, 268);
+            this.lblChangeTitle.Size = new Size(222, 26);
+            this.lblChangeTitle.TabIndex = 11;
+            this.lblChangeTitle.Text = "Para üstü:";
+            this.lblChangeTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblChangeTitle.ForeColor = Color.FromArgb(104, 100, 94);
+            this.lblChangeTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblChangeTitle.AutoSize = false;
+            this.lblChangeTitle.TabStop = false;
+
+            // lblChange
+            this.lblChange.Name = "lblChange";
+            this.lblChange.Location = new Point(236, 268);
+            this.lblChange.Size = new Size(130, 26);
+            this.lblChange.TabIndex = 12;
+            this.lblChange.Text = "0,00 TL";
+            this.lblChange.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblChange.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblChange.TextAlign = ContentAlignment.MiddleRight;
+            this.lblChange.AutoSize = false;
+            this.lblChange.TabStop = false;
+
+            // pnlActions
+            this.pnlActions.Name = "pnlActions";
+            this.pnlActions.Location = new Point(16, 637);
+            this.pnlActions.Size = new Size(1118, 44);
+            this.pnlActions.TabIndex = 7;
+            this.pnlActions.BackColor = Color.FromArgb(235, 230, 222);
+            this.pnlActions.TabStop = false;
+
+            // btnCalculate
+            this.btnCalculate.Name = "btnCalculate";
+            this.btnCalculate.Location = new Point(8, 5);
+            this.btnCalculate.Size = new Size(270, 34);
+            this.btnCalculate.TabIndex = 0;
+            this.btnCalculate.Text = "Hesapla";
+            this.btnCalculate.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnCalculate.BackColor = Color.FromArgb(176, 62, 24);
+            this.btnCalculate.ForeColor = Color.White;
+            this.btnCalculate.FlatStyle = FlatStyle.Flat;
+            this.btnCalculate.UseVisualStyleBackColor = false;
+            this.btnCalculate.Cursor = Cursors.Hand;
+            this.btnCalculate.FlatAppearance.BorderSize = 0;
+
+            // btnConfirmOrder
+            this.btnConfirmOrder.Name = "btnConfirmOrder";
+            this.btnConfirmOrder.Location = new Point(286, 5);
+            this.btnConfirmOrder.Size = new Size(270, 34);
+            this.btnConfirmOrder.TabIndex = 1;
+            this.btnConfirmOrder.Text = "Siparişi Onayla";
+            this.btnConfirmOrder.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnConfirmOrder.BackColor = Color.FromArgb(39, 114, 79);
+            this.btnConfirmOrder.ForeColor = Color.White;
+            this.btnConfirmOrder.FlatStyle = FlatStyle.Flat;
+            this.btnConfirmOrder.UseVisualStyleBackColor = false;
+            this.btnConfirmOrder.Cursor = Cursors.Hand;
+            this.btnConfirmOrder.FlatAppearance.BorderSize = 0;
+
+            // btnClear
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Location = new Point(564, 5);
+            this.btnClear.Size = new Size(270, 34);
+            this.btnClear.TabIndex = 2;
+            this.btnClear.Text = "Temizle";
+            this.btnClear.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnClear.BackColor = Color.FromArgb(103, 101, 97);
+            this.btnClear.ForeColor = Color.White;
+            this.btnClear.FlatStyle = FlatStyle.Flat;
+            this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.Cursor = Cursors.Hand;
+            this.btnClear.FlatAppearance.BorderSize = 0;
+
+            // btnLogout
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Location = new Point(842, 5);
+            this.btnLogout.Size = new Size(268, 34);
+            this.btnLogout.TabIndex = 3;
+            this.btnLogout.Text = "Oturumu Kapat";
+            this.btnLogout.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnLogout.BackColor = Color.FromArgb(35, 39, 35);
+            this.btnLogout.ForeColor = Color.White;
+            this.btnLogout.FlatStyle = FlatStyle.Flat;
+            this.btnLogout.UseVisualStyleBackColor = false;
+            this.btnLogout.Cursor = Cursors.Hand;
+            this.btnLogout.FlatAppearance.BorderSize = 0;
+
+            this.Controls.Add(this.pnlHeader);
+            this.pnlHeader.Controls.Add(this.pnlHeaderAccent);
+            this.pnlHeader.Controls.Add(this.lblBrand);
+            this.pnlHeader.Controls.Add(this.lblSubtitle);
+            this.pnlHeader.Controls.Add(this.lblCashierTitle);
+            this.pnlHeader.Controls.Add(this.lblCashierName);
+            this.pnlHeader.Controls.Add(this.lblRoleTitle);
+            this.pnlHeader.Controls.Add(this.lblCashierRole);
+            this.Controls.Add(this.grpMenu);
+            this.grpMenu.Controls.Add(this.lblMenu);
+            this.grpMenu.Controls.Add(this.cmbMenu);
+            this.grpMenu.Controls.Add(this.lblQuantity);
+            this.grpMenu.Controls.Add(this.nudQuantity);
+            this.grpMenu.Controls.Add(this.grpSize);
+            this.grpSize.Controls.Add(this.rdbRegular);
+            this.grpSize.Controls.Add(this.rdbLarge);
+            this.grpSize.Controls.Add(this.rdbXLarge);
+            this.grpMenu.Controls.Add(this.lblMenuPriceHeader);
+            this.grpMenu.Controls.Add(this.lblHamburgerPrice);
+            this.grpMenu.Controls.Add(this.lblChickenPrice);
+            this.grpMenu.Controls.Add(this.lblVegetarianPrice);
+            this.grpMenu.Controls.Add(this.picMenu);
+            this.grpMenu.Controls.Add(this.lblMenuImage);
+            this.Controls.Add(this.grpExtras);
+            this.grpExtras.Controls.Add(this.chkCheese);
+            this.grpExtras.Controls.Add(this.chkFries);
+            this.grpExtras.Controls.Add(this.chkDrink);
+            this.grpExtras.Controls.Add(this.lblSpiceTitle);
+            this.grpExtras.Controls.Add(this.lblSpiceLevel);
+            this.grpExtras.Controls.Add(this.trkSpiceLevel);
+            this.grpExtras.Controls.Add(this.lblSpiceMin);
+            this.grpExtras.Controls.Add(this.lblSpiceMax);
+            this.Controls.Add(this.grpOrderInfo);
+            this.grpOrderInfo.Controls.Add(this.lblCustomerName);
+            this.grpOrderInfo.Controls.Add(this.txtCustomerName);
+            this.grpOrderInfo.Controls.Add(this.lblPhone);
+            this.grpOrderInfo.Controls.Add(this.mskPhone);
+            this.grpOrderInfo.Controls.Add(this.lblOrderType);
+            this.grpOrderInfo.Controls.Add(this.cmbOrderType);
+            this.grpOrderInfo.Controls.Add(this.lblPaymentType);
+            this.grpOrderInfo.Controls.Add(this.cmbPaymentType);
+            this.grpOrderInfo.Controls.Add(this.lblCashReceived);
+            this.grpOrderInfo.Controls.Add(this.txtCashReceived);
+            this.grpOrderInfo.Controls.Add(this.chkLoyaltyMember);
+            this.grpOrderInfo.Controls.Add(this.lblDeliveryRule);
+            this.Controls.Add(this.grpNotesSummary);
+            this.grpNotesSummary.Controls.Add(this.lblOrderNotes);
+            this.grpNotesSummary.Controls.Add(this.rtbOrderNotes);
+            this.grpNotesSummary.Controls.Add(this.lblReceipt);
+            this.grpNotesSummary.Controls.Add(this.lstOrderSummary);
+            this.Controls.Add(this.grpCampaign);
+            this.grpCampaign.Controls.Add(this.lblCouponCode);
+            this.grpCampaign.Controls.Add(this.txtCouponCode);
+            this.grpCampaign.Controls.Add(this.pnlCampaignRules);
+            this.pnlCampaignRules.Controls.Add(this.lblCampaignBurger);
+            this.pnlCampaignRules.Controls.Add(this.lblCampaignMenu);
+            this.pnlCampaignRules.Controls.Add(this.lblCampaignLoyalty);
+            this.grpCampaign.Controls.Add(this.lblCampaignNote);
+            this.Controls.Add(this.grpTotals);
+            this.grpTotals.Controls.Add(this.lblMenuTotalTitle);
+            this.grpTotals.Controls.Add(this.lblMenuTotal);
+            this.grpTotals.Controls.Add(this.lblExtrasTotalTitle);
+            this.grpTotals.Controls.Add(this.lblExtrasTotal);
+            this.grpTotals.Controls.Add(this.lblDeliveryFeeTitle);
+            this.grpTotals.Controls.Add(this.lblDeliveryFee);
+            this.grpTotals.Controls.Add(this.lblSubtotalTitle);
+            this.grpTotals.Controls.Add(this.lblSubtotal);
+            this.grpTotals.Controls.Add(this.lblDiscountTitle);
+            this.grpTotals.Controls.Add(this.lblDiscount);
+            this.grpTotals.Controls.Add(this.pnlGrandTotal);
+            this.pnlGrandTotal.Controls.Add(this.lblTotalTitle);
+            this.pnlGrandTotal.Controls.Add(this.lblTotalPrice);
+            this.grpTotals.Controls.Add(this.lblChangeTitle);
+            this.grpTotals.Controls.Add(this.lblChange);
+            this.Controls.Add(this.pnlActions);
+            this.pnlActions.Controls.Add(this.btnCalculate);
+            this.pnlActions.Controls.Add(this.btnConfirmOrder);
+            this.pnlActions.Controls.Add(this.btnClear);
+            this.pnlActions.Controls.Add(this.btnLogout);
+
+            // FrmFastFoodOrder
+            this.AutoScaleDimensions = new SizeF(96F, 96F);
+            this.AutoScaleMode = AutoScaleMode.Dpi;
+            this.AutoScroll = true;
+            this.BackColor = Color.FromArgb(246, 244, 240);
+            this.ClientSize = new Size(1150, 690);
+            this.Font = new Font("Segoe UI", 9F);
+            this.Name = "FrmFastFoodOrder";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "Bun & Bite | Sipariş ve Kampanya Sistemi";
+            this.pnlActions.ResumeLayout(false);
+            this.pnlActions.PerformLayout();
+            this.pnlGrandTotal.ResumeLayout(false);
+            this.pnlGrandTotal.PerformLayout();
+            this.grpTotals.ResumeLayout(false);
+            this.grpTotals.PerformLayout();
+            this.pnlCampaignRules.ResumeLayout(false);
+            this.pnlCampaignRules.PerformLayout();
+            this.grpCampaign.ResumeLayout(false);
+            this.grpCampaign.PerformLayout();
+            this.grpNotesSummary.ResumeLayout(false);
+            this.grpNotesSummary.PerformLayout();
+            this.grpOrderInfo.ResumeLayout(false);
+            this.grpOrderInfo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.trkSpiceLevel)).EndInit();
+            this.grpExtras.ResumeLayout(false);
+            this.grpExtras.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picMenu)).EndInit();
+            this.grpSize.ResumeLayout(false);
+            this.grpSize.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.nudQuantity)).EndInit();
+            this.grpMenu.ResumeLayout(false);
+            this.grpMenu.PerformLayout();
+            this.pnlHeaderAccent.ResumeLayout(false);
+            this.pnlHeaderAccent.PerformLayout();
+            this.pnlHeader.ResumeLayout(false);
+            this.pnlHeader.PerformLayout();
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Panel pnlHeader;
+        private Panel pnlHeaderAccent;
+        private Label lblBrand;
+        private Label lblSubtitle;
+        private Label lblCashierTitle;
+        private Label lblCashierName;
+        private Label lblRoleTitle;
+        private Label lblCashierRole;
+        private GroupBox grpMenu;
+        private Label lblMenu;
+        private ComboBox cmbMenu;
+        private Label lblQuantity;
+        private NumericUpDown nudQuantity;
+        private GroupBox grpSize;
+        private RadioButton rdbRegular;
+        private RadioButton rdbLarge;
+        private RadioButton rdbXLarge;
+        private Label lblMenuPriceHeader;
+        private Label lblHamburgerPrice;
+        private Label lblChickenPrice;
+        private Label lblVegetarianPrice;
+        private PictureBox picMenu;
+        private Label lblMenuImage;
+        private GroupBox grpExtras;
+        private CheckBox chkCheese;
+        private CheckBox chkFries;
+        private CheckBox chkDrink;
+        private Label lblSpiceTitle;
+        private Label lblSpiceLevel;
+        private TrackBar trkSpiceLevel;
+        private Label lblSpiceMin;
+        private Label lblSpiceMax;
+        private GroupBox grpOrderInfo;
+        private Label lblCustomerName;
+        private TextBox txtCustomerName;
+        private Label lblPhone;
+        private MaskedTextBox mskPhone;
+        private Label lblOrderType;
+        private ComboBox cmbOrderType;
+        private Label lblPaymentType;
+        private ComboBox cmbPaymentType;
+        private Label lblCashReceived;
+        private TextBox txtCashReceived;
+        private CheckBox chkLoyaltyMember;
+        private Label lblDeliveryRule;
+        private GroupBox grpNotesSummary;
+        private Label lblOrderNotes;
+        private RichTextBox rtbOrderNotes;
+        private Label lblReceipt;
+        private ListBox lstOrderSummary;
+        private GroupBox grpCampaign;
+        private Label lblCouponCode;
+        private TextBox txtCouponCode;
+        private Panel pnlCampaignRules;
+        private Label lblCampaignBurger;
+        private Label lblCampaignMenu;
+        private Label lblCampaignLoyalty;
+        private Label lblCampaignNote;
+        private GroupBox grpTotals;
+        private Label lblMenuTotalTitle;
+        private Label lblMenuTotal;
+        private Label lblExtrasTotalTitle;
+        private Label lblExtrasTotal;
+        private Label lblDeliveryFeeTitle;
+        private Label lblDeliveryFee;
+        private Label lblSubtotalTitle;
+        private Label lblSubtotal;
+        private Label lblDiscountTitle;
+        private Label lblDiscount;
+        private Panel pnlGrandTotal;
+        private Label lblTotalTitle;
+        private Label lblTotalPrice;
+        private Label lblChangeTitle;
+        private Label lblChange;
+        private Panel pnlActions;
+        private Button btnCalculate;
+        private Button btnConfirmOrder;
+        private Button btnClear;
+        private Button btnLogout;
+    }
+}

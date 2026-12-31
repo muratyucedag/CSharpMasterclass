@@ -1,0 +1,1361 @@
+﻿using System.Drawing;
+using System.Windows.Forms;
+
+namespace Module03_Variables
+{
+    partial class FrmCarRental
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.pnlHeader = new Panel();
+            this.lblCompanyName = new Label();
+            this.lblHeaderSubtitle = new Label();
+            this.grpCustomer = new GroupBox();
+            this.lblCustomerName = new Label();
+            this.txtCustomerName = new TextBox();
+            this.lblPhoneNumber = new Label();
+            this.mskPhoneNumber = new MaskedTextBox();
+            this.lblReservationNumber = new Label();
+            this.txtReservationNumber = new TextBox();
+            this.lblCustomerType = new Label();
+            this.rdbIndividual = new RadioButton();
+            this.rdbCorporate = new RadioButton();
+            this.grpVehicle = new GroupBox();
+            this.lblBrand = new Label();
+            this.cmbBrand = new ComboBox();
+            this.lblModel = new Label();
+            this.cmbModel = new ComboBox();
+            this.lblFuelType = new Label();
+            this.cmbFuelType = new ComboBox();
+            this.lblPlate = new Label();
+            this.mskPlate = new MaskedTextBox();
+            this.lblSegment = new Label();
+            this.txtSegment = new TextBox();
+            this.lblModelYear = new Label();
+            this.txtModelYear = new TextBox();
+            this.lblSeatCount = new Label();
+            this.txtSeatCount = new TextBox();
+            this.picVehicle = new PictureBox();
+            this.lblVehicleImage = new Label();
+            this.grpRental = new GroupBox();
+            this.lblRentalDate = new Label();
+            this.dtpRentalDate = new DateTimePicker();
+            this.lblReturnDate = new Label();
+            this.dtpReturnDate = new DateTimePicker();
+            this.lblRentalDays = new Label();
+            this.txtRentalDays = new TextBox();
+            this.lblDailyPrice = new Label();
+            this.txtDailyPrice = new TextBox();
+            this.lblDailyInsurance = new Label();
+            this.txtDailyInsurance = new TextBox();
+            this.lblDiscountRate = new Label();
+            this.txtDiscountRate = new TextBox();
+            this.chkPaymentCompleted = new CheckBox();
+            this.chkVehicleReturned = new CheckBox();
+            this.grpMileageFuel = new GroupBox();
+            this.lblStartMileage = new Label();
+            this.txtStartMileage = new TextBox();
+            this.lblEndMileage = new Label();
+            this.txtEndMileage = new TextBox();
+            this.lblFuelConsumption = new Label();
+            this.txtFuelConsumption = new TextBox();
+            this.lblFuelPrice = new Label();
+            this.txtFuelPrice = new TextBox();
+            this.lblFuelLevel = new Label();
+            this.txtFuelLevel = new TextBox();
+            this.pnlFuelResults = new Panel();
+            this.lblUsedMileageTitle = new Label();
+            this.lblUsedMileage = new Label();
+            this.lblEstimatedFuelTitle = new Label();
+            this.lblEstimatedFuel = new Label();
+            this.lblFuelCostTitle = new Label();
+            this.lblFuelCost = new Label();
+            this.grpFinancial = new GroupBox();
+            this.lblRentalTotalTitle = new Label();
+            this.lblRentalTotal = new Label();
+            this.lblInsuranceTotalTitle = new Label();
+            this.lblInsuranceTotal = new Label();
+            this.lblSubtotalTitle = new Label();
+            this.lblSubtotal = new Label();
+            this.lblDiscountAmountTitle = new Label();
+            this.lblDiscountAmount = new Label();
+            this.lblDiscountedTotalTitle = new Label();
+            this.lblDiscountedTotal = new Label();
+            this.lblTaxAmountTitle = new Label();
+            this.lblTaxAmount = new Label();
+            this.pnlGrandTotal = new Panel();
+            this.lblGrandTotalTitle = new Label();
+            this.lblGrandTotal = new Label();
+            this.grpSummary = new GroupBox();
+            this.lblNotes = new Label();
+            this.rtbNotes = new RichTextBox();
+            this.lblSummary = new Label();
+            this.lstRentalSummary = new ListBox();
+            this.pnlActions = new Panel();
+            this.btnCalculate = new Button();
+            this.btnShowSummary = new Button();
+            this.btnClear = new Button();
+            this.btnExit = new Button();
+            this.pnlHeader.SuspendLayout();
+            this.grpCustomer.SuspendLayout();
+            this.grpVehicle.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picVehicle)).BeginInit();
+            this.grpRental.SuspendLayout();
+            this.grpMileageFuel.SuspendLayout();
+            this.pnlFuelResults.SuspendLayout();
+            this.grpFinancial.SuspendLayout();
+            this.pnlGrandTotal.SuspendLayout();
+            this.grpSummary.SuspendLayout();
+            this.pnlActions.SuspendLayout();
+            this.SuspendLayout();
+
+            // pnlHeader
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Location = new Point(0, 0);
+            this.pnlHeader.Size = new Size(1150, 78);
+            this.pnlHeader.TabIndex = 0;
+            this.pnlHeader.BackColor = Color.FromArgb(20, 43, 64);
+            this.pnlHeader.TabStop = false;
+
+            // lblCompanyName
+            this.lblCompanyName.Name = "lblCompanyName";
+            this.lblCompanyName.Location = new Point(20, 8);
+            this.lblCompanyName.Size = new Size(450, 40);
+            this.lblCompanyName.TabIndex = 0;
+            this.lblCompanyName.Text = "NovaDrive";
+            this.lblCompanyName.Font = new Font("Segoe UI", 25F, FontStyle.Bold);
+            this.lblCompanyName.ForeColor = Color.White;
+            this.lblCompanyName.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCompanyName.AutoSize = false;
+            this.lblCompanyName.TabStop = false;
+
+            // lblHeaderSubtitle
+            this.lblHeaderSubtitle.Name = "lblHeaderSubtitle";
+            this.lblHeaderSubtitle.Location = new Point(23, 48);
+            this.lblHeaderSubtitle.Size = new Size(710, 22);
+            this.lblHeaderSubtitle.TabIndex = 1;
+            this.lblHeaderSubtitle.Text = "Araç Kiralama ve Teslimat Sistemi";
+            this.lblHeaderSubtitle.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lblHeaderSubtitle.ForeColor = Color.FromArgb(201, 219, 236);
+            this.lblHeaderSubtitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblHeaderSubtitle.AutoSize = false;
+            this.lblHeaderSubtitle.TabStop = false;
+
+            // grpCustomer
+            this.grpCustomer.Name = "grpCustomer";
+            this.grpCustomer.Location = new Point(16, 90);
+            this.grpCustomer.Size = new Size(360, 190);
+            this.grpCustomer.TabIndex = 1;
+            this.grpCustomer.Text = "Müşteri Bilgileri";
+            this.grpCustomer.BackColor = Color.White;
+            this.grpCustomer.ForeColor = Color.FromArgb(20, 43, 64);
+            this.grpCustomer.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.grpCustomer.TabStop = false;
+
+            // lblCustomerName
+            this.lblCustomerName.Name = "lblCustomerName";
+            this.lblCustomerName.Location = new Point(12, 28);
+            this.lblCustomerName.Size = new Size(133, 26);
+            this.lblCustomerName.TabIndex = 0;
+            this.lblCustomerName.Text = "Ad Soyad:";
+            this.lblCustomerName.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCustomerName.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblCustomerName.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCustomerName.AutoSize = false;
+            this.lblCustomerName.TabStop = false;
+
+            // txtCustomerName
+            this.txtCustomerName.Name = "txtCustomerName";
+            this.txtCustomerName.Location = new Point(150, 28);
+            this.txtCustomerName.Size = new Size(196, 25);
+            this.txtCustomerName.TabIndex = 1;
+            this.txtCustomerName.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtCustomerName.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtCustomerName.BackColor = Color.White;
+            this.txtCustomerName.Text = "";
+
+            // lblPhoneNumber
+            this.lblPhoneNumber.Name = "lblPhoneNumber";
+            this.lblPhoneNumber.Location = new Point(12, 62);
+            this.lblPhoneNumber.Size = new Size(133, 26);
+            this.lblPhoneNumber.TabIndex = 2;
+            this.lblPhoneNumber.Text = "Telefon:";
+            this.lblPhoneNumber.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPhoneNumber.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblPhoneNumber.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPhoneNumber.AutoSize = false;
+            this.lblPhoneNumber.TabStop = false;
+
+            // mskPhoneNumber
+            this.mskPhoneNumber.Name = "mskPhoneNumber";
+            this.mskPhoneNumber.Location = new Point(150, 62);
+            this.mskPhoneNumber.Size = new Size(196, 25);
+            this.mskPhoneNumber.TabIndex = 3;
+            this.mskPhoneNumber.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.mskPhoneNumber.ForeColor = Color.FromArgb(34, 49, 65);
+            this.mskPhoneNumber.BackColor = Color.White;
+            this.mskPhoneNumber.Mask = "(000) 000 00 00";
+
+            // lblReservationNumber
+            this.lblReservationNumber.Name = "lblReservationNumber";
+            this.lblReservationNumber.Location = new Point(12, 96);
+            this.lblReservationNumber.Size = new Size(133, 26);
+            this.lblReservationNumber.TabIndex = 4;
+            this.lblReservationNumber.Text = "Rezervasyon No:";
+            this.lblReservationNumber.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblReservationNumber.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblReservationNumber.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblReservationNumber.AutoSize = false;
+            this.lblReservationNumber.TabStop = false;
+
+            // txtReservationNumber
+            this.txtReservationNumber.Name = "txtReservationNumber";
+            this.txtReservationNumber.Location = new Point(150, 96);
+            this.txtReservationNumber.Size = new Size(196, 25);
+            this.txtReservationNumber.TabIndex = 5;
+            this.txtReservationNumber.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtReservationNumber.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtReservationNumber.BackColor = Color.White;
+            this.txtReservationNumber.Text = "202612240001";
+            this.txtReservationNumber.MaxLength = 19;
+
+            // lblCustomerType
+            this.lblCustomerType.Name = "lblCustomerType";
+            this.lblCustomerType.Location = new Point(12, 139);
+            this.lblCustomerType.Size = new Size(130, 24);
+            this.lblCustomerType.TabIndex = 6;
+            this.lblCustomerType.Text = "Müşteri Tipi:";
+            this.lblCustomerType.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCustomerType.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblCustomerType.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCustomerType.AutoSize = false;
+            this.lblCustomerType.TabStop = false;
+
+            // rdbIndividual
+            this.rdbIndividual.Name = "rdbIndividual";
+            this.rdbIndividual.Location = new Point(150, 139);
+            this.rdbIndividual.Size = new Size(87, 24);
+            this.rdbIndividual.TabIndex = 7;
+            this.rdbIndividual.Text = "Bireysel";
+            this.rdbIndividual.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.rdbIndividual.ForeColor = Color.FromArgb(34, 49, 65);
+            this.rdbIndividual.Checked = true;
+            this.rdbIndividual.UseVisualStyleBackColor = true;
+
+            // rdbCorporate
+            this.rdbCorporate.Name = "rdbCorporate";
+            this.rdbCorporate.Location = new Point(238, 139);
+            this.rdbCorporate.Size = new Size(108, 24);
+            this.rdbCorporate.TabIndex = 8;
+            this.rdbCorporate.Text = "Kurumsal";
+            this.rdbCorporate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.rdbCorporate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.rdbCorporate.Checked = false;
+            this.rdbCorporate.UseVisualStyleBackColor = true;
+
+            // grpVehicle
+            this.grpVehicle.Name = "grpVehicle";
+            this.grpVehicle.Location = new Point(16, 292);
+            this.grpVehicle.Size = new Size(360, 338);
+            this.grpVehicle.TabIndex = 2;
+            this.grpVehicle.Text = "Araç Bilgileri";
+            this.grpVehicle.BackColor = Color.White;
+            this.grpVehicle.ForeColor = Color.FromArgb(20, 43, 64);
+            this.grpVehicle.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.grpVehicle.TabStop = false;
+
+            // lblBrand
+            this.lblBrand.Name = "lblBrand";
+            this.lblBrand.Location = new Point(12, 28);
+            this.lblBrand.Size = new Size(133, 26);
+            this.lblBrand.TabIndex = 0;
+            this.lblBrand.Text = "Marka:";
+            this.lblBrand.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblBrand.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblBrand.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBrand.AutoSize = false;
+            this.lblBrand.TabStop = false;
+
+            // cmbBrand
+            this.cmbBrand.Name = "cmbBrand";
+            this.cmbBrand.Location = new Point(150, 28);
+            this.cmbBrand.Size = new Size(196, 25);
+            this.cmbBrand.TabIndex = 1;
+            this.cmbBrand.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.cmbBrand.ForeColor = Color.FromArgb(34, 49, 65);
+            this.cmbBrand.BackColor = Color.White;
+            this.cmbBrand.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbBrand.Items.AddRange(new object[] { "Toyota", "Renault", "Fiat", "Hyundai", "Volkswagen" });
+            this.cmbBrand.SelectedIndex = 0;
+
+            // lblModel
+            this.lblModel.Name = "lblModel";
+            this.lblModel.Location = new Point(12, 61);
+            this.lblModel.Size = new Size(133, 26);
+            this.lblModel.TabIndex = 2;
+            this.lblModel.Text = "Model:";
+            this.lblModel.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblModel.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblModel.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblModel.AutoSize = false;
+            this.lblModel.TabStop = false;
+
+            // cmbModel
+            this.cmbModel.Name = "cmbModel";
+            this.cmbModel.Location = new Point(150, 61);
+            this.cmbModel.Size = new Size(196, 25);
+            this.cmbModel.TabIndex = 3;
+            this.cmbModel.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.cmbModel.ForeColor = Color.FromArgb(34, 49, 65);
+            this.cmbModel.BackColor = Color.White;
+            this.cmbModel.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbModel.Items.AddRange(new object[] { "Corolla Cross", "Clio", "Egea", "i20", "Golf" });
+            this.cmbModel.SelectedIndex = 0;
+
+            // lblFuelType
+            this.lblFuelType.Name = "lblFuelType";
+            this.lblFuelType.Location = new Point(12, 94);
+            this.lblFuelType.Size = new Size(133, 26);
+            this.lblFuelType.TabIndex = 4;
+            this.lblFuelType.Text = "Yakıt Türü:";
+            this.lblFuelType.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblFuelType.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblFuelType.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblFuelType.AutoSize = false;
+            this.lblFuelType.TabStop = false;
+
+            // cmbFuelType
+            this.cmbFuelType.Name = "cmbFuelType";
+            this.cmbFuelType.Location = new Point(150, 94);
+            this.cmbFuelType.Size = new Size(196, 25);
+            this.cmbFuelType.TabIndex = 5;
+            this.cmbFuelType.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.cmbFuelType.ForeColor = Color.FromArgb(34, 49, 65);
+            this.cmbFuelType.BackColor = Color.White;
+            this.cmbFuelType.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbFuelType.Items.AddRange(new object[] { "Benzin", "Dizel", "Hibrit", "Elektrik" });
+            this.cmbFuelType.SelectedIndex = 0;
+
+            // lblPlate
+            this.lblPlate.Name = "lblPlate";
+            this.lblPlate.Location = new Point(12, 127);
+            this.lblPlate.Size = new Size(133, 26);
+            this.lblPlate.TabIndex = 6;
+            this.lblPlate.Text = "Plaka:";
+            this.lblPlate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPlate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblPlate.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPlate.AutoSize = false;
+            this.lblPlate.TabStop = false;
+
+            // mskPlate
+            this.mskPlate.Name = "mskPlate";
+            this.mskPlate.Location = new Point(150, 127);
+            this.mskPlate.Size = new Size(196, 25);
+            this.mskPlate.TabIndex = 7;
+            this.mskPlate.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.mskPlate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.mskPlate.BackColor = Color.White;
+            this.mskPlate.Mask = "00 LLL 000";
+            this.mskPlate.Text = "";
+
+            // lblSegment
+            this.lblSegment.Name = "lblSegment";
+            this.lblSegment.Location = new Point(12, 180);
+            this.lblSegment.Size = new Size(104, 26);
+            this.lblSegment.TabIndex = 8;
+            this.lblSegment.Text = "Segment:";
+            this.lblSegment.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSegment.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblSegment.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSegment.AutoSize = false;
+            this.lblSegment.TabStop = false;
+
+            // txtSegment
+            this.txtSegment.Name = "txtSegment";
+            this.txtSegment.Location = new Point(116, 180);
+            this.txtSegment.Size = new Size(73, 25);
+            this.txtSegment.TabIndex = 9;
+            this.txtSegment.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtSegment.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtSegment.BackColor = Color.White;
+            this.txtSegment.Text = "C";
+            this.txtSegment.MaxLength = 1;
+            this.txtSegment.CharacterCasing = CharacterCasing.Upper;
+
+            // lblModelYear
+            this.lblModelYear.Name = "lblModelYear";
+            this.lblModelYear.Location = new Point(12, 214);
+            this.lblModelYear.Size = new Size(104, 26);
+            this.lblModelYear.TabIndex = 10;
+            this.lblModelYear.Text = "Model Yılı:";
+            this.lblModelYear.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblModelYear.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblModelYear.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblModelYear.AutoSize = false;
+            this.lblModelYear.TabStop = false;
+
+            // txtModelYear
+            this.txtModelYear.Name = "txtModelYear";
+            this.txtModelYear.Location = new Point(116, 214);
+            this.txtModelYear.Size = new Size(73, 25);
+            this.txtModelYear.TabIndex = 11;
+            this.txtModelYear.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtModelYear.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtModelYear.BackColor = Color.White;
+            this.txtModelYear.Text = "2026";
+            this.txtModelYear.MaxLength = 4;
+
+            // lblSeatCount
+            this.lblSeatCount.Name = "lblSeatCount";
+            this.lblSeatCount.Location = new Point(12, 248);
+            this.lblSeatCount.Size = new Size(104, 26);
+            this.lblSeatCount.TabIndex = 12;
+            this.lblSeatCount.Text = "Koltuk Sayısı:";
+            this.lblSeatCount.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSeatCount.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblSeatCount.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSeatCount.AutoSize = false;
+            this.lblSeatCount.TabStop = false;
+
+            // txtSeatCount
+            this.txtSeatCount.Name = "txtSeatCount";
+            this.txtSeatCount.Location = new Point(116, 248);
+            this.txtSeatCount.Size = new Size(73, 25);
+            this.txtSeatCount.TabIndex = 13;
+            this.txtSeatCount.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtSeatCount.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtSeatCount.BackColor = Color.White;
+            this.txtSeatCount.Text = "5";
+            this.txtSeatCount.MaxLength = 3;
+
+            // picVehicle
+            this.picVehicle.Name = "picVehicle";
+            this.picVehicle.Location = new Point(205, 169);
+            this.picVehicle.Size = new Size(141, 125);
+            this.picVehicle.TabIndex = 14;
+            this.picVehicle.BackColor = Color.FromArgb(231, 238, 245);
+            this.picVehicle.BorderStyle = BorderStyle.FixedSingle;
+            this.picVehicle.SizeMode = PictureBoxSizeMode.Zoom;
+            this.picVehicle.TabStop = false;
+
+            // lblVehicleImage
+            this.lblVehicleImage.Name = "lblVehicleImage";
+            this.lblVehicleImage.Location = new Point(205, 296);
+            this.lblVehicleImage.Size = new Size(141, 22);
+            this.lblVehicleImage.TabIndex = 15;
+            this.lblVehicleImage.Text = "Araç fotoğrafı";
+            this.lblVehicleImage.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblVehicleImage.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblVehicleImage.TextAlign = ContentAlignment.MiddleCenter;
+            this.lblVehicleImage.AutoSize = false;
+            this.lblVehicleImage.TabStop = false;
+
+            // grpRental
+            this.grpRental.Name = "grpRental";
+            this.grpRental.Location = new Point(388, 90);
+            this.grpRental.Size = new Size(354, 250);
+            this.grpRental.TabIndex = 3;
+            this.grpRental.Text = "Kiralama Bilgileri";
+            this.grpRental.BackColor = Color.White;
+            this.grpRental.ForeColor = Color.FromArgb(20, 43, 64);
+            this.grpRental.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.grpRental.TabStop = false;
+
+            // lblRentalDate
+            this.lblRentalDate.Name = "lblRentalDate";
+            this.lblRentalDate.Location = new Point(12, 27);
+            this.lblRentalDate.Size = new Size(133, 26);
+            this.lblRentalDate.TabIndex = 0;
+            this.lblRentalDate.Text = "Kiralama Tarihi:";
+            this.lblRentalDate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRentalDate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblRentalDate.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRentalDate.AutoSize = false;
+            this.lblRentalDate.TabStop = false;
+
+            // dtpRentalDate
+            this.dtpRentalDate.Name = "dtpRentalDate";
+            this.dtpRentalDate.Location = new Point(150, 27);
+            this.dtpRentalDate.Size = new Size(191, 25);
+            this.dtpRentalDate.TabIndex = 1;
+            this.dtpRentalDate.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.dtpRentalDate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.dtpRentalDate.BackColor = Color.White;
+            this.dtpRentalDate.Format = DateTimePickerFormat.Custom;
+            this.dtpRentalDate.CustomFormat = "dd.MM.yyyy";
+            this.dtpRentalDate.Value = new System.DateTime(2026, 12, 24, 0, 0, 0, 0);
+
+            // lblReturnDate
+            this.lblReturnDate.Name = "lblReturnDate";
+            this.lblReturnDate.Location = new Point(12, 57);
+            this.lblReturnDate.Size = new Size(133, 26);
+            this.lblReturnDate.TabIndex = 2;
+            this.lblReturnDate.Text = "Teslim Tarihi:";
+            this.lblReturnDate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblReturnDate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblReturnDate.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblReturnDate.AutoSize = false;
+            this.lblReturnDate.TabStop = false;
+
+            // dtpReturnDate
+            this.dtpReturnDate.Name = "dtpReturnDate";
+            this.dtpReturnDate.Location = new Point(150, 57);
+            this.dtpReturnDate.Size = new Size(191, 25);
+            this.dtpReturnDate.TabIndex = 3;
+            this.dtpReturnDate.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.dtpReturnDate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.dtpReturnDate.BackColor = Color.White;
+            this.dtpReturnDate.Format = DateTimePickerFormat.Custom;
+            this.dtpReturnDate.CustomFormat = "dd.MM.yyyy";
+            this.dtpReturnDate.Value = new System.DateTime(2026, 12, 29, 0, 0, 0, 0);
+
+            // lblRentalDays
+            this.lblRentalDays.Name = "lblRentalDays";
+            this.lblRentalDays.Location = new Point(12, 87);
+            this.lblRentalDays.Size = new Size(133, 26);
+            this.lblRentalDays.TabIndex = 4;
+            this.lblRentalDays.Text = "Kiralama Süresi (gün):";
+            this.lblRentalDays.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRentalDays.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblRentalDays.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRentalDays.AutoSize = false;
+            this.lblRentalDays.TabStop = false;
+
+            // txtRentalDays
+            this.txtRentalDays.Name = "txtRentalDays";
+            this.txtRentalDays.Location = new Point(150, 87);
+            this.txtRentalDays.Size = new Size(191, 25);
+            this.txtRentalDays.TabIndex = 5;
+            this.txtRentalDays.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtRentalDays.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtRentalDays.BackColor = Color.White;
+            this.txtRentalDays.Text = "5";
+
+            // lblDailyPrice
+            this.lblDailyPrice.Name = "lblDailyPrice";
+            this.lblDailyPrice.Location = new Point(12, 117);
+            this.lblDailyPrice.Size = new Size(133, 26);
+            this.lblDailyPrice.TabIndex = 6;
+            this.lblDailyPrice.Text = "Günlük Ücret (TL):";
+            this.lblDailyPrice.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDailyPrice.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblDailyPrice.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDailyPrice.AutoSize = false;
+            this.lblDailyPrice.TabStop = false;
+
+            // txtDailyPrice
+            this.txtDailyPrice.Name = "txtDailyPrice";
+            this.txtDailyPrice.Location = new Point(150, 117);
+            this.txtDailyPrice.Size = new Size(191, 25);
+            this.txtDailyPrice.TabIndex = 7;
+            this.txtDailyPrice.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtDailyPrice.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtDailyPrice.BackColor = Color.White;
+            this.txtDailyPrice.Text = "1750,90";
+
+            // lblDailyInsurance
+            this.lblDailyInsurance.Name = "lblDailyInsurance";
+            this.lblDailyInsurance.Location = new Point(12, 147);
+            this.lblDailyInsurance.Size = new Size(133, 26);
+            this.lblDailyInsurance.TabIndex = 8;
+            this.lblDailyInsurance.Text = "Günlük Sigorta (TL):";
+            this.lblDailyInsurance.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDailyInsurance.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblDailyInsurance.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDailyInsurance.AutoSize = false;
+            this.lblDailyInsurance.TabStop = false;
+
+            // txtDailyInsurance
+            this.txtDailyInsurance.Name = "txtDailyInsurance";
+            this.txtDailyInsurance.Location = new Point(150, 147);
+            this.txtDailyInsurance.Size = new Size(191, 25);
+            this.txtDailyInsurance.TabIndex = 9;
+            this.txtDailyInsurance.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtDailyInsurance.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtDailyInsurance.BackColor = Color.White;
+            this.txtDailyInsurance.Text = "200";
+
+            // lblDiscountRate
+            this.lblDiscountRate.Name = "lblDiscountRate";
+            this.lblDiscountRate.Location = new Point(12, 177);
+            this.lblDiscountRate.Size = new Size(133, 26);
+            this.lblDiscountRate.TabIndex = 10;
+            this.lblDiscountRate.Text = "İndirim Oranı (%):";
+            this.lblDiscountRate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDiscountRate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblDiscountRate.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDiscountRate.AutoSize = false;
+            this.lblDiscountRate.TabStop = false;
+
+            // txtDiscountRate
+            this.txtDiscountRate.Name = "txtDiscountRate";
+            this.txtDiscountRate.Location = new Point(150, 177);
+            this.txtDiscountRate.Size = new Size(191, 25);
+            this.txtDiscountRate.TabIndex = 11;
+            this.txtDiscountRate.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtDiscountRate.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtDiscountRate.BackColor = Color.White;
+            this.txtDiscountRate.Text = "10";
+
+            // chkPaymentCompleted
+            this.chkPaymentCompleted.Name = "chkPaymentCompleted";
+            this.chkPaymentCompleted.Location = new Point(12, 213);
+            this.chkPaymentCompleted.Size = new Size(164, 24);
+            this.chkPaymentCompleted.TabIndex = 12;
+            this.chkPaymentCompleted.Text = "Ödeme tamamlandı";
+            this.chkPaymentCompleted.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkPaymentCompleted.ForeColor = Color.FromArgb(34, 49, 65);
+            this.chkPaymentCompleted.Checked = false;
+            this.chkPaymentCompleted.UseVisualStyleBackColor = true;
+
+            // chkVehicleReturned
+            this.chkVehicleReturned.Name = "chkVehicleReturned";
+            this.chkVehicleReturned.Location = new Point(179, 213);
+            this.chkVehicleReturned.Size = new Size(162, 24);
+            this.chkVehicleReturned.TabIndex = 13;
+            this.chkVehicleReturned.Text = "Araç teslim edildi";
+            this.chkVehicleReturned.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkVehicleReturned.ForeColor = Color.FromArgb(34, 49, 65);
+            this.chkVehicleReturned.Checked = false;
+            this.chkVehicleReturned.UseVisualStyleBackColor = true;
+
+            // grpMileageFuel
+            this.grpMileageFuel.Name = "grpMileageFuel";
+            this.grpMileageFuel.Location = new Point(388, 352);
+            this.grpMileageFuel.Size = new Size(354, 278);
+            this.grpMileageFuel.TabIndex = 4;
+            this.grpMileageFuel.Text = "Kilometre ve Yakıt Bilgileri";
+            this.grpMileageFuel.BackColor = Color.White;
+            this.grpMileageFuel.ForeColor = Color.FromArgb(20, 43, 64);
+            this.grpMileageFuel.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.grpMileageFuel.TabStop = false;
+
+            // lblStartMileage
+            this.lblStartMileage.Name = "lblStartMileage";
+            this.lblStartMileage.Location = new Point(12, 26);
+            this.lblStartMileage.Size = new Size(133, 26);
+            this.lblStartMileage.TabIndex = 0;
+            this.lblStartMileage.Text = "Başlangıç km:";
+            this.lblStartMileage.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblStartMileage.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblStartMileage.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblStartMileage.AutoSize = false;
+            this.lblStartMileage.TabStop = false;
+
+            // txtStartMileage
+            this.txtStartMileage.Name = "txtStartMileage";
+            this.txtStartMileage.Location = new Point(150, 26);
+            this.txtStartMileage.Size = new Size(191, 25);
+            this.txtStartMileage.TabIndex = 1;
+            this.txtStartMileage.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtStartMileage.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtStartMileage.BackColor = Color.White;
+            this.txtStartMileage.Text = "12500";
+
+            // lblEndMileage
+            this.lblEndMileage.Name = "lblEndMileage";
+            this.lblEndMileage.Location = new Point(12, 56);
+            this.lblEndMileage.Size = new Size(133, 26);
+            this.lblEndMileage.TabIndex = 2;
+            this.lblEndMileage.Text = "Teslim km:";
+            this.lblEndMileage.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblEndMileage.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblEndMileage.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblEndMileage.AutoSize = false;
+            this.lblEndMileage.TabStop = false;
+
+            // txtEndMileage
+            this.txtEndMileage.Name = "txtEndMileage";
+            this.txtEndMileage.Location = new Point(150, 56);
+            this.txtEndMileage.Size = new Size(191, 25);
+            this.txtEndMileage.TabIndex = 3;
+            this.txtEndMileage.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtEndMileage.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtEndMileage.BackColor = Color.White;
+            this.txtEndMileage.Text = "13120";
+
+            // lblFuelConsumption
+            this.lblFuelConsumption.Name = "lblFuelConsumption";
+            this.lblFuelConsumption.Location = new Point(12, 86);
+            this.lblFuelConsumption.Size = new Size(133, 26);
+            this.lblFuelConsumption.TabIndex = 4;
+            this.lblFuelConsumption.Text = "Tüketim (L/100 km):";
+            this.lblFuelConsumption.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblFuelConsumption.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblFuelConsumption.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblFuelConsumption.AutoSize = false;
+            this.lblFuelConsumption.TabStop = false;
+
+            // txtFuelConsumption
+            this.txtFuelConsumption.Name = "txtFuelConsumption";
+            this.txtFuelConsumption.Location = new Point(150, 86);
+            this.txtFuelConsumption.Size = new Size(191, 25);
+            this.txtFuelConsumption.TabIndex = 5;
+            this.txtFuelConsumption.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtFuelConsumption.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtFuelConsumption.BackColor = Color.White;
+            this.txtFuelConsumption.Text = "6,8";
+
+            // lblFuelPrice
+            this.lblFuelPrice.Name = "lblFuelPrice";
+            this.lblFuelPrice.Location = new Point(12, 116);
+            this.lblFuelPrice.Size = new Size(133, 26);
+            this.lblFuelPrice.TabIndex = 6;
+            this.lblFuelPrice.Text = "Litre Fiyatı (TL):";
+            this.lblFuelPrice.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblFuelPrice.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblFuelPrice.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblFuelPrice.AutoSize = false;
+            this.lblFuelPrice.TabStop = false;
+
+            // txtFuelPrice
+            this.txtFuelPrice.Name = "txtFuelPrice";
+            this.txtFuelPrice.Location = new Point(150, 116);
+            this.txtFuelPrice.Size = new Size(191, 25);
+            this.txtFuelPrice.TabIndex = 7;
+            this.txtFuelPrice.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtFuelPrice.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtFuelPrice.BackColor = Color.White;
+            this.txtFuelPrice.Text = "52,50";
+
+            // lblFuelLevel
+            this.lblFuelLevel.Name = "lblFuelLevel";
+            this.lblFuelLevel.Location = new Point(12, 146);
+            this.lblFuelLevel.Size = new Size(133, 26);
+            this.lblFuelLevel.TabIndex = 8;
+            this.lblFuelLevel.Text = "Yakıt Seviyesi (%):";
+            this.lblFuelLevel.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblFuelLevel.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblFuelLevel.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblFuelLevel.AutoSize = false;
+            this.lblFuelLevel.TabStop = false;
+
+            // txtFuelLevel
+            this.txtFuelLevel.Name = "txtFuelLevel";
+            this.txtFuelLevel.Location = new Point(150, 146);
+            this.txtFuelLevel.Size = new Size(191, 25);
+            this.txtFuelLevel.TabIndex = 9;
+            this.txtFuelLevel.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtFuelLevel.ForeColor = Color.FromArgb(34, 49, 65);
+            this.txtFuelLevel.BackColor = Color.White;
+            this.txtFuelLevel.Text = "75,5";
+
+            // pnlFuelResults
+            this.pnlFuelResults.Name = "pnlFuelResults";
+            this.pnlFuelResults.Location = new Point(12, 181);
+            this.pnlFuelResults.Size = new Size(330, 84);
+            this.pnlFuelResults.TabIndex = 10;
+            this.pnlFuelResults.BackColor = Color.FromArgb(231, 238, 245);
+            this.pnlFuelResults.TabStop = false;
+
+            // lblUsedMileageTitle
+            this.lblUsedMileageTitle.Name = "lblUsedMileageTitle";
+            this.lblUsedMileageTitle.Location = new Point(10, 4);
+            this.lblUsedMileageTitle.Size = new Size(180, 24);
+            this.lblUsedMileageTitle.TabIndex = 0;
+            this.lblUsedMileageTitle.Text = "Kullanılan mesafe:";
+            this.lblUsedMileageTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblUsedMileageTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblUsedMileageTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblUsedMileageTitle.AutoSize = false;
+            this.lblUsedMileageTitle.TabStop = false;
+
+            // lblUsedMileage
+            this.lblUsedMileage.Name = "lblUsedMileage";
+            this.lblUsedMileage.Location = new Point(192, 4);
+            this.lblUsedMileage.Size = new Size(128, 24);
+            this.lblUsedMileage.TabIndex = 1;
+            this.lblUsedMileage.Text = "0 km";
+            this.lblUsedMileage.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblUsedMileage.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblUsedMileage.TextAlign = ContentAlignment.MiddleRight;
+            this.lblUsedMileage.AutoSize = false;
+            this.lblUsedMileage.TabStop = false;
+
+            // lblEstimatedFuelTitle
+            this.lblEstimatedFuelTitle.Name = "lblEstimatedFuelTitle";
+            this.lblEstimatedFuelTitle.Location = new Point(10, 30);
+            this.lblEstimatedFuelTitle.Size = new Size(180, 24);
+            this.lblEstimatedFuelTitle.TabIndex = 2;
+            this.lblEstimatedFuelTitle.Text = "Tahmini tüketim:";
+            this.lblEstimatedFuelTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblEstimatedFuelTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblEstimatedFuelTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblEstimatedFuelTitle.AutoSize = false;
+            this.lblEstimatedFuelTitle.TabStop = false;
+
+            // lblEstimatedFuel
+            this.lblEstimatedFuel.Name = "lblEstimatedFuel";
+            this.lblEstimatedFuel.Location = new Point(192, 30);
+            this.lblEstimatedFuel.Size = new Size(128, 24);
+            this.lblEstimatedFuel.TabIndex = 3;
+            this.lblEstimatedFuel.Text = "0,00 L";
+            this.lblEstimatedFuel.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblEstimatedFuel.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblEstimatedFuel.TextAlign = ContentAlignment.MiddleRight;
+            this.lblEstimatedFuel.AutoSize = false;
+            this.lblEstimatedFuel.TabStop = false;
+
+            // lblFuelCostTitle
+            this.lblFuelCostTitle.Name = "lblFuelCostTitle";
+            this.lblFuelCostTitle.Location = new Point(10, 56);
+            this.lblFuelCostTitle.Size = new Size(180, 24);
+            this.lblFuelCostTitle.TabIndex = 4;
+            this.lblFuelCostTitle.Text = "Tahmini yakıt maliyeti:";
+            this.lblFuelCostTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblFuelCostTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblFuelCostTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblFuelCostTitle.AutoSize = false;
+            this.lblFuelCostTitle.TabStop = false;
+
+            // lblFuelCost
+            this.lblFuelCost.Name = "lblFuelCost";
+            this.lblFuelCost.Location = new Point(192, 56);
+            this.lblFuelCost.Size = new Size(128, 24);
+            this.lblFuelCost.TabIndex = 5;
+            this.lblFuelCost.Text = "0,00 TL";
+            this.lblFuelCost.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblFuelCost.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblFuelCost.TextAlign = ContentAlignment.MiddleRight;
+            this.lblFuelCost.AutoSize = false;
+            this.lblFuelCost.TabStop = false;
+
+            // grpFinancial
+            this.grpFinancial.Name = "grpFinancial";
+            this.grpFinancial.Location = new Point(754, 90);
+            this.grpFinancial.Size = new Size(380, 318);
+            this.grpFinancial.TabIndex = 5;
+            this.grpFinancial.Text = "Finansal Hesaplamalar";
+            this.grpFinancial.BackColor = Color.White;
+            this.grpFinancial.ForeColor = Color.FromArgb(20, 43, 64);
+            this.grpFinancial.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.grpFinancial.TabStop = false;
+
+            // lblRentalTotalTitle
+            this.lblRentalTotalTitle.Name = "lblRentalTotalTitle";
+            this.lblRentalTotalTitle.Location = new Point(12, 28);
+            this.lblRentalTotalTitle.Size = new Size(224, 25);
+            this.lblRentalTotalTitle.TabIndex = 0;
+            this.lblRentalTotalTitle.Text = "Kiralama bedeli:";
+            this.lblRentalTotalTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRentalTotalTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblRentalTotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRentalTotalTitle.AutoSize = false;
+            this.lblRentalTotalTitle.TabStop = false;
+
+            // lblRentalTotal
+            this.lblRentalTotal.Name = "lblRentalTotal";
+            this.lblRentalTotal.Location = new Point(238, 28);
+            this.lblRentalTotal.Size = new Size(128, 25);
+            this.lblRentalTotal.TabIndex = 1;
+            this.lblRentalTotal.Text = "0,00 TL";
+            this.lblRentalTotal.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblRentalTotal.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblRentalTotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblRentalTotal.AutoSize = false;
+            this.lblRentalTotal.TabStop = false;
+
+            // lblInsuranceTotalTitle
+            this.lblInsuranceTotalTitle.Name = "lblInsuranceTotalTitle";
+            this.lblInsuranceTotalTitle.Location = new Point(12, 60);
+            this.lblInsuranceTotalTitle.Size = new Size(224, 25);
+            this.lblInsuranceTotalTitle.TabIndex = 2;
+            this.lblInsuranceTotalTitle.Text = "Sigorta bedeli:";
+            this.lblInsuranceTotalTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblInsuranceTotalTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblInsuranceTotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblInsuranceTotalTitle.AutoSize = false;
+            this.lblInsuranceTotalTitle.TabStop = false;
+
+            // lblInsuranceTotal
+            this.lblInsuranceTotal.Name = "lblInsuranceTotal";
+            this.lblInsuranceTotal.Location = new Point(238, 60);
+            this.lblInsuranceTotal.Size = new Size(128, 25);
+            this.lblInsuranceTotal.TabIndex = 3;
+            this.lblInsuranceTotal.Text = "0,00 TL";
+            this.lblInsuranceTotal.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblInsuranceTotal.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblInsuranceTotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblInsuranceTotal.AutoSize = false;
+            this.lblInsuranceTotal.TabStop = false;
+
+            // lblSubtotalTitle
+            this.lblSubtotalTitle.Name = "lblSubtotalTitle";
+            this.lblSubtotalTitle.Location = new Point(12, 92);
+            this.lblSubtotalTitle.Size = new Size(224, 25);
+            this.lblSubtotalTitle.TabIndex = 4;
+            this.lblSubtotalTitle.Text = "Ara toplam:";
+            this.lblSubtotalTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSubtotalTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblSubtotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSubtotalTitle.AutoSize = false;
+            this.lblSubtotalTitle.TabStop = false;
+
+            // lblSubtotal
+            this.lblSubtotal.Name = "lblSubtotal";
+            this.lblSubtotal.Location = new Point(238, 92);
+            this.lblSubtotal.Size = new Size(128, 25);
+            this.lblSubtotal.TabIndex = 5;
+            this.lblSubtotal.Text = "0,00 TL";
+            this.lblSubtotal.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblSubtotal.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblSubtotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblSubtotal.AutoSize = false;
+            this.lblSubtotal.TabStop = false;
+
+            // lblDiscountAmountTitle
+            this.lblDiscountAmountTitle.Name = "lblDiscountAmountTitle";
+            this.lblDiscountAmountTitle.Location = new Point(12, 124);
+            this.lblDiscountAmountTitle.Size = new Size(224, 25);
+            this.lblDiscountAmountTitle.TabIndex = 6;
+            this.lblDiscountAmountTitle.Text = "İndirim tutarı:";
+            this.lblDiscountAmountTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDiscountAmountTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblDiscountAmountTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDiscountAmountTitle.AutoSize = false;
+            this.lblDiscountAmountTitle.TabStop = false;
+
+            // lblDiscountAmount
+            this.lblDiscountAmount.Name = "lblDiscountAmount";
+            this.lblDiscountAmount.Location = new Point(238, 124);
+            this.lblDiscountAmount.Size = new Size(128, 25);
+            this.lblDiscountAmount.TabIndex = 7;
+            this.lblDiscountAmount.Text = "0,00 TL";
+            this.lblDiscountAmount.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblDiscountAmount.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblDiscountAmount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDiscountAmount.AutoSize = false;
+            this.lblDiscountAmount.TabStop = false;
+
+            // lblDiscountedTotalTitle
+            this.lblDiscountedTotalTitle.Name = "lblDiscountedTotalTitle";
+            this.lblDiscountedTotalTitle.Location = new Point(12, 156);
+            this.lblDiscountedTotalTitle.Size = new Size(224, 25);
+            this.lblDiscountedTotalTitle.TabIndex = 8;
+            this.lblDiscountedTotalTitle.Text = "İndirimli tutar:";
+            this.lblDiscountedTotalTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDiscountedTotalTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblDiscountedTotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDiscountedTotalTitle.AutoSize = false;
+            this.lblDiscountedTotalTitle.TabStop = false;
+
+            // lblDiscountedTotal
+            this.lblDiscountedTotal.Name = "lblDiscountedTotal";
+            this.lblDiscountedTotal.Location = new Point(238, 156);
+            this.lblDiscountedTotal.Size = new Size(128, 25);
+            this.lblDiscountedTotal.TabIndex = 9;
+            this.lblDiscountedTotal.Text = "0,00 TL";
+            this.lblDiscountedTotal.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblDiscountedTotal.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblDiscountedTotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDiscountedTotal.AutoSize = false;
+            this.lblDiscountedTotal.TabStop = false;
+
+            // lblTaxAmountTitle
+            this.lblTaxAmountTitle.Name = "lblTaxAmountTitle";
+            this.lblTaxAmountTitle.Location = new Point(12, 188);
+            this.lblTaxAmountTitle.Size = new Size(224, 25);
+            this.lblTaxAmountTitle.TabIndex = 10;
+            this.lblTaxAmountTitle.Text = "KDV (%20):";
+            this.lblTaxAmountTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblTaxAmountTitle.ForeColor = Color.FromArgb(88, 104, 121);
+            this.lblTaxAmountTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblTaxAmountTitle.AutoSize = false;
+            this.lblTaxAmountTitle.TabStop = false;
+
+            // lblTaxAmount
+            this.lblTaxAmount.Name = "lblTaxAmount";
+            this.lblTaxAmount.Location = new Point(238, 188);
+            this.lblTaxAmount.Size = new Size(128, 25);
+            this.lblTaxAmount.TabIndex = 11;
+            this.lblTaxAmount.Text = "0,00 TL";
+            this.lblTaxAmount.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblTaxAmount.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblTaxAmount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblTaxAmount.AutoSize = false;
+            this.lblTaxAmount.TabStop = false;
+
+            // pnlGrandTotal
+            this.pnlGrandTotal.Name = "pnlGrandTotal";
+            this.pnlGrandTotal.Location = new Point(12, 232);
+            this.pnlGrandTotal.Size = new Size(356, 72);
+            this.pnlGrandTotal.TabIndex = 12;
+            this.pnlGrandTotal.BackColor = Color.FromArgb(20, 43, 64);
+            this.pnlGrandTotal.TabStop = false;
+
+            // lblGrandTotalTitle
+            this.lblGrandTotalTitle.Name = "lblGrandTotalTitle";
+            this.lblGrandTotalTitle.Location = new Point(12, 8);
+            this.lblGrandTotalTitle.Size = new Size(332, 23);
+            this.lblGrandTotalTitle.TabIndex = 0;
+            this.lblGrandTotalTitle.Text = "GENEL TOPLAM";
+            this.lblGrandTotalTitle.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblGrandTotalTitle.ForeColor = Color.FromArgb(209, 224, 237);
+            this.lblGrandTotalTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblGrandTotalTitle.AutoSize = false;
+            this.lblGrandTotalTitle.TabStop = false;
+
+            // lblGrandTotal
+            this.lblGrandTotal.Name = "lblGrandTotal";
+            this.lblGrandTotal.Location = new Point(12, 32);
+            this.lblGrandTotal.Size = new Size(332, 34);
+            this.lblGrandTotal.TabIndex = 1;
+            this.lblGrandTotal.Text = "0,00 TL";
+            this.lblGrandTotal.Font = new Font("Segoe UI", 22F, FontStyle.Bold);
+            this.lblGrandTotal.ForeColor = Color.White;
+            this.lblGrandTotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblGrandTotal.AutoSize = false;
+            this.lblGrandTotal.TabStop = false;
+
+            // grpSummary
+            this.grpSummary.Name = "grpSummary";
+            this.grpSummary.Location = new Point(754, 420);
+            this.grpSummary.Size = new Size(380, 210);
+            this.grpSummary.TabIndex = 6;
+            this.grpSummary.Text = "Teslimat Notları ve Kiralama Özeti";
+            this.grpSummary.BackColor = Color.White;
+            this.grpSummary.ForeColor = Color.FromArgb(20, 43, 64);
+            this.grpSummary.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.grpSummary.TabStop = false;
+
+            // lblNotes
+            this.lblNotes.Name = "lblNotes";
+            this.lblNotes.Location = new Point(12, 24);
+            this.lblNotes.Size = new Size(354, 20);
+            this.lblNotes.TabIndex = 0;
+            this.lblNotes.Text = "Teslimat notları";
+            this.lblNotes.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblNotes.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblNotes.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblNotes.AutoSize = false;
+            this.lblNotes.TabStop = false;
+
+            // rtbNotes
+            this.rtbNotes.Name = "rtbNotes";
+            this.rtbNotes.Location = new Point(12, 47);
+            this.rtbNotes.Size = new Size(356, 53);
+            this.rtbNotes.TabIndex = 1;
+            this.rtbNotes.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.rtbNotes.ForeColor = Color.FromArgb(34, 49, 65);
+            this.rtbNotes.BackColor = Color.White;
+            this.rtbNotes.BorderStyle = BorderStyle.FixedSingle;
+            this.rtbNotes.Text = "";
+
+            // lblSummary
+            this.lblSummary.Name = "lblSummary";
+            this.lblSummary.Location = new Point(12, 103);
+            this.lblSummary.Size = new Size(354, 20);
+            this.lblSummary.TabIndex = 2;
+            this.lblSummary.Text = "Kiralama özeti";
+            this.lblSummary.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSummary.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lblSummary.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSummary.AutoSize = false;
+            this.lblSummary.TabStop = false;
+
+            // lstRentalSummary
+            this.lstRentalSummary.Name = "lstRentalSummary";
+            this.lstRentalSummary.Location = new Point(12, 125);
+            this.lstRentalSummary.Size = new Size(356, 71);
+            this.lstRentalSummary.TabIndex = 3;
+            this.lstRentalSummary.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lstRentalSummary.ForeColor = Color.FromArgb(34, 49, 65);
+            this.lstRentalSummary.BackColor = Color.White;
+            this.lstRentalSummary.IntegralHeight = false;
+            this.lstRentalSummary.HorizontalScrollbar = true;
+
+            // pnlActions
+            this.pnlActions.Name = "pnlActions";
+            this.pnlActions.Location = new Point(16, 642);
+            this.pnlActions.Size = new Size(1118, 44);
+            this.pnlActions.TabIndex = 7;
+            this.pnlActions.BackColor = Color.FromArgb(231, 238, 245);
+            this.pnlActions.TabStop = false;
+
+            // btnCalculate
+            this.btnCalculate.Name = "btnCalculate";
+            this.btnCalculate.Location = new Point(8, 5);
+            this.btnCalculate.Size = new Size(270, 34);
+            this.btnCalculate.TabIndex = 0;
+            this.btnCalculate.Text = "Hesapla";
+            this.btnCalculate.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnCalculate.BackColor = Color.FromArgb(25, 113, 80);
+            this.btnCalculate.ForeColor = Color.White;
+            this.btnCalculate.FlatStyle = FlatStyle.Flat;
+            this.btnCalculate.UseVisualStyleBackColor = false;
+            this.btnCalculate.Cursor = Cursors.Hand;
+            this.btnCalculate.FlatAppearance.BorderSize = 0;
+
+            // btnShowSummary
+            this.btnShowSummary.Name = "btnShowSummary";
+            this.btnShowSummary.Location = new Point(286, 5);
+            this.btnShowSummary.Size = new Size(270, 34);
+            this.btnShowSummary.TabIndex = 1;
+            this.btnShowSummary.Text = "Özeti Göster";
+            this.btnShowSummary.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnShowSummary.BackColor = Color.FromArgb(36, 92, 156);
+            this.btnShowSummary.ForeColor = Color.White;
+            this.btnShowSummary.FlatStyle = FlatStyle.Flat;
+            this.btnShowSummary.UseVisualStyleBackColor = false;
+            this.btnShowSummary.Cursor = Cursors.Hand;
+            this.btnShowSummary.FlatAppearance.BorderSize = 0;
+
+            // btnClear
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Location = new Point(564, 5);
+            this.btnClear.Size = new Size(270, 34);
+            this.btnClear.TabIndex = 2;
+            this.btnClear.Text = "Temizle";
+            this.btnClear.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnClear.BackColor = Color.FromArgb(92, 110, 128);
+            this.btnClear.ForeColor = Color.White;
+            this.btnClear.FlatStyle = FlatStyle.Flat;
+            this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.Cursor = Cursors.Hand;
+            this.btnClear.FlatAppearance.BorderSize = 0;
+
+            // btnExit
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Location = new Point(842, 5);
+            this.btnExit.Size = new Size(268, 34);
+            this.btnExit.TabIndex = 3;
+            this.btnExit.Text = "Çıkış";
+            this.btnExit.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnExit.BackColor = Color.FromArgb(153, 66, 63);
+            this.btnExit.ForeColor = Color.White;
+            this.btnExit.FlatStyle = FlatStyle.Flat;
+            this.btnExit.UseVisualStyleBackColor = false;
+            this.btnExit.Cursor = Cursors.Hand;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+
+            this.Controls.Add(this.pnlHeader);
+            this.pnlHeader.Controls.Add(this.lblCompanyName);
+            this.pnlHeader.Controls.Add(this.lblHeaderSubtitle);
+            this.Controls.Add(this.grpCustomer);
+            this.grpCustomer.Controls.Add(this.lblCustomerName);
+            this.grpCustomer.Controls.Add(this.txtCustomerName);
+            this.grpCustomer.Controls.Add(this.lblPhoneNumber);
+            this.grpCustomer.Controls.Add(this.mskPhoneNumber);
+            this.grpCustomer.Controls.Add(this.lblReservationNumber);
+            this.grpCustomer.Controls.Add(this.txtReservationNumber);
+            this.grpCustomer.Controls.Add(this.lblCustomerType);
+            this.grpCustomer.Controls.Add(this.rdbIndividual);
+            this.grpCustomer.Controls.Add(this.rdbCorporate);
+            this.Controls.Add(this.grpVehicle);
+            this.grpVehicle.Controls.Add(this.lblBrand);
+            this.grpVehicle.Controls.Add(this.cmbBrand);
+            this.grpVehicle.Controls.Add(this.lblModel);
+            this.grpVehicle.Controls.Add(this.cmbModel);
+            this.grpVehicle.Controls.Add(this.lblFuelType);
+            this.grpVehicle.Controls.Add(this.cmbFuelType);
+            this.grpVehicle.Controls.Add(this.lblPlate);
+            this.grpVehicle.Controls.Add(this.mskPlate);
+            this.grpVehicle.Controls.Add(this.lblSegment);
+            this.grpVehicle.Controls.Add(this.txtSegment);
+            this.grpVehicle.Controls.Add(this.lblModelYear);
+            this.grpVehicle.Controls.Add(this.txtModelYear);
+            this.grpVehicle.Controls.Add(this.lblSeatCount);
+            this.grpVehicle.Controls.Add(this.txtSeatCount);
+            this.grpVehicle.Controls.Add(this.picVehicle);
+            this.grpVehicle.Controls.Add(this.lblVehicleImage);
+            this.Controls.Add(this.grpRental);
+            this.grpRental.Controls.Add(this.lblRentalDate);
+            this.grpRental.Controls.Add(this.dtpRentalDate);
+            this.grpRental.Controls.Add(this.lblReturnDate);
+            this.grpRental.Controls.Add(this.dtpReturnDate);
+            this.grpRental.Controls.Add(this.lblRentalDays);
+            this.grpRental.Controls.Add(this.txtRentalDays);
+            this.grpRental.Controls.Add(this.lblDailyPrice);
+            this.grpRental.Controls.Add(this.txtDailyPrice);
+            this.grpRental.Controls.Add(this.lblDailyInsurance);
+            this.grpRental.Controls.Add(this.txtDailyInsurance);
+            this.grpRental.Controls.Add(this.lblDiscountRate);
+            this.grpRental.Controls.Add(this.txtDiscountRate);
+            this.grpRental.Controls.Add(this.chkPaymentCompleted);
+            this.grpRental.Controls.Add(this.chkVehicleReturned);
+            this.Controls.Add(this.grpMileageFuel);
+            this.grpMileageFuel.Controls.Add(this.lblStartMileage);
+            this.grpMileageFuel.Controls.Add(this.txtStartMileage);
+            this.grpMileageFuel.Controls.Add(this.lblEndMileage);
+            this.grpMileageFuel.Controls.Add(this.txtEndMileage);
+            this.grpMileageFuel.Controls.Add(this.lblFuelConsumption);
+            this.grpMileageFuel.Controls.Add(this.txtFuelConsumption);
+            this.grpMileageFuel.Controls.Add(this.lblFuelPrice);
+            this.grpMileageFuel.Controls.Add(this.txtFuelPrice);
+            this.grpMileageFuel.Controls.Add(this.lblFuelLevel);
+            this.grpMileageFuel.Controls.Add(this.txtFuelLevel);
+            this.grpMileageFuel.Controls.Add(this.pnlFuelResults);
+            this.pnlFuelResults.Controls.Add(this.lblUsedMileageTitle);
+            this.pnlFuelResults.Controls.Add(this.lblUsedMileage);
+            this.pnlFuelResults.Controls.Add(this.lblEstimatedFuelTitle);
+            this.pnlFuelResults.Controls.Add(this.lblEstimatedFuel);
+            this.pnlFuelResults.Controls.Add(this.lblFuelCostTitle);
+            this.pnlFuelResults.Controls.Add(this.lblFuelCost);
+            this.Controls.Add(this.grpFinancial);
+            this.grpFinancial.Controls.Add(this.lblRentalTotalTitle);
+            this.grpFinancial.Controls.Add(this.lblRentalTotal);
+            this.grpFinancial.Controls.Add(this.lblInsuranceTotalTitle);
+            this.grpFinancial.Controls.Add(this.lblInsuranceTotal);
+            this.grpFinancial.Controls.Add(this.lblSubtotalTitle);
+            this.grpFinancial.Controls.Add(this.lblSubtotal);
+            this.grpFinancial.Controls.Add(this.lblDiscountAmountTitle);
+            this.grpFinancial.Controls.Add(this.lblDiscountAmount);
+            this.grpFinancial.Controls.Add(this.lblDiscountedTotalTitle);
+            this.grpFinancial.Controls.Add(this.lblDiscountedTotal);
+            this.grpFinancial.Controls.Add(this.lblTaxAmountTitle);
+            this.grpFinancial.Controls.Add(this.lblTaxAmount);
+            this.grpFinancial.Controls.Add(this.pnlGrandTotal);
+            this.pnlGrandTotal.Controls.Add(this.lblGrandTotalTitle);
+            this.pnlGrandTotal.Controls.Add(this.lblGrandTotal);
+            this.Controls.Add(this.grpSummary);
+            this.grpSummary.Controls.Add(this.lblNotes);
+            this.grpSummary.Controls.Add(this.rtbNotes);
+            this.grpSummary.Controls.Add(this.lblSummary);
+            this.grpSummary.Controls.Add(this.lstRentalSummary);
+            this.Controls.Add(this.pnlActions);
+            this.pnlActions.Controls.Add(this.btnCalculate);
+            this.pnlActions.Controls.Add(this.btnShowSummary);
+            this.pnlActions.Controls.Add(this.btnClear);
+            this.pnlActions.Controls.Add(this.btnExit);
+
+            // FrmCarRental
+            this.AutoScaleDimensions = new SizeF(96F, 96F);
+            this.AutoScaleMode = AutoScaleMode.Dpi;
+            this.AutoScroll = true;
+            this.BackColor = Color.FromArgb(239, 243, 247);
+            this.ClientSize = new Size(1150, 698);
+            this.Font = new Font("Segoe UI", 9F);
+            this.Name = "FrmCarRental";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "NovaDrive | Araç Kiralama ve Teslimat Sistemi";
+            this.pnlActions.ResumeLayout(false);
+            this.pnlActions.PerformLayout();
+            this.grpSummary.ResumeLayout(false);
+            this.grpSummary.PerformLayout();
+            this.pnlGrandTotal.ResumeLayout(false);
+            this.pnlGrandTotal.PerformLayout();
+            this.grpFinancial.ResumeLayout(false);
+            this.grpFinancial.PerformLayout();
+            this.pnlFuelResults.ResumeLayout(false);
+            this.pnlFuelResults.PerformLayout();
+            this.grpMileageFuel.ResumeLayout(false);
+            this.grpMileageFuel.PerformLayout();
+            this.grpRental.ResumeLayout(false);
+            this.grpRental.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picVehicle)).EndInit();
+            this.grpVehicle.ResumeLayout(false);
+            this.grpVehicle.PerformLayout();
+            this.grpCustomer.ResumeLayout(false);
+            this.grpCustomer.PerformLayout();
+            this.pnlHeader.ResumeLayout(false);
+            this.pnlHeader.PerformLayout();
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Panel pnlHeader;
+        private Label lblCompanyName;
+        private Label lblHeaderSubtitle;
+        private GroupBox grpCustomer;
+        private Label lblCustomerName;
+        private TextBox txtCustomerName;
+        private Label lblPhoneNumber;
+        private MaskedTextBox mskPhoneNumber;
+        private Label lblReservationNumber;
+        private TextBox txtReservationNumber;
+        private Label lblCustomerType;
+        private RadioButton rdbIndividual;
+        private RadioButton rdbCorporate;
+        private GroupBox grpVehicle;
+        private Label lblBrand;
+        private ComboBox cmbBrand;
+        private Label lblModel;
+        private ComboBox cmbModel;
+        private Label lblFuelType;
+        private ComboBox cmbFuelType;
+        private Label lblPlate;
+        private MaskedTextBox mskPlate;
+        private Label lblSegment;
+        private TextBox txtSegment;
+        private Label lblModelYear;
+        private TextBox txtModelYear;
+        private Label lblSeatCount;
+        private TextBox txtSeatCount;
+        private PictureBox picVehicle;
+        private Label lblVehicleImage;
+        private GroupBox grpRental;
+        private Label lblRentalDate;
+        private DateTimePicker dtpRentalDate;
+        private Label lblReturnDate;
+        private DateTimePicker dtpReturnDate;
+        private Label lblRentalDays;
+        private TextBox txtRentalDays;
+        private Label lblDailyPrice;
+        private TextBox txtDailyPrice;
+        private Label lblDailyInsurance;
+        private TextBox txtDailyInsurance;
+        private Label lblDiscountRate;
+        private TextBox txtDiscountRate;
+        private CheckBox chkPaymentCompleted;
+        private CheckBox chkVehicleReturned;
+        private GroupBox grpMileageFuel;
+        private Label lblStartMileage;
+        private TextBox txtStartMileage;
+        private Label lblEndMileage;
+        private TextBox txtEndMileage;
+        private Label lblFuelConsumption;
+        private TextBox txtFuelConsumption;
+        private Label lblFuelPrice;
+        private TextBox txtFuelPrice;
+        private Label lblFuelLevel;
+        private TextBox txtFuelLevel;
+        private Panel pnlFuelResults;
+        private Label lblUsedMileageTitle;
+        private Label lblUsedMileage;
+        private Label lblEstimatedFuelTitle;
+        private Label lblEstimatedFuel;
+        private Label lblFuelCostTitle;
+        private Label lblFuelCost;
+        private GroupBox grpFinancial;
+        private Label lblRentalTotalTitle;
+        private Label lblRentalTotal;
+        private Label lblInsuranceTotalTitle;
+        private Label lblInsuranceTotal;
+        private Label lblSubtotalTitle;
+        private Label lblSubtotal;
+        private Label lblDiscountAmountTitle;
+        private Label lblDiscountAmount;
+        private Label lblDiscountedTotalTitle;
+        private Label lblDiscountedTotal;
+        private Label lblTaxAmountTitle;
+        private Label lblTaxAmount;
+        private Panel pnlGrandTotal;
+        private Label lblGrandTotalTitle;
+        private Label lblGrandTotal;
+        private GroupBox grpSummary;
+        private Label lblNotes;
+        private RichTextBox rtbNotes;
+        private Label lblSummary;
+        private ListBox lstRentalSummary;
+        private Panel pnlActions;
+        private Button btnCalculate;
+        private Button btnShowSummary;
+        private Button btnClear;
+        private Button btnExit;
+    }
+}

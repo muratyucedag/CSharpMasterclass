@@ -1,0 +1,1711 @@
+﻿using System.Drawing;
+using System.Windows.Forms;
+
+namespace Module05_Loops
+{
+    partial class FrmAutoWash
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            this.pnlHeader = new Panel();
+            this.pnlAccent = new Panel();
+            this.lblBrand = new Label();
+            this.lblSubtitle = new Label();
+            this.lblStationTitle = new Label();
+            this.lblStationStatus = new Label();
+            this.lblHeaderDate = new Label();
+            this.grpCustomer = new GroupBox();
+            this.lblCustomerName = new Label();
+            this.txtCustomerName = new TextBox();
+            this.lblPhone = new Label();
+            this.mskPhone = new MaskedTextBox();
+            this.lblPlate = new Label();
+            this.txtPlate = new TextBox();
+            this.lblVehicleType = new Label();
+            this.cmbVehicleType = new ComboBox();
+            this.lblVehicleModel = new Label();
+            this.txtVehicleModel = new TextBox();
+            this.lblEntryDate = new Label();
+            this.dtpEntryDate = new DateTimePicker();
+            this.grpPackages = new GroupBox();
+            this.rdbBasic = new RadioButton();
+            this.lblBasicDetail = new Label();
+            this.rdbPremium = new RadioButton();
+            this.lblPremiumDetail = new Label();
+            this.rdbDeluxe = new RadioButton();
+            this.lblDeluxeDetail = new Label();
+            this.chkInteriorCleaning = new CheckBox();
+            this.chkTireShine = new CheckBox();
+            this.chkMember = new CheckBox();
+            this.pnlPrice = new Panel();
+            this.lblWashPriceTitle = new Label();
+            this.lblWashPrice = new Label();
+            this.grpDaily = new GroupBox();
+            this.lblDailyCountTitle = new Label();
+            this.lblDailyCount = new Label();
+            this.lblDailyRevenueTitle = new Label();
+            this.lblDailyRevenue = new Label();
+            this.lblDailyWaterTitle = new Label();
+            this.lblDailyWater = new Label();
+            this.grpWashProcess = new GroupBox();
+            this.pnlProcessState = new Panel();
+            this.lblCurrentStageTitle = new Label();
+            this.lblCurrentStage = new Label();
+            this.lblElapsedTimeTitle = new Label();
+            this.lblElapsedTime = new Label();
+            this.lblRemainingTimeTitle = new Label();
+            this.lblRemainingTime = new Label();
+            this.lblPreWashTitle = new Label();
+            this.prgPreWash = new ProgressBar();
+            this.lblPreWashPercent = new Label();
+            this.lblFoamTitle = new Label();
+            this.prgFoam = new ProgressBar();
+            this.lblFoamPercent = new Label();
+            this.lblBrushTitle = new Label();
+            this.prgBrush = new ProgressBar();
+            this.lblBrushPercent = new Label();
+            this.lblRinseTitle = new Label();
+            this.prgRinse = new ProgressBar();
+            this.lblRinsePercent = new Label();
+            this.lblPolishTitle = new Label();
+            this.prgPolish = new ProgressBar();
+            this.lblPolishPercent = new Label();
+            this.lblDryTitle = new Label();
+            this.prgDry = new ProgressBar();
+            this.lblDryPercent = new Label();
+            this.pnlOverall = new Panel();
+            this.lblOverallTitle = new Label();
+            this.lblOverallPercent = new Label();
+            this.prgOverall = new ProgressBar();
+            this.btnStart = new Button();
+            this.btnPause = new Button();
+            this.btnStop = new Button();
+            this.btnReset = new Button();
+            this.grpProcessLog = new GroupBox();
+            this.lstProcessLog = new ListBox();
+            this.btnClearLog = new Button();
+            this.btnClose = new Button();
+            this.grpBatch = new GroupBox();
+            this.lblBatchCountTitle = new Label();
+            this.nudBatchCount = new NumericUpDown();
+            this.btnCalculateBatch = new Button();
+            this.lblBatchRevenueTitle = new Label();
+            this.lblBatchRevenue = new Label();
+            this.lstBatchReport = new ListBox();
+            this.grpResources = new GroupBox();
+            this.lblWaterStock = new Label();
+            this.txtWaterStock = new TextBox();
+            this.lblDetergentStock = new Label();
+            this.txtDetergentStock = new TextBox();
+            this.btnCalculateCapacity = new Button();
+            this.lblCapacityTitle = new Label();
+            this.lblCapacity = new Label();
+            this.lblRemainingWaterTitle = new Label();
+            this.lblRemainingWater = new Label();
+            this.lblRemainingDetergentTitle = new Label();
+            this.lblRemainingDetergent = new Label();
+            this.grpQuality = new GroupBox();
+            this.lblInitialQuality = new Label();
+            this.nudInitialQuality = new NumericUpDown();
+            this.lblTargetQuality = new Label();
+            this.nudTargetQuality = new NumericUpDown();
+            this.lblQualityIncrement = new Label();
+            this.nudQualityIncrement = new NumericUpDown();
+            this.btnQualityTest = new Button();
+            this.lblQualityTestCountTitle = new Label();
+            this.lblQualityTestCount = new Label();
+            this.lblFinalQualityTitle = new Label();
+            this.lblFinalQuality = new Label();
+            this.timerWash = new System.Windows.Forms.Timer(this.components);
+            this.timerElapsedTime = new System.Windows.Forms.Timer(this.components);
+            this.pnlHeader.SuspendLayout();
+            this.pnlAccent.SuspendLayout();
+            this.grpCustomer.SuspendLayout();
+            this.grpPackages.SuspendLayout();
+            this.pnlPrice.SuspendLayout();
+            this.grpDaily.SuspendLayout();
+            this.grpWashProcess.SuspendLayout();
+            this.pnlProcessState.SuspendLayout();
+            this.pnlOverall.SuspendLayout();
+            this.grpProcessLog.SuspendLayout();
+            this.grpBatch.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.nudBatchCount)).BeginInit();
+            this.grpResources.SuspendLayout();
+            this.grpQuality.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.nudInitialQuality)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nudTargetQuality)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nudQualityIncrement)).BeginInit();
+            this.SuspendLayout();
+
+            // pnlHeader
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Location = new Point(0, 0);
+            this.pnlHeader.Size = new Size(1060, 54);
+            this.pnlHeader.TabIndex = 0;
+            this.pnlHeader.BackColor = Color.FromArgb(16, 42, 67);
+            this.pnlHeader.TabStop = false;
+
+            // pnlAccent
+            this.pnlAccent.Name = "pnlAccent";
+            this.pnlAccent.Location = new Point(0, 0);
+            this.pnlAccent.Size = new Size(8, 54);
+            this.pnlAccent.TabIndex = 0;
+            this.pnlAccent.BackColor = Color.FromArgb(2, 132, 199);
+            this.pnlAccent.TabStop = false;
+
+            // lblBrand
+            this.lblBrand.Name = "lblBrand";
+            this.lblBrand.Location = new Point(20, 2);
+            this.lblBrand.Size = new Size(450, 30);
+            this.lblBrand.TabIndex = 1;
+            this.lblBrand.Text = "AquaDrive";
+            this.lblBrand.Font = new Font("Segoe UI", 20F, FontStyle.Bold);
+            this.lblBrand.ForeColor = Color.White;
+            this.lblBrand.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBrand.AutoSize = false;
+            this.lblBrand.TabStop = false;
+
+            // lblSubtitle
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Location = new Point(22, 32);
+            this.lblSubtitle.Size = new Size(630, 19);
+            this.lblSubtitle.TabIndex = 2;
+            this.lblSubtitle.Text = "Otomatik Araç Yıkama ve İşlem Takip Sistemi";
+            this.lblSubtitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblSubtitle.ForeColor = Color.FromArgb(188, 221, 239);
+            this.lblSubtitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblSubtitle.AutoSize = false;
+            this.lblSubtitle.TabStop = false;
+
+            // lblStationTitle
+            this.lblStationTitle.Name = "lblStationTitle";
+            this.lblStationTitle.Location = new Point(704, 5);
+            this.lblStationTitle.Size = new Size(180, 24);
+            this.lblStationTitle.TabIndex = 3;
+            this.lblStationTitle.Text = "Yıkama istasyonu";
+            this.lblStationTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblStationTitle.ForeColor = Color.FromArgb(188, 221, 239);
+            this.lblStationTitle.TextAlign = ContentAlignment.MiddleRight;
+            this.lblStationTitle.AutoSize = false;
+            this.lblStationTitle.TabStop = false;
+
+            // lblStationStatus
+            this.lblStationStatus.Name = "lblStationStatus";
+            this.lblStationStatus.Location = new Point(894, 5);
+            this.lblStationStatus.Size = new Size(150, 24);
+            this.lblStationStatus.TabIndex = 4;
+            this.lblStationStatus.Text = "Hazır";
+            this.lblStationStatus.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblStationStatus.ForeColor = Color.FromArgb(117, 224, 182);
+            this.lblStationStatus.TextAlign = ContentAlignment.MiddleRight;
+            this.lblStationStatus.AutoSize = false;
+            this.lblStationStatus.TabStop = false;
+
+            // lblHeaderDate
+            this.lblHeaderDate.Name = "lblHeaderDate";
+            this.lblHeaderDate.Location = new Point(704, 30);
+            this.lblHeaderDate.Size = new Size(340, 20);
+            this.lblHeaderDate.TabIndex = 5;
+            this.lblHeaderDate.Text = "";
+            this.lblHeaderDate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblHeaderDate.ForeColor = Color.White;
+            this.lblHeaderDate.TextAlign = ContentAlignment.MiddleRight;
+            this.lblHeaderDate.AutoSize = false;
+            this.lblHeaderDate.TabStop = false;
+
+            // grpCustomer
+            this.grpCustomer.Name = "grpCustomer";
+            this.grpCustomer.Location = new Point(10, 62);
+            this.grpCustomer.Size = new Size(312, 178);
+            this.grpCustomer.TabIndex = 1;
+            this.grpCustomer.Text = "Müşteri ve Araç Bilgileri";
+            this.grpCustomer.BackColor = Color.White;
+            this.grpCustomer.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpCustomer.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpCustomer.TabStop = false;
+
+            // lblCustomerName
+            this.lblCustomerName.Name = "lblCustomerName";
+            this.lblCustomerName.Location = new Point(12, 21);
+            this.lblCustomerName.Size = new Size(108, 23);
+            this.lblCustomerName.TabIndex = 0;
+            this.lblCustomerName.Text = "Ad Soyad:";
+            this.lblCustomerName.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCustomerName.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblCustomerName.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCustomerName.AutoSize = false;
+            this.lblCustomerName.TabStop = false;
+
+            // txtCustomerName
+            this.txtCustomerName.Name = "txtCustomerName";
+            this.txtCustomerName.Location = new Point(123, 21);
+            this.txtCustomerName.Size = new Size(177, 23);
+            this.txtCustomerName.TabIndex = 1;
+            this.txtCustomerName.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.txtCustomerName.ForeColor = Color.FromArgb(29, 48, 65);
+            this.txtCustomerName.BackColor = Color.White;
+            this.txtCustomerName.Text = "";
+
+            // lblPhone
+            this.lblPhone.Name = "lblPhone";
+            this.lblPhone.Location = new Point(12, 46);
+            this.lblPhone.Size = new Size(108, 23);
+            this.lblPhone.TabIndex = 2;
+            this.lblPhone.Text = "Telefon:";
+            this.lblPhone.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPhone.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblPhone.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPhone.AutoSize = false;
+            this.lblPhone.TabStop = false;
+
+            // mskPhone
+            this.mskPhone.Name = "mskPhone";
+            this.mskPhone.Location = new Point(123, 46);
+            this.mskPhone.Size = new Size(177, 23);
+            this.mskPhone.TabIndex = 3;
+            this.mskPhone.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.mskPhone.ForeColor = Color.FromArgb(29, 48, 65);
+            this.mskPhone.BackColor = Color.White;
+            this.mskPhone.Mask = "(000) 000 00 00";
+
+            // lblPlate
+            this.lblPlate.Name = "lblPlate";
+            this.lblPlate.Location = new Point(12, 71);
+            this.lblPlate.Size = new Size(108, 23);
+            this.lblPlate.TabIndex = 4;
+            this.lblPlate.Text = "Plaka:";
+            this.lblPlate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPlate.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblPlate.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPlate.AutoSize = false;
+            this.lblPlate.TabStop = false;
+
+            // txtPlate
+            this.txtPlate.Name = "txtPlate";
+            this.txtPlate.Location = new Point(123, 71);
+            this.txtPlate.Size = new Size(177, 23);
+            this.txtPlate.TabIndex = 5;
+            this.txtPlate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.txtPlate.ForeColor = Color.FromArgb(29, 48, 65);
+            this.txtPlate.BackColor = Color.White;
+            this.txtPlate.Text = "";
+            this.txtPlate.MaxLength = 12;
+            this.txtPlate.CharacterCasing = CharacterCasing.Upper;
+
+            // lblVehicleType
+            this.lblVehicleType.Name = "lblVehicleType";
+            this.lblVehicleType.Location = new Point(12, 96);
+            this.lblVehicleType.Size = new Size(108, 23);
+            this.lblVehicleType.TabIndex = 6;
+            this.lblVehicleType.Text = "Araç Türü:";
+            this.lblVehicleType.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblVehicleType.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblVehicleType.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblVehicleType.AutoSize = false;
+            this.lblVehicleType.TabStop = false;
+
+            // cmbVehicleType
+            this.cmbVehicleType.Name = "cmbVehicleType";
+            this.cmbVehicleType.Location = new Point(123, 96);
+            this.cmbVehicleType.Size = new Size(177, 23);
+            this.cmbVehicleType.TabIndex = 7;
+            this.cmbVehicleType.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.cmbVehicleType.ForeColor = Color.FromArgb(29, 48, 65);
+            this.cmbVehicleType.BackColor = Color.White;
+            this.cmbVehicleType.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbVehicleType.Items.AddRange(new object[] { "Otomobil", "SUV", "Hafif Ticari" });
+            this.cmbVehicleType.SelectedIndex = 0;
+
+            // lblVehicleModel
+            this.lblVehicleModel.Name = "lblVehicleModel";
+            this.lblVehicleModel.Location = new Point(12, 121);
+            this.lblVehicleModel.Size = new Size(108, 23);
+            this.lblVehicleModel.TabIndex = 8;
+            this.lblVehicleModel.Text = "Marka / Model:";
+            this.lblVehicleModel.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblVehicleModel.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblVehicleModel.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblVehicleModel.AutoSize = false;
+            this.lblVehicleModel.TabStop = false;
+
+            // txtVehicleModel
+            this.txtVehicleModel.Name = "txtVehicleModel";
+            this.txtVehicleModel.Location = new Point(123, 121);
+            this.txtVehicleModel.Size = new Size(177, 23);
+            this.txtVehicleModel.TabIndex = 9;
+            this.txtVehicleModel.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.txtVehicleModel.ForeColor = Color.FromArgb(29, 48, 65);
+            this.txtVehicleModel.BackColor = Color.White;
+            this.txtVehicleModel.Text = "";
+
+            // lblEntryDate
+            this.lblEntryDate.Name = "lblEntryDate";
+            this.lblEntryDate.Location = new Point(12, 146);
+            this.lblEntryDate.Size = new Size(108, 23);
+            this.lblEntryDate.TabIndex = 10;
+            this.lblEntryDate.Text = "İşlem Tarihi:";
+            this.lblEntryDate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblEntryDate.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblEntryDate.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblEntryDate.AutoSize = false;
+            this.lblEntryDate.TabStop = false;
+
+            // dtpEntryDate
+            this.dtpEntryDate.Name = "dtpEntryDate";
+            this.dtpEntryDate.Location = new Point(123, 146);
+            this.dtpEntryDate.Size = new Size(177, 23);
+            this.dtpEntryDate.TabIndex = 11;
+            this.dtpEntryDate.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.dtpEntryDate.ForeColor = Color.FromArgb(29, 48, 65);
+            this.dtpEntryDate.BackColor = Color.White;
+            this.dtpEntryDate.Format = DateTimePickerFormat.Short;
+
+            // grpPackages
+            this.grpPackages.Name = "grpPackages";
+            this.grpPackages.Location = new Point(10, 248);
+            this.grpPackages.Size = new Size(312, 216);
+            this.grpPackages.TabIndex = 2;
+            this.grpPackages.Text = "Yıkama Paketi ve Ek Hizmetler";
+            this.grpPackages.BackColor = Color.White;
+            this.grpPackages.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpPackages.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpPackages.TabStop = false;
+
+            // rdbBasic
+            this.rdbBasic.Name = "rdbBasic";
+            this.rdbBasic.Location = new Point(12, 20);
+            this.rdbBasic.Size = new Size(288, 19);
+            this.rdbBasic.TabIndex = 0;
+            this.rdbBasic.Text = "Basic Wash  •  250 TL";
+            this.rdbBasic.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.rdbBasic.ForeColor = Color.FromArgb(29, 48, 65);
+            this.rdbBasic.Checked = false;
+            this.rdbBasic.UseVisualStyleBackColor = true;
+
+            // lblBasicDetail
+            this.lblBasicDetail.Name = "lblBasicDetail";
+            this.lblBasicDetail.Location = new Point(32, 39);
+            this.lblBasicDetail.Size = new Size(268, 14);
+            this.lblBasicDetail.TabIndex = 1;
+            this.lblBasicDetail.Text = "3 aşama / 30 sn / 60 L su / 1 L deterjan";
+            this.lblBasicDetail.Font = new Font("Segoe UI", 8F, FontStyle.Regular);
+            this.lblBasicDetail.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblBasicDetail.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBasicDetail.AutoSize = false;
+            this.lblBasicDetail.TabStop = false;
+
+            // rdbPremium
+            this.rdbPremium.Name = "rdbPremium";
+            this.rdbPremium.Location = new Point(12, 53);
+            this.rdbPremium.Size = new Size(288, 19);
+            this.rdbPremium.TabIndex = 2;
+            this.rdbPremium.Text = "Premium Wash  •  400 TL";
+            this.rdbPremium.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.rdbPremium.ForeColor = Color.FromArgb(29, 48, 65);
+            this.rdbPremium.Checked = true;
+            this.rdbPremium.UseVisualStyleBackColor = true;
+
+            // lblPremiumDetail
+            this.lblPremiumDetail.Name = "lblPremiumDetail";
+            this.lblPremiumDetail.Location = new Point(32, 72);
+            this.lblPremiumDetail.Size = new Size(268, 14);
+            this.lblPremiumDetail.TabIndex = 3;
+            this.lblPremiumDetail.Text = "5 aşama / 50 sn / 90 L su / 2 L deterjan";
+            this.lblPremiumDetail.Font = new Font("Segoe UI", 8F, FontStyle.Regular);
+            this.lblPremiumDetail.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblPremiumDetail.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPremiumDetail.AutoSize = false;
+            this.lblPremiumDetail.TabStop = false;
+
+            // rdbDeluxe
+            this.rdbDeluxe.Name = "rdbDeluxe";
+            this.rdbDeluxe.Location = new Point(12, 86);
+            this.rdbDeluxe.Size = new Size(288, 19);
+            this.rdbDeluxe.TabIndex = 4;
+            this.rdbDeluxe.Text = "Deluxe Wash  •  600 TL";
+            this.rdbDeluxe.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.rdbDeluxe.ForeColor = Color.FromArgb(29, 48, 65);
+            this.rdbDeluxe.Checked = false;
+            this.rdbDeluxe.UseVisualStyleBackColor = true;
+
+            // lblDeluxeDetail
+            this.lblDeluxeDetail.Name = "lblDeluxeDetail";
+            this.lblDeluxeDetail.Location = new Point(32, 105);
+            this.lblDeluxeDetail.Size = new Size(268, 14);
+            this.lblDeluxeDetail.TabIndex = 5;
+            this.lblDeluxeDetail.Text = "6 aşama / 60 sn / 120 L su / 3 L deterjan";
+            this.lblDeluxeDetail.Font = new Font("Segoe UI", 8F, FontStyle.Regular);
+            this.lblDeluxeDetail.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblDeluxeDetail.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDeluxeDetail.AutoSize = false;
+            this.lblDeluxeDetail.TabStop = false;
+
+            // chkInteriorCleaning
+            this.chkInteriorCleaning.Name = "chkInteriorCleaning";
+            this.chkInteriorCleaning.Location = new Point(12, 120);
+            this.chkInteriorCleaning.Size = new Size(288, 21);
+            this.chkInteriorCleaning.TabIndex = 6;
+            this.chkInteriorCleaning.Text = "İç temizlik (+100 TL)";
+            this.chkInteriorCleaning.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkInteriorCleaning.ForeColor = Color.FromArgb(29, 48, 65);
+            this.chkInteriorCleaning.Checked = false;
+            this.chkInteriorCleaning.UseVisualStyleBackColor = true;
+
+            // chkTireShine
+            this.chkTireShine.Name = "chkTireShine";
+            this.chkTireShine.Location = new Point(12, 142);
+            this.chkTireShine.Size = new Size(288, 21);
+            this.chkTireShine.TabIndex = 7;
+            this.chkTireShine.Text = "Lastik parlatma (+50 TL)";
+            this.chkTireShine.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkTireShine.ForeColor = Color.FromArgb(29, 48, 65);
+            this.chkTireShine.Checked = false;
+            this.chkTireShine.UseVisualStyleBackColor = true;
+
+            // chkMember
+            this.chkMember.Name = "chkMember";
+            this.chkMember.Location = new Point(12, 164);
+            this.chkMember.Size = new Size(288, 21);
+            this.chkMember.TabIndex = 8;
+            this.chkMember.Text = "Üye indirimi (%10)";
+            this.chkMember.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkMember.ForeColor = Color.FromArgb(29, 48, 65);
+            this.chkMember.Checked = false;
+            this.chkMember.UseVisualStyleBackColor = true;
+
+            // pnlPrice
+            this.pnlPrice.Name = "pnlPrice";
+            this.pnlPrice.Location = new Point(12, 188);
+            this.pnlPrice.Size = new Size(288, 24);
+            this.pnlPrice.TabIndex = 9;
+            this.pnlPrice.BackColor = Color.FromArgb(16, 42, 67);
+            this.pnlPrice.TabStop = false;
+
+            // lblWashPriceTitle
+            this.lblWashPriceTitle.Name = "lblWashPriceTitle";
+            this.lblWashPriceTitle.Location = new Point(8, 1);
+            this.lblWashPriceTitle.Size = new Size(152, 22);
+            this.lblWashPriceTitle.TabIndex = 0;
+            this.lblWashPriceTitle.Text = "Ödenecek tutar";
+            this.lblWashPriceTitle.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblWashPriceTitle.ForeColor = Color.White;
+            this.lblWashPriceTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblWashPriceTitle.AutoSize = false;
+            this.lblWashPriceTitle.TabStop = false;
+
+            // lblWashPrice
+            this.lblWashPrice.Name = "lblWashPrice";
+            this.lblWashPrice.Location = new Point(162, 1);
+            this.lblWashPrice.Size = new Size(118, 22);
+            this.lblWashPrice.TabIndex = 1;
+            this.lblWashPrice.Text = "0,00 TL";
+            this.lblWashPrice.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblWashPrice.ForeColor = Color.White;
+            this.lblWashPrice.TextAlign = ContentAlignment.MiddleRight;
+            this.lblWashPrice.AutoSize = false;
+            this.lblWashPrice.TabStop = false;
+
+            // grpDaily
+            this.grpDaily.Name = "grpDaily";
+            this.grpDaily.Location = new Point(10, 472);
+            this.grpDaily.Size = new Size(312, 90);
+            this.grpDaily.TabIndex = 3;
+            this.grpDaily.Text = "Günlük İşlem Özeti";
+            this.grpDaily.BackColor = Color.White;
+            this.grpDaily.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpDaily.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpDaily.TabStop = false;
+
+            // lblDailyCountTitle
+            this.lblDailyCountTitle.Name = "lblDailyCountTitle";
+            this.lblDailyCountTitle.Location = new Point(12, 21);
+            this.lblDailyCountTitle.Size = new Size(162, 20);
+            this.lblDailyCountTitle.TabIndex = 0;
+            this.lblDailyCountTitle.Text = "Yıkanan araç:";
+            this.lblDailyCountTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDailyCountTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblDailyCountTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDailyCountTitle.AutoSize = false;
+            this.lblDailyCountTitle.TabStop = false;
+
+            // lblDailyCount
+            this.lblDailyCount.Name = "lblDailyCount";
+            this.lblDailyCount.Location = new Point(188, 21);
+            this.lblDailyCount.Size = new Size(112, 20);
+            this.lblDailyCount.TabIndex = 1;
+            this.lblDailyCount.Text = "0";
+            this.lblDailyCount.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblDailyCount.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblDailyCount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDailyCount.AutoSize = false;
+            this.lblDailyCount.TabStop = false;
+
+            // lblDailyRevenueTitle
+            this.lblDailyRevenueTitle.Name = "lblDailyRevenueTitle";
+            this.lblDailyRevenueTitle.Location = new Point(12, 42);
+            this.lblDailyRevenueTitle.Size = new Size(162, 20);
+            this.lblDailyRevenueTitle.TabIndex = 2;
+            this.lblDailyRevenueTitle.Text = "Toplam gelir:";
+            this.lblDailyRevenueTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDailyRevenueTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblDailyRevenueTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDailyRevenueTitle.AutoSize = false;
+            this.lblDailyRevenueTitle.TabStop = false;
+
+            // lblDailyRevenue
+            this.lblDailyRevenue.Name = "lblDailyRevenue";
+            this.lblDailyRevenue.Location = new Point(188, 42);
+            this.lblDailyRevenue.Size = new Size(112, 20);
+            this.lblDailyRevenue.TabIndex = 3;
+            this.lblDailyRevenue.Text = "0,00 TL";
+            this.lblDailyRevenue.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblDailyRevenue.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblDailyRevenue.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDailyRevenue.AutoSize = false;
+            this.lblDailyRevenue.TabStop = false;
+
+            // lblDailyWaterTitle
+            this.lblDailyWaterTitle.Name = "lblDailyWaterTitle";
+            this.lblDailyWaterTitle.Location = new Point(12, 63);
+            this.lblDailyWaterTitle.Size = new Size(162, 20);
+            this.lblDailyWaterTitle.TabIndex = 4;
+            this.lblDailyWaterTitle.Text = "Tüketilen su:";
+            this.lblDailyWaterTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDailyWaterTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblDailyWaterTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDailyWaterTitle.AutoSize = false;
+            this.lblDailyWaterTitle.TabStop = false;
+
+            // lblDailyWater
+            this.lblDailyWater.Name = "lblDailyWater";
+            this.lblDailyWater.Location = new Point(188, 63);
+            this.lblDailyWater.Size = new Size(112, 20);
+            this.lblDailyWater.TabIndex = 5;
+            this.lblDailyWater.Text = "0 L";
+            this.lblDailyWater.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblDailyWater.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblDailyWater.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDailyWater.AutoSize = false;
+            this.lblDailyWater.TabStop = false;
+
+            // grpWashProcess
+            this.grpWashProcess.Name = "grpWashProcess";
+            this.grpWashProcess.Location = new Point(332, 62);
+            this.grpWashProcess.Size = new Size(376, 356);
+            this.grpWashProcess.TabIndex = 4;
+            this.grpWashProcess.Text = "Canlı Yıkama Takibi";
+            this.grpWashProcess.BackColor = Color.White;
+            this.grpWashProcess.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpWashProcess.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpWashProcess.TabStop = false;
+
+            // pnlProcessState
+            this.pnlProcessState.Name = "pnlProcessState";
+            this.pnlProcessState.Location = new Point(12, 21);
+            this.pnlProcessState.Size = new Size(352, 52);
+            this.pnlProcessState.TabIndex = 0;
+            this.pnlProcessState.BackColor = Color.FromArgb(232, 242, 249);
+            this.pnlProcessState.TabStop = false;
+
+            // lblCurrentStageTitle
+            this.lblCurrentStageTitle.Name = "lblCurrentStageTitle";
+            this.lblCurrentStageTitle.Location = new Point(8, 3);
+            this.lblCurrentStageTitle.Size = new Size(100, 22);
+            this.lblCurrentStageTitle.TabIndex = 0;
+            this.lblCurrentStageTitle.Text = "Aktif aşama:";
+            this.lblCurrentStageTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCurrentStageTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblCurrentStageTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCurrentStageTitle.AutoSize = false;
+            this.lblCurrentStageTitle.TabStop = false;
+
+            // lblCurrentStage
+            this.lblCurrentStage.Name = "lblCurrentStage";
+            this.lblCurrentStage.Location = new Point(112, 3);
+            this.lblCurrentStage.Size = new Size(232, 22);
+            this.lblCurrentStage.TabIndex = 1;
+            this.lblCurrentStage.Text = "Bekleniyor";
+            this.lblCurrentStage.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            this.lblCurrentStage.ForeColor = Color.FromArgb(16, 42, 67);
+            this.lblCurrentStage.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCurrentStage.AutoSize = false;
+            this.lblCurrentStage.TabStop = false;
+
+            // lblElapsedTimeTitle
+            this.lblElapsedTimeTitle.Name = "lblElapsedTimeTitle";
+            this.lblElapsedTimeTitle.Location = new Point(8, 27);
+            this.lblElapsedTimeTitle.Size = new Size(81, 22);
+            this.lblElapsedTimeTitle.TabIndex = 2;
+            this.lblElapsedTimeTitle.Text = "Geçen süre:";
+            this.lblElapsedTimeTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblElapsedTimeTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblElapsedTimeTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblElapsedTimeTitle.AutoSize = false;
+            this.lblElapsedTimeTitle.TabStop = false;
+
+            // lblElapsedTime
+            this.lblElapsedTime.Name = "lblElapsedTime";
+            this.lblElapsedTime.Location = new Point(91, 27);
+            this.lblElapsedTime.Size = new Size(65, 22);
+            this.lblElapsedTime.TabIndex = 3;
+            this.lblElapsedTime.Text = "00:00";
+            this.lblElapsedTime.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblElapsedTime.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblElapsedTime.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblElapsedTime.AutoSize = false;
+            this.lblElapsedTime.TabStop = false;
+
+            // lblRemainingTimeTitle
+            this.lblRemainingTimeTitle.Name = "lblRemainingTimeTitle";
+            this.lblRemainingTimeTitle.Location = new Point(166, 27);
+            this.lblRemainingTimeTitle.Size = new Size(94, 22);
+            this.lblRemainingTimeTitle.TabIndex = 4;
+            this.lblRemainingTimeTitle.Text = "Kalan süre:";
+            this.lblRemainingTimeTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRemainingTimeTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblRemainingTimeTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRemainingTimeTitle.AutoSize = false;
+            this.lblRemainingTimeTitle.TabStop = false;
+
+            // lblRemainingTime
+            this.lblRemainingTime.Name = "lblRemainingTime";
+            this.lblRemainingTime.Location = new Point(264, 27);
+            this.lblRemainingTime.Size = new Size(80, 22);
+            this.lblRemainingTime.TabIndex = 5;
+            this.lblRemainingTime.Text = "00:00";
+            this.lblRemainingTime.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblRemainingTime.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblRemainingTime.TextAlign = ContentAlignment.MiddleRight;
+            this.lblRemainingTime.AutoSize = false;
+            this.lblRemainingTime.TabStop = false;
+
+            // lblPreWashTitle
+            this.lblPreWashTitle.Name = "lblPreWashTitle";
+            this.lblPreWashTitle.Location = new Point(12, 115);
+            this.lblPreWashTitle.Size = new Size(106, 23);
+            this.lblPreWashTitle.TabIndex = 1;
+            this.lblPreWashTitle.Text = "Ön yıkama";
+            this.lblPreWashTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPreWashTitle.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblPreWashTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPreWashTitle.AutoSize = false;
+            this.lblPreWashTitle.TabStop = false;
+
+            // prgPreWash
+            this.prgPreWash.Name = "prgPreWash";
+            this.prgPreWash.Location = new Point(120, 118);
+            this.prgPreWash.Size = new Size(190, 17);
+            this.prgPreWash.TabIndex = 2;
+            this.prgPreWash.Minimum = 0;
+            this.prgPreWash.Maximum = 100;
+            this.prgPreWash.Value = 0;
+            this.prgPreWash.Step = 1;
+            this.prgPreWash.Style = ProgressBarStyle.Continuous;
+            this.prgPreWash.TabStop = false;
+
+            // lblPreWashPercent
+            this.lblPreWashPercent.Name = "lblPreWashPercent";
+            this.lblPreWashPercent.Location = new Point(314, 115);
+            this.lblPreWashPercent.Size = new Size(50, 23);
+            this.lblPreWashPercent.TabIndex = 3;
+            this.lblPreWashPercent.Text = "%0";
+            this.lblPreWashPercent.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblPreWashPercent.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblPreWashPercent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblPreWashPercent.AutoSize = false;
+            this.lblPreWashPercent.TabStop = false;
+
+            // lblFoamTitle
+            this.lblFoamTitle.Name = "lblFoamTitle";
+            this.lblFoamTitle.Location = new Point(12, 145);
+            this.lblFoamTitle.Size = new Size(106, 23);
+            this.lblFoamTitle.TabIndex = 4;
+            this.lblFoamTitle.Text = "Köpükleme";
+            this.lblFoamTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblFoamTitle.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblFoamTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblFoamTitle.AutoSize = false;
+            this.lblFoamTitle.TabStop = false;
+
+            // prgFoam
+            this.prgFoam.Name = "prgFoam";
+            this.prgFoam.Location = new Point(120, 148);
+            this.prgFoam.Size = new Size(190, 17);
+            this.prgFoam.TabIndex = 5;
+            this.prgFoam.Minimum = 0;
+            this.prgFoam.Maximum = 100;
+            this.prgFoam.Value = 0;
+            this.prgFoam.Step = 1;
+            this.prgFoam.Style = ProgressBarStyle.Continuous;
+            this.prgFoam.TabStop = false;
+
+            // lblFoamPercent
+            this.lblFoamPercent.Name = "lblFoamPercent";
+            this.lblFoamPercent.Location = new Point(314, 145);
+            this.lblFoamPercent.Size = new Size(50, 23);
+            this.lblFoamPercent.TabIndex = 6;
+            this.lblFoamPercent.Text = "%0";
+            this.lblFoamPercent.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblFoamPercent.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblFoamPercent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblFoamPercent.AutoSize = false;
+            this.lblFoamPercent.TabStop = false;
+
+            // lblBrushTitle
+            this.lblBrushTitle.Name = "lblBrushTitle";
+            this.lblBrushTitle.Location = new Point(12, 175);
+            this.lblBrushTitle.Size = new Size(106, 23);
+            this.lblBrushTitle.TabIndex = 7;
+            this.lblBrushTitle.Text = "Fırçalama";
+            this.lblBrushTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblBrushTitle.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblBrushTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBrushTitle.AutoSize = false;
+            this.lblBrushTitle.TabStop = false;
+
+            // prgBrush
+            this.prgBrush.Name = "prgBrush";
+            this.prgBrush.Location = new Point(120, 178);
+            this.prgBrush.Size = new Size(190, 17);
+            this.prgBrush.TabIndex = 8;
+            this.prgBrush.Minimum = 0;
+            this.prgBrush.Maximum = 100;
+            this.prgBrush.Value = 0;
+            this.prgBrush.Step = 1;
+            this.prgBrush.Style = ProgressBarStyle.Continuous;
+            this.prgBrush.TabStop = false;
+
+            // lblBrushPercent
+            this.lblBrushPercent.Name = "lblBrushPercent";
+            this.lblBrushPercent.Location = new Point(314, 175);
+            this.lblBrushPercent.Size = new Size(50, 23);
+            this.lblBrushPercent.TabIndex = 9;
+            this.lblBrushPercent.Text = "%0";
+            this.lblBrushPercent.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblBrushPercent.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblBrushPercent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblBrushPercent.AutoSize = false;
+            this.lblBrushPercent.TabStop = false;
+
+            // lblRinseTitle
+            this.lblRinseTitle.Name = "lblRinseTitle";
+            this.lblRinseTitle.Location = new Point(12, 205);
+            this.lblRinseTitle.Size = new Size(106, 23);
+            this.lblRinseTitle.TabIndex = 10;
+            this.lblRinseTitle.Text = "Durulama";
+            this.lblRinseTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRinseTitle.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblRinseTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRinseTitle.AutoSize = false;
+            this.lblRinseTitle.TabStop = false;
+
+            // prgRinse
+            this.prgRinse.Name = "prgRinse";
+            this.prgRinse.Location = new Point(120, 208);
+            this.prgRinse.Size = new Size(190, 17);
+            this.prgRinse.TabIndex = 11;
+            this.prgRinse.Minimum = 0;
+            this.prgRinse.Maximum = 100;
+            this.prgRinse.Value = 0;
+            this.prgRinse.Step = 1;
+            this.prgRinse.Style = ProgressBarStyle.Continuous;
+            this.prgRinse.TabStop = false;
+
+            // lblRinsePercent
+            this.lblRinsePercent.Name = "lblRinsePercent";
+            this.lblRinsePercent.Location = new Point(314, 205);
+            this.lblRinsePercent.Size = new Size(50, 23);
+            this.lblRinsePercent.TabIndex = 12;
+            this.lblRinsePercent.Text = "%0";
+            this.lblRinsePercent.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblRinsePercent.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblRinsePercent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblRinsePercent.AutoSize = false;
+            this.lblRinsePercent.TabStop = false;
+
+            // lblPolishTitle
+            this.lblPolishTitle.Name = "lblPolishTitle";
+            this.lblPolishTitle.Location = new Point(12, 235);
+            this.lblPolishTitle.Size = new Size(106, 23);
+            this.lblPolishTitle.TabIndex = 13;
+            this.lblPolishTitle.Text = "Cilalama";
+            this.lblPolishTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblPolishTitle.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblPolishTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPolishTitle.AutoSize = false;
+            this.lblPolishTitle.TabStop = false;
+
+            // prgPolish
+            this.prgPolish.Name = "prgPolish";
+            this.prgPolish.Location = new Point(120, 238);
+            this.prgPolish.Size = new Size(190, 17);
+            this.prgPolish.TabIndex = 14;
+            this.prgPolish.Minimum = 0;
+            this.prgPolish.Maximum = 100;
+            this.prgPolish.Value = 0;
+            this.prgPolish.Step = 1;
+            this.prgPolish.Style = ProgressBarStyle.Continuous;
+            this.prgPolish.TabStop = false;
+
+            // lblPolishPercent
+            this.lblPolishPercent.Name = "lblPolishPercent";
+            this.lblPolishPercent.Location = new Point(314, 235);
+            this.lblPolishPercent.Size = new Size(50, 23);
+            this.lblPolishPercent.TabIndex = 15;
+            this.lblPolishPercent.Text = "%0";
+            this.lblPolishPercent.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblPolishPercent.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblPolishPercent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblPolishPercent.AutoSize = false;
+            this.lblPolishPercent.TabStop = false;
+
+            // lblDryTitle
+            this.lblDryTitle.Name = "lblDryTitle";
+            this.lblDryTitle.Location = new Point(12, 265);
+            this.lblDryTitle.Size = new Size(106, 23);
+            this.lblDryTitle.TabIndex = 16;
+            this.lblDryTitle.Text = "Kurutma";
+            this.lblDryTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDryTitle.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblDryTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDryTitle.AutoSize = false;
+            this.lblDryTitle.TabStop = false;
+
+            // prgDry
+            this.prgDry.Name = "prgDry";
+            this.prgDry.Location = new Point(120, 268);
+            this.prgDry.Size = new Size(190, 17);
+            this.prgDry.TabIndex = 17;
+            this.prgDry.Minimum = 0;
+            this.prgDry.Maximum = 100;
+            this.prgDry.Value = 0;
+            this.prgDry.Step = 1;
+            this.prgDry.Style = ProgressBarStyle.Continuous;
+            this.prgDry.TabStop = false;
+
+            // lblDryPercent
+            this.lblDryPercent.Name = "lblDryPercent";
+            this.lblDryPercent.Location = new Point(314, 265);
+            this.lblDryPercent.Size = new Size(50, 23);
+            this.lblDryPercent.TabIndex = 18;
+            this.lblDryPercent.Text = "%0";
+            this.lblDryPercent.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblDryPercent.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblDryPercent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblDryPercent.AutoSize = false;
+            this.lblDryPercent.TabStop = false;
+
+            // pnlOverall
+            this.pnlOverall.Name = "pnlOverall";
+            this.pnlOverall.Location = new Point(12, 302);
+            this.pnlOverall.Size = new Size(352, 44);
+            this.pnlOverall.TabIndex = 19;
+            this.pnlOverall.BackColor = Color.FromArgb(16, 42, 67);
+            this.pnlOverall.TabStop = false;
+
+            // lblOverallTitle
+            this.lblOverallTitle.Name = "lblOverallTitle";
+            this.lblOverallTitle.Location = new Point(8, 2);
+            this.lblOverallTitle.Size = new Size(240, 20);
+            this.lblOverallTitle.TabIndex = 0;
+            this.lblOverallTitle.Text = "Genel ilerleme";
+            this.lblOverallTitle.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblOverallTitle.ForeColor = Color.White;
+            this.lblOverallTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblOverallTitle.AutoSize = false;
+            this.lblOverallTitle.TabStop = false;
+
+            // lblOverallPercent
+            this.lblOverallPercent.Name = "lblOverallPercent";
+            this.lblOverallPercent.Location = new Point(250, 2);
+            this.lblOverallPercent.Size = new Size(94, 20);
+            this.lblOverallPercent.TabIndex = 1;
+            this.lblOverallPercent.Text = "%0";
+            this.lblOverallPercent.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.lblOverallPercent.ForeColor = Color.White;
+            this.lblOverallPercent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblOverallPercent.AutoSize = false;
+            this.lblOverallPercent.TabStop = false;
+
+            // prgOverall
+            this.prgOverall.Name = "prgOverall";
+            this.prgOverall.Location = new Point(8, 25);
+            this.prgOverall.Size = new Size(336, 14);
+            this.prgOverall.TabIndex = 2;
+            this.prgOverall.Minimum = 0;
+            this.prgOverall.Maximum = 100;
+            this.prgOverall.Value = 0;
+            this.prgOverall.Step = 1;
+            this.prgOverall.Style = ProgressBarStyle.Continuous;
+            this.prgOverall.TabStop = false;
+
+            // btnStart
+            this.btnStart.Name = "btnStart";
+            this.btnStart.Location = new Point(12, 80);
+            this.btnStart.Size = new Size(85, 29);
+            this.btnStart.TabIndex = 20;
+            this.btnStart.Text = "Başlat";
+            this.btnStart.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnStart.BackColor = Color.FromArgb(22, 128, 86);
+            this.btnStart.ForeColor = Color.White;
+            this.btnStart.FlatStyle = FlatStyle.Flat;
+            this.btnStart.UseVisualStyleBackColor = false;
+            this.btnStart.Cursor = Cursors.Hand;
+            this.btnStart.FlatAppearance.BorderSize = 0;
+
+            // btnPause
+            this.btnPause.Name = "btnPause";
+            this.btnPause.Location = new Point(101, 80);
+            this.btnPause.Size = new Size(85, 29);
+            this.btnPause.TabIndex = 21;
+            this.btnPause.Text = "Duraklat";
+            this.btnPause.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnPause.BackColor = Color.FromArgb(3, 105, 161);
+            this.btnPause.ForeColor = Color.White;
+            this.btnPause.FlatStyle = FlatStyle.Flat;
+            this.btnPause.UseVisualStyleBackColor = false;
+            this.btnPause.Cursor = Cursors.Hand;
+            this.btnPause.FlatAppearance.BorderSize = 0;
+
+            // btnStop
+            this.btnStop.Name = "btnStop";
+            this.btnStop.Location = new Point(190, 80);
+            this.btnStop.Size = new Size(85, 29);
+            this.btnStop.TabIndex = 22;
+            this.btnStop.Text = "Durdur";
+            this.btnStop.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnStop.BackColor = Color.FromArgb(161, 65, 64);
+            this.btnStop.ForeColor = Color.White;
+            this.btnStop.FlatStyle = FlatStyle.Flat;
+            this.btnStop.UseVisualStyleBackColor = false;
+            this.btnStop.Cursor = Cursors.Hand;
+            this.btnStop.FlatAppearance.BorderSize = 0;
+
+            // btnReset
+            this.btnReset.Name = "btnReset";
+            this.btnReset.Location = new Point(279, 80);
+            this.btnReset.Size = new Size(85, 29);
+            this.btnReset.TabIndex = 23;
+            this.btnReset.Text = "Sıfırla";
+            this.btnReset.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnReset.BackColor = Color.FromArgb(84, 104, 122);
+            this.btnReset.ForeColor = Color.White;
+            this.btnReset.FlatStyle = FlatStyle.Flat;
+            this.btnReset.UseVisualStyleBackColor = false;
+            this.btnReset.Cursor = Cursors.Hand;
+            this.btnReset.FlatAppearance.BorderSize = 0;
+
+            // grpProcessLog
+            this.grpProcessLog.Name = "grpProcessLog";
+            this.grpProcessLog.Location = new Point(332, 426);
+            this.grpProcessLog.Size = new Size(376, 136);
+            this.grpProcessLog.TabIndex = 5;
+            this.grpProcessLog.Text = "İşlem ve Simülasyon Günlüğü";
+            this.grpProcessLog.BackColor = Color.White;
+            this.grpProcessLog.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpProcessLog.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpProcessLog.TabStop = false;
+
+            // lstProcessLog
+            this.lstProcessLog.Name = "lstProcessLog";
+            this.lstProcessLog.Location = new Point(12, 22);
+            this.lstProcessLog.Size = new Size(352, 78);
+            this.lstProcessLog.TabIndex = 0;
+            this.lstProcessLog.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lstProcessLog.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lstProcessLog.BackColor = Color.White;
+            this.lstProcessLog.IntegralHeight = false;
+            this.lstProcessLog.HorizontalScrollbar = true;
+
+            // btnClearLog
+            this.btnClearLog.Name = "btnClearLog";
+            this.btnClearLog.Location = new Point(12, 105);
+            this.btnClearLog.Size = new Size(142, 25);
+            this.btnClearLog.TabIndex = 1;
+            this.btnClearLog.Text = "Günlüğü Temizle";
+            this.btnClearLog.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnClearLog.BackColor = Color.FromArgb(84, 104, 122);
+            this.btnClearLog.ForeColor = Color.White;
+            this.btnClearLog.FlatStyle = FlatStyle.Flat;
+            this.btnClearLog.UseVisualStyleBackColor = false;
+            this.btnClearLog.Cursor = Cursors.Hand;
+            this.btnClearLog.FlatAppearance.BorderSize = 0;
+
+            // btnClose
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Location = new Point(260, 105);
+            this.btnClose.Size = new Size(104, 25);
+            this.btnClose.TabIndex = 2;
+            this.btnClose.Text = "Çıkış";
+            this.btnClose.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnClose.BackColor = Color.FromArgb(16, 42, 67);
+            this.btnClose.ForeColor = Color.White;
+            this.btnClose.FlatStyle = FlatStyle.Flat;
+            this.btnClose.UseVisualStyleBackColor = false;
+            this.btnClose.Cursor = Cursors.Hand;
+            this.btnClose.FlatAppearance.BorderSize = 0;
+
+            // grpBatch
+            this.grpBatch.Name = "grpBatch";
+            this.grpBatch.Location = new Point(718, 62);
+            this.grpBatch.Size = new Size(332, 148);
+            this.grpBatch.TabIndex = 6;
+            this.grpBatch.Text = "Toplu Yıkama Planı";
+            this.grpBatch.BackColor = Color.White;
+            this.grpBatch.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpBatch.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpBatch.TabStop = false;
+
+            // lblBatchCountTitle
+            this.lblBatchCountTitle.Name = "lblBatchCountTitle";
+            this.lblBatchCountTitle.Location = new Point(12, 21);
+            this.lblBatchCountTitle.Size = new Size(160, 23);
+            this.lblBatchCountTitle.TabIndex = 0;
+            this.lblBatchCountTitle.Text = "Planlanan araç adedi:";
+            this.lblBatchCountTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblBatchCountTitle.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblBatchCountTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBatchCountTitle.AutoSize = false;
+            this.lblBatchCountTitle.TabStop = false;
+
+            // nudBatchCount
+            this.nudBatchCount.Name = "nudBatchCount";
+            this.nudBatchCount.Location = new Point(176, 21);
+            this.nudBatchCount.Size = new Size(144, 23);
+            this.nudBatchCount.TabIndex = 1;
+            this.nudBatchCount.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.nudBatchCount.ForeColor = Color.FromArgb(29, 48, 65);
+            this.nudBatchCount.BackColor = Color.White;
+            this.nudBatchCount.Minimum = 1M;
+            this.nudBatchCount.Maximum = 100M;
+            this.nudBatchCount.Value = 5M;
+            this.nudBatchCount.TextAlign = HorizontalAlignment.Center;
+
+            // btnCalculateBatch
+            this.btnCalculateBatch.Name = "btnCalculateBatch";
+            this.btnCalculateBatch.Location = new Point(12, 47);
+            this.btnCalculateBatch.Size = new Size(308, 26);
+            this.btnCalculateBatch.TabIndex = 2;
+            this.btnCalculateBatch.Text = "Planı Oluştur";
+            this.btnCalculateBatch.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnCalculateBatch.BackColor = Color.FromArgb(3, 105, 161);
+            this.btnCalculateBatch.ForeColor = Color.White;
+            this.btnCalculateBatch.FlatStyle = FlatStyle.Flat;
+            this.btnCalculateBatch.UseVisualStyleBackColor = false;
+            this.btnCalculateBatch.Cursor = Cursors.Hand;
+            this.btnCalculateBatch.FlatAppearance.BorderSize = 0;
+
+            // lblBatchRevenueTitle
+            this.lblBatchRevenueTitle.Name = "lblBatchRevenueTitle";
+            this.lblBatchRevenueTitle.Location = new Point(12, 74);
+            this.lblBatchRevenueTitle.Size = new Size(182, 20);
+            this.lblBatchRevenueTitle.TabIndex = 3;
+            this.lblBatchRevenueTitle.Text = "Tahmini toplam gelir:";
+            this.lblBatchRevenueTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblBatchRevenueTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblBatchRevenueTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBatchRevenueTitle.AutoSize = false;
+            this.lblBatchRevenueTitle.TabStop = false;
+
+            // lblBatchRevenue
+            this.lblBatchRevenue.Name = "lblBatchRevenue";
+            this.lblBatchRevenue.Location = new Point(208, 74);
+            this.lblBatchRevenue.Size = new Size(112, 20);
+            this.lblBatchRevenue.TabIndex = 4;
+            this.lblBatchRevenue.Text = "0,00 TL";
+            this.lblBatchRevenue.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblBatchRevenue.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblBatchRevenue.TextAlign = ContentAlignment.MiddleRight;
+            this.lblBatchRevenue.AutoSize = false;
+            this.lblBatchRevenue.TabStop = false;
+
+            // lstBatchReport
+            this.lstBatchReport.Name = "lstBatchReport";
+            this.lstBatchReport.Location = new Point(12, 95);
+            this.lstBatchReport.Size = new Size(308, 45);
+            this.lstBatchReport.TabIndex = 5;
+            this.lstBatchReport.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lstBatchReport.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lstBatchReport.BackColor = Color.White;
+            this.lstBatchReport.IntegralHeight = false;
+            this.lstBatchReport.HorizontalScrollbar = true;
+
+            // grpResources
+            this.grpResources.Name = "grpResources";
+            this.grpResources.Location = new Point(718, 218);
+            this.grpResources.Size = new Size(332, 168);
+            this.grpResources.TabIndex = 7;
+            this.grpResources.Text = "Su ve Deterjan Kapasitesi";
+            this.grpResources.BackColor = Color.White;
+            this.grpResources.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpResources.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpResources.TabStop = false;
+
+            // lblWaterStock
+            this.lblWaterStock.Name = "lblWaterStock";
+            this.lblWaterStock.Location = new Point(12, 21);
+            this.lblWaterStock.Size = new Size(160, 23);
+            this.lblWaterStock.TabIndex = 0;
+            this.lblWaterStock.Text = "Mevcut su (L):";
+            this.lblWaterStock.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblWaterStock.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblWaterStock.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblWaterStock.AutoSize = false;
+            this.lblWaterStock.TabStop = false;
+
+            // txtWaterStock
+            this.txtWaterStock.Name = "txtWaterStock";
+            this.txtWaterStock.Location = new Point(176, 21);
+            this.txtWaterStock.Size = new Size(144, 23);
+            this.txtWaterStock.TabIndex = 1;
+            this.txtWaterStock.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.txtWaterStock.ForeColor = Color.FromArgb(29, 48, 65);
+            this.txtWaterStock.BackColor = Color.White;
+            this.txtWaterStock.Text = "1000";
+
+            // lblDetergentStock
+            this.lblDetergentStock.Name = "lblDetergentStock";
+            this.lblDetergentStock.Location = new Point(12, 46);
+            this.lblDetergentStock.Size = new Size(160, 23);
+            this.lblDetergentStock.TabIndex = 2;
+            this.lblDetergentStock.Text = "Mevcut deterjan (L):";
+            this.lblDetergentStock.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblDetergentStock.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblDetergentStock.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblDetergentStock.AutoSize = false;
+            this.lblDetergentStock.TabStop = false;
+
+            // txtDetergentStock
+            this.txtDetergentStock.Name = "txtDetergentStock";
+            this.txtDetergentStock.Location = new Point(176, 46);
+            this.txtDetergentStock.Size = new Size(144, 23);
+            this.txtDetergentStock.TabIndex = 3;
+            this.txtDetergentStock.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.txtDetergentStock.ForeColor = Color.FromArgb(29, 48, 65);
+            this.txtDetergentStock.BackColor = Color.White;
+            this.txtDetergentStock.Text = "20";
+
+            // btnCalculateCapacity
+            this.btnCalculateCapacity.Name = "btnCalculateCapacity";
+            this.btnCalculateCapacity.Location = new Point(12, 72);
+            this.btnCalculateCapacity.Size = new Size(308, 26);
+            this.btnCalculateCapacity.TabIndex = 4;
+            this.btnCalculateCapacity.Text = "Yıkanabilecek Araç Sayısını Hesapla";
+            this.btnCalculateCapacity.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnCalculateCapacity.BackColor = Color.FromArgb(3, 105, 161);
+            this.btnCalculateCapacity.ForeColor = Color.White;
+            this.btnCalculateCapacity.FlatStyle = FlatStyle.Flat;
+            this.btnCalculateCapacity.UseVisualStyleBackColor = false;
+            this.btnCalculateCapacity.Cursor = Cursors.Hand;
+            this.btnCalculateCapacity.FlatAppearance.BorderSize = 0;
+
+            // lblCapacityTitle
+            this.lblCapacityTitle.Name = "lblCapacityTitle";
+            this.lblCapacityTitle.Location = new Point(12, 101);
+            this.lblCapacityTitle.Size = new Size(182, 20);
+            this.lblCapacityTitle.TabIndex = 5;
+            this.lblCapacityTitle.Text = "Yıkanabilecek araç:";
+            this.lblCapacityTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblCapacityTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblCapacityTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblCapacityTitle.AutoSize = false;
+            this.lblCapacityTitle.TabStop = false;
+
+            // lblCapacity
+            this.lblCapacity.Name = "lblCapacity";
+            this.lblCapacity.Location = new Point(208, 101);
+            this.lblCapacity.Size = new Size(112, 20);
+            this.lblCapacity.TabIndex = 6;
+            this.lblCapacity.Text = "0";
+            this.lblCapacity.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblCapacity.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblCapacity.TextAlign = ContentAlignment.MiddleRight;
+            this.lblCapacity.AutoSize = false;
+            this.lblCapacity.TabStop = false;
+
+            // lblRemainingWaterTitle
+            this.lblRemainingWaterTitle.Name = "lblRemainingWaterTitle";
+            this.lblRemainingWaterTitle.Location = new Point(12, 121);
+            this.lblRemainingWaterTitle.Size = new Size(182, 20);
+            this.lblRemainingWaterTitle.TabIndex = 7;
+            this.lblRemainingWaterTitle.Text = "Kalan su:";
+            this.lblRemainingWaterTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRemainingWaterTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblRemainingWaterTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRemainingWaterTitle.AutoSize = false;
+            this.lblRemainingWaterTitle.TabStop = false;
+
+            // lblRemainingWater
+            this.lblRemainingWater.Name = "lblRemainingWater";
+            this.lblRemainingWater.Location = new Point(208, 121);
+            this.lblRemainingWater.Size = new Size(112, 20);
+            this.lblRemainingWater.TabIndex = 8;
+            this.lblRemainingWater.Text = "0 L";
+            this.lblRemainingWater.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblRemainingWater.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblRemainingWater.TextAlign = ContentAlignment.MiddleRight;
+            this.lblRemainingWater.AutoSize = false;
+            this.lblRemainingWater.TabStop = false;
+
+            // lblRemainingDetergentTitle
+            this.lblRemainingDetergentTitle.Name = "lblRemainingDetergentTitle";
+            this.lblRemainingDetergentTitle.Location = new Point(12, 141);
+            this.lblRemainingDetergentTitle.Size = new Size(182, 20);
+            this.lblRemainingDetergentTitle.TabIndex = 9;
+            this.lblRemainingDetergentTitle.Text = "Kalan deterjan:";
+            this.lblRemainingDetergentTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblRemainingDetergentTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblRemainingDetergentTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRemainingDetergentTitle.AutoSize = false;
+            this.lblRemainingDetergentTitle.TabStop = false;
+
+            // lblRemainingDetergent
+            this.lblRemainingDetergent.Name = "lblRemainingDetergent";
+            this.lblRemainingDetergent.Location = new Point(208, 141);
+            this.lblRemainingDetergent.Size = new Size(112, 20);
+            this.lblRemainingDetergent.TabIndex = 10;
+            this.lblRemainingDetergent.Text = "0 L";
+            this.lblRemainingDetergent.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblRemainingDetergent.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblRemainingDetergent.TextAlign = ContentAlignment.MiddleRight;
+            this.lblRemainingDetergent.AutoSize = false;
+            this.lblRemainingDetergent.TabStop = false;
+
+            // grpQuality
+            this.grpQuality.Name = "grpQuality";
+            this.grpQuality.Location = new Point(718, 394);
+            this.grpQuality.Size = new Size(332, 168);
+            this.grpQuality.TabIndex = 8;
+            this.grpQuality.Text = "Kalite Kontrol Simülasyonu";
+            this.grpQuality.BackColor = Color.White;
+            this.grpQuality.ForeColor = Color.FromArgb(16, 42, 67);
+            this.grpQuality.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpQuality.TabStop = false;
+
+            // lblInitialQuality
+            this.lblInitialQuality.Name = "lblInitialQuality";
+            this.lblInitialQuality.Location = new Point(12, 20);
+            this.lblInitialQuality.Size = new Size(160, 23);
+            this.lblInitialQuality.TabIndex = 0;
+            this.lblInitialQuality.Text = "Başlangıç puanı:";
+            this.lblInitialQuality.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblInitialQuality.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblInitialQuality.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblInitialQuality.AutoSize = false;
+            this.lblInitialQuality.TabStop = false;
+
+            // nudInitialQuality
+            this.nudInitialQuality.Name = "nudInitialQuality";
+            this.nudInitialQuality.Location = new Point(176, 20);
+            this.nudInitialQuality.Size = new Size(144, 23);
+            this.nudInitialQuality.TabIndex = 1;
+            this.nudInitialQuality.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.nudInitialQuality.ForeColor = Color.FromArgb(29, 48, 65);
+            this.nudInitialQuality.BackColor = Color.White;
+            this.nudInitialQuality.Minimum = 0M;
+            this.nudInitialQuality.Maximum = 100M;
+            this.nudInitialQuality.Value = 60M;
+            this.nudInitialQuality.TextAlign = HorizontalAlignment.Center;
+
+            // lblTargetQuality
+            this.lblTargetQuality.Name = "lblTargetQuality";
+            this.lblTargetQuality.Location = new Point(12, 45);
+            this.lblTargetQuality.Size = new Size(160, 23);
+            this.lblTargetQuality.TabIndex = 2;
+            this.lblTargetQuality.Text = "Hedef puan:";
+            this.lblTargetQuality.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblTargetQuality.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblTargetQuality.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblTargetQuality.AutoSize = false;
+            this.lblTargetQuality.TabStop = false;
+
+            // nudTargetQuality
+            this.nudTargetQuality.Name = "nudTargetQuality";
+            this.nudTargetQuality.Location = new Point(176, 45);
+            this.nudTargetQuality.Size = new Size(144, 23);
+            this.nudTargetQuality.TabIndex = 3;
+            this.nudTargetQuality.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.nudTargetQuality.ForeColor = Color.FromArgb(29, 48, 65);
+            this.nudTargetQuality.BackColor = Color.White;
+            this.nudTargetQuality.Minimum = 0M;
+            this.nudTargetQuality.Maximum = 100M;
+            this.nudTargetQuality.Value = 90M;
+            this.nudTargetQuality.TextAlign = HorizontalAlignment.Center;
+
+            // lblQualityIncrement
+            this.lblQualityIncrement.Name = "lblQualityIncrement";
+            this.lblQualityIncrement.Location = new Point(12, 70);
+            this.lblQualityIncrement.Size = new Size(160, 23);
+            this.lblQualityIncrement.TabIndex = 4;
+            this.lblQualityIncrement.Text = "Test başına artış:";
+            this.lblQualityIncrement.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblQualityIncrement.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblQualityIncrement.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblQualityIncrement.AutoSize = false;
+            this.lblQualityIncrement.TabStop = false;
+
+            // nudQualityIncrement
+            this.nudQualityIncrement.Name = "nudQualityIncrement";
+            this.nudQualityIncrement.Location = new Point(176, 70);
+            this.nudQualityIncrement.Size = new Size(144, 23);
+            this.nudQualityIncrement.TabIndex = 5;
+            this.nudQualityIncrement.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.nudQualityIncrement.ForeColor = Color.FromArgb(29, 48, 65);
+            this.nudQualityIncrement.BackColor = Color.White;
+            this.nudQualityIncrement.Minimum = 1M;
+            this.nudQualityIncrement.Maximum = 100M;
+            this.nudQualityIncrement.Value = 10M;
+            this.nudQualityIncrement.TextAlign = HorizontalAlignment.Center;
+
+            // btnQualityTest
+            this.btnQualityTest.Name = "btnQualityTest";
+            this.btnQualityTest.Location = new Point(12, 96);
+            this.btnQualityTest.Size = new Size(308, 25);
+            this.btnQualityTest.TabIndex = 6;
+            this.btnQualityTest.Text = "Kalite Testini Çalıştır";
+            this.btnQualityTest.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnQualityTest.BackColor = Color.FromArgb(3, 105, 161);
+            this.btnQualityTest.ForeColor = Color.White;
+            this.btnQualityTest.FlatStyle = FlatStyle.Flat;
+            this.btnQualityTest.UseVisualStyleBackColor = false;
+            this.btnQualityTest.Cursor = Cursors.Hand;
+            this.btnQualityTest.FlatAppearance.BorderSize = 0;
+
+            // lblQualityTestCountTitle
+            this.lblQualityTestCountTitle.Name = "lblQualityTestCountTitle";
+            this.lblQualityTestCountTitle.Location = new Point(12, 122);
+            this.lblQualityTestCountTitle.Size = new Size(182, 20);
+            this.lblQualityTestCountTitle.TabIndex = 7;
+            this.lblQualityTestCountTitle.Text = "Test sayısı:";
+            this.lblQualityTestCountTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblQualityTestCountTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblQualityTestCountTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblQualityTestCountTitle.AutoSize = false;
+            this.lblQualityTestCountTitle.TabStop = false;
+
+            // lblQualityTestCount
+            this.lblQualityTestCount.Name = "lblQualityTestCount";
+            this.lblQualityTestCount.Location = new Point(208, 122);
+            this.lblQualityTestCount.Size = new Size(112, 20);
+            this.lblQualityTestCount.TabIndex = 8;
+            this.lblQualityTestCount.Text = "0";
+            this.lblQualityTestCount.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblQualityTestCount.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblQualityTestCount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblQualityTestCount.AutoSize = false;
+            this.lblQualityTestCount.TabStop = false;
+
+            // lblFinalQualityTitle
+            this.lblFinalQualityTitle.Name = "lblFinalQualityTitle";
+            this.lblFinalQualityTitle.Location = new Point(12, 142);
+            this.lblFinalQualityTitle.Size = new Size(182, 20);
+            this.lblFinalQualityTitle.TabIndex = 9;
+            this.lblFinalQualityTitle.Text = "Son kalite puanı:";
+            this.lblFinalQualityTitle.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblFinalQualityTitle.ForeColor = Color.FromArgb(84, 104, 122);
+            this.lblFinalQualityTitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblFinalQualityTitle.AutoSize = false;
+            this.lblFinalQualityTitle.TabStop = false;
+
+            // lblFinalQuality
+            this.lblFinalQuality.Name = "lblFinalQuality";
+            this.lblFinalQuality.Location = new Point(208, 142);
+            this.lblFinalQuality.Size = new Size(112, 20);
+            this.lblFinalQuality.TabIndex = 10;
+            this.lblFinalQuality.Text = "0";
+            this.lblFinalQuality.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblFinalQuality.ForeColor = Color.FromArgb(29, 48, 65);
+            this.lblFinalQuality.TextAlign = ContentAlignment.MiddleRight;
+            this.lblFinalQuality.AutoSize = false;
+            this.lblFinalQuality.TabStop = false;
+
+            // timerWash
+            this.timerWash.Interval = 1000;
+            this.timerWash.Enabled = false;
+
+            // timerElapsedTime
+            this.timerElapsedTime.Interval = 1000;
+            this.timerElapsedTime.Enabled = false;
+
+            this.Controls.Add(this.pnlHeader);
+            this.pnlHeader.Controls.Add(this.pnlAccent);
+            this.pnlHeader.Controls.Add(this.lblBrand);
+            this.pnlHeader.Controls.Add(this.lblSubtitle);
+            this.pnlHeader.Controls.Add(this.lblStationTitle);
+            this.pnlHeader.Controls.Add(this.lblStationStatus);
+            this.pnlHeader.Controls.Add(this.lblHeaderDate);
+            this.Controls.Add(this.grpCustomer);
+            this.grpCustomer.Controls.Add(this.lblCustomerName);
+            this.grpCustomer.Controls.Add(this.txtCustomerName);
+            this.grpCustomer.Controls.Add(this.lblPhone);
+            this.grpCustomer.Controls.Add(this.mskPhone);
+            this.grpCustomer.Controls.Add(this.lblPlate);
+            this.grpCustomer.Controls.Add(this.txtPlate);
+            this.grpCustomer.Controls.Add(this.lblVehicleType);
+            this.grpCustomer.Controls.Add(this.cmbVehicleType);
+            this.grpCustomer.Controls.Add(this.lblVehicleModel);
+            this.grpCustomer.Controls.Add(this.txtVehicleModel);
+            this.grpCustomer.Controls.Add(this.lblEntryDate);
+            this.grpCustomer.Controls.Add(this.dtpEntryDate);
+            this.Controls.Add(this.grpPackages);
+            this.grpPackages.Controls.Add(this.rdbBasic);
+            this.grpPackages.Controls.Add(this.lblBasicDetail);
+            this.grpPackages.Controls.Add(this.rdbPremium);
+            this.grpPackages.Controls.Add(this.lblPremiumDetail);
+            this.grpPackages.Controls.Add(this.rdbDeluxe);
+            this.grpPackages.Controls.Add(this.lblDeluxeDetail);
+            this.grpPackages.Controls.Add(this.chkInteriorCleaning);
+            this.grpPackages.Controls.Add(this.chkTireShine);
+            this.grpPackages.Controls.Add(this.chkMember);
+            this.grpPackages.Controls.Add(this.pnlPrice);
+            this.pnlPrice.Controls.Add(this.lblWashPriceTitle);
+            this.pnlPrice.Controls.Add(this.lblWashPrice);
+            this.Controls.Add(this.grpDaily);
+            this.grpDaily.Controls.Add(this.lblDailyCountTitle);
+            this.grpDaily.Controls.Add(this.lblDailyCount);
+            this.grpDaily.Controls.Add(this.lblDailyRevenueTitle);
+            this.grpDaily.Controls.Add(this.lblDailyRevenue);
+            this.grpDaily.Controls.Add(this.lblDailyWaterTitle);
+            this.grpDaily.Controls.Add(this.lblDailyWater);
+            this.Controls.Add(this.grpWashProcess);
+            this.grpWashProcess.Controls.Add(this.pnlProcessState);
+            this.pnlProcessState.Controls.Add(this.lblCurrentStageTitle);
+            this.pnlProcessState.Controls.Add(this.lblCurrentStage);
+            this.pnlProcessState.Controls.Add(this.lblElapsedTimeTitle);
+            this.pnlProcessState.Controls.Add(this.lblElapsedTime);
+            this.pnlProcessState.Controls.Add(this.lblRemainingTimeTitle);
+            this.pnlProcessState.Controls.Add(this.lblRemainingTime);
+            this.grpWashProcess.Controls.Add(this.lblPreWashTitle);
+            this.grpWashProcess.Controls.Add(this.prgPreWash);
+            this.grpWashProcess.Controls.Add(this.lblPreWashPercent);
+            this.grpWashProcess.Controls.Add(this.lblFoamTitle);
+            this.grpWashProcess.Controls.Add(this.prgFoam);
+            this.grpWashProcess.Controls.Add(this.lblFoamPercent);
+            this.grpWashProcess.Controls.Add(this.lblBrushTitle);
+            this.grpWashProcess.Controls.Add(this.prgBrush);
+            this.grpWashProcess.Controls.Add(this.lblBrushPercent);
+            this.grpWashProcess.Controls.Add(this.lblRinseTitle);
+            this.grpWashProcess.Controls.Add(this.prgRinse);
+            this.grpWashProcess.Controls.Add(this.lblRinsePercent);
+            this.grpWashProcess.Controls.Add(this.lblPolishTitle);
+            this.grpWashProcess.Controls.Add(this.prgPolish);
+            this.grpWashProcess.Controls.Add(this.lblPolishPercent);
+            this.grpWashProcess.Controls.Add(this.lblDryTitle);
+            this.grpWashProcess.Controls.Add(this.prgDry);
+            this.grpWashProcess.Controls.Add(this.lblDryPercent);
+            this.grpWashProcess.Controls.Add(this.pnlOverall);
+            this.pnlOverall.Controls.Add(this.lblOverallTitle);
+            this.pnlOverall.Controls.Add(this.lblOverallPercent);
+            this.pnlOverall.Controls.Add(this.prgOverall);
+            this.grpWashProcess.Controls.Add(this.btnStart);
+            this.grpWashProcess.Controls.Add(this.btnPause);
+            this.grpWashProcess.Controls.Add(this.btnStop);
+            this.grpWashProcess.Controls.Add(this.btnReset);
+            this.Controls.Add(this.grpProcessLog);
+            this.grpProcessLog.Controls.Add(this.lstProcessLog);
+            this.grpProcessLog.Controls.Add(this.btnClearLog);
+            this.grpProcessLog.Controls.Add(this.btnClose);
+            this.Controls.Add(this.grpBatch);
+            this.grpBatch.Controls.Add(this.lblBatchCountTitle);
+            this.grpBatch.Controls.Add(this.nudBatchCount);
+            this.grpBatch.Controls.Add(this.btnCalculateBatch);
+            this.grpBatch.Controls.Add(this.lblBatchRevenueTitle);
+            this.grpBatch.Controls.Add(this.lblBatchRevenue);
+            this.grpBatch.Controls.Add(this.lstBatchReport);
+            this.Controls.Add(this.grpResources);
+            this.grpResources.Controls.Add(this.lblWaterStock);
+            this.grpResources.Controls.Add(this.txtWaterStock);
+            this.grpResources.Controls.Add(this.lblDetergentStock);
+            this.grpResources.Controls.Add(this.txtDetergentStock);
+            this.grpResources.Controls.Add(this.btnCalculateCapacity);
+            this.grpResources.Controls.Add(this.lblCapacityTitle);
+            this.grpResources.Controls.Add(this.lblCapacity);
+            this.grpResources.Controls.Add(this.lblRemainingWaterTitle);
+            this.grpResources.Controls.Add(this.lblRemainingWater);
+            this.grpResources.Controls.Add(this.lblRemainingDetergentTitle);
+            this.grpResources.Controls.Add(this.lblRemainingDetergent);
+            this.Controls.Add(this.grpQuality);
+            this.grpQuality.Controls.Add(this.lblInitialQuality);
+            this.grpQuality.Controls.Add(this.nudInitialQuality);
+            this.grpQuality.Controls.Add(this.lblTargetQuality);
+            this.grpQuality.Controls.Add(this.nudTargetQuality);
+            this.grpQuality.Controls.Add(this.lblQualityIncrement);
+            this.grpQuality.Controls.Add(this.nudQualityIncrement);
+            this.grpQuality.Controls.Add(this.btnQualityTest);
+            this.grpQuality.Controls.Add(this.lblQualityTestCountTitle);
+            this.grpQuality.Controls.Add(this.lblQualityTestCount);
+            this.grpQuality.Controls.Add(this.lblFinalQualityTitle);
+            this.grpQuality.Controls.Add(this.lblFinalQuality);
+
+            // FrmAutoWash
+            this.AutoScaleDimensions = new SizeF(96F, 96F);
+            this.AutoScaleMode = AutoScaleMode.Dpi;
+            this.AutoScroll = true;
+            this.BackColor = Color.FromArgb(239, 244, 248);
+            this.ClientSize = new Size(1060, 572);
+            this.Font = new Font("Segoe UI", 9F);
+            this.Name = "FrmAutoWash";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "AquaDrive | Otomatik Araç Yıkama Sistemi";
+            ((System.ComponentModel.ISupportInitialize)(this.nudQualityIncrement)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nudTargetQuality)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nudInitialQuality)).EndInit();
+            this.grpQuality.ResumeLayout(false);
+            this.grpQuality.PerformLayout();
+            this.grpResources.ResumeLayout(false);
+            this.grpResources.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.nudBatchCount)).EndInit();
+            this.grpBatch.ResumeLayout(false);
+            this.grpBatch.PerformLayout();
+            this.grpProcessLog.ResumeLayout(false);
+            this.grpProcessLog.PerformLayout();
+            this.pnlOverall.ResumeLayout(false);
+            this.pnlOverall.PerformLayout();
+            this.pnlProcessState.ResumeLayout(false);
+            this.pnlProcessState.PerformLayout();
+            this.grpWashProcess.ResumeLayout(false);
+            this.grpWashProcess.PerformLayout();
+            this.grpDaily.ResumeLayout(false);
+            this.grpDaily.PerformLayout();
+            this.pnlPrice.ResumeLayout(false);
+            this.pnlPrice.PerformLayout();
+            this.grpPackages.ResumeLayout(false);
+            this.grpPackages.PerformLayout();
+            this.grpCustomer.ResumeLayout(false);
+            this.grpCustomer.PerformLayout();
+            this.pnlAccent.ResumeLayout(false);
+            this.pnlAccent.PerformLayout();
+            this.pnlHeader.ResumeLayout(false);
+            this.pnlHeader.PerformLayout();
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Panel pnlHeader;
+        private Panel pnlAccent;
+        private Label lblBrand;
+        private Label lblSubtitle;
+        private Label lblStationTitle;
+        private Label lblStationStatus;
+        private Label lblHeaderDate;
+        private GroupBox grpCustomer;
+        private Label lblCustomerName;
+        private TextBox txtCustomerName;
+        private Label lblPhone;
+        private MaskedTextBox mskPhone;
+        private Label lblPlate;
+        private TextBox txtPlate;
+        private Label lblVehicleType;
+        private ComboBox cmbVehicleType;
+        private Label lblVehicleModel;
+        private TextBox txtVehicleModel;
+        private Label lblEntryDate;
+        private DateTimePicker dtpEntryDate;
+        private GroupBox grpPackages;
+        private RadioButton rdbBasic;
+        private Label lblBasicDetail;
+        private RadioButton rdbPremium;
+        private Label lblPremiumDetail;
+        private RadioButton rdbDeluxe;
+        private Label lblDeluxeDetail;
+        private CheckBox chkInteriorCleaning;
+        private CheckBox chkTireShine;
+        private CheckBox chkMember;
+        private Panel pnlPrice;
+        private Label lblWashPriceTitle;
+        private Label lblWashPrice;
+        private GroupBox grpDaily;
+        private Label lblDailyCountTitle;
+        private Label lblDailyCount;
+        private Label lblDailyRevenueTitle;
+        private Label lblDailyRevenue;
+        private Label lblDailyWaterTitle;
+        private Label lblDailyWater;
+        private GroupBox grpWashProcess;
+        private Panel pnlProcessState;
+        private Label lblCurrentStageTitle;
+        private Label lblCurrentStage;
+        private Label lblElapsedTimeTitle;
+        private Label lblElapsedTime;
+        private Label lblRemainingTimeTitle;
+        private Label lblRemainingTime;
+        private Label lblPreWashTitle;
+        private ProgressBar prgPreWash;
+        private Label lblPreWashPercent;
+        private Label lblFoamTitle;
+        private ProgressBar prgFoam;
+        private Label lblFoamPercent;
+        private Label lblBrushTitle;
+        private ProgressBar prgBrush;
+        private Label lblBrushPercent;
+        private Label lblRinseTitle;
+        private ProgressBar prgRinse;
+        private Label lblRinsePercent;
+        private Label lblPolishTitle;
+        private ProgressBar prgPolish;
+        private Label lblPolishPercent;
+        private Label lblDryTitle;
+        private ProgressBar prgDry;
+        private Label lblDryPercent;
+        private Panel pnlOverall;
+        private Label lblOverallTitle;
+        private Label lblOverallPercent;
+        private ProgressBar prgOverall;
+        private Button btnStart;
+        private Button btnPause;
+        private Button btnStop;
+        private Button btnReset;
+        private GroupBox grpProcessLog;
+        private ListBox lstProcessLog;
+        private Button btnClearLog;
+        private Button btnClose;
+        private GroupBox grpBatch;
+        private Label lblBatchCountTitle;
+        private NumericUpDown nudBatchCount;
+        private Button btnCalculateBatch;
+        private Label lblBatchRevenueTitle;
+        private Label lblBatchRevenue;
+        private ListBox lstBatchReport;
+        private GroupBox grpResources;
+        private Label lblWaterStock;
+        private TextBox txtWaterStock;
+        private Label lblDetergentStock;
+        private TextBox txtDetergentStock;
+        private Button btnCalculateCapacity;
+        private Label lblCapacityTitle;
+        private Label lblCapacity;
+        private Label lblRemainingWaterTitle;
+        private Label lblRemainingWater;
+        private Label lblRemainingDetergentTitle;
+        private Label lblRemainingDetergent;
+        private GroupBox grpQuality;
+        private Label lblInitialQuality;
+        private NumericUpDown nudInitialQuality;
+        private Label lblTargetQuality;
+        private NumericUpDown nudTargetQuality;
+        private Label lblQualityIncrement;
+        private NumericUpDown nudQualityIncrement;
+        private Button btnQualityTest;
+        private Label lblQualityTestCountTitle;
+        private Label lblQualityTestCount;
+        private Label lblFinalQualityTitle;
+        private Label lblFinalQuality;
+        private System.Windows.Forms.Timer timerWash;
+        private System.Windows.Forms.Timer timerElapsedTime;
+    }
+}

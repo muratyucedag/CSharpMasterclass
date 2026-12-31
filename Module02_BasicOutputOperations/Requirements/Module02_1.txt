@@ -1,0 +1,1125 @@
+﻿using System.Drawing;
+using System.Windows.Forms;
+
+namespace Module02_BasicOutputOperations
+{
+    partial class FrmHotelReservation
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+                components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.pnlHeader = new Panel();
+            this.lblHotelName = new Label();
+            this.lblSubtitle = new Label();
+            this.picHotel = new PictureBox();
+            this.grpGuestInformation = new GroupBox();
+            this.lblGuestName = new Label();
+            this.txtGuestName = new TextBox();
+            this.lblIdentityNumber = new Label();
+            this.mskIdentityNumber = new MaskedTextBox();
+            this.lblPhoneNumber = new Label();
+            this.mskPhoneNumber = new MaskedTextBox();
+            this.lblEmail = new Label();
+            this.txtEmail = new TextBox();
+            this.lblGender = new Label();
+            this.rdbMale = new RadioButton();
+            this.rdbFemale = new RadioButton();
+            this.lblBirthDate = new Label();
+            this.dtpBirthDate = new DateTimePicker();
+            this.picGuest = new PictureBox();
+            this.btnSelectPhoto = new Button();
+            this.btnRemovePhoto = new Button();
+            this.grpRoomPreference = new GroupBox();
+            this.lblRoomType = new Label();
+            this.cmbRoomType = new ComboBox();
+            this.lblRoomView = new Label();
+            this.cmbRoomView = new ComboBox();
+            this.lblBedType = new Label();
+            this.rdbSingleBed = new RadioButton();
+            this.rdbDoubleBed = new RadioButton();
+            this.picRoom = new PictureBox();
+            this.lblRoomFeatures = new Label();
+            this.lstRoomFeatures = new ListBox();
+            this.grpReservation = new GroupBox();
+            this.lblCheckIn = new Label();
+            this.dtpCheckIn = new DateTimePicker();
+            this.lblCheckOut = new Label();
+            this.dtpCheckOut = new DateTimePicker();
+            this.lblNightCount = new Label();
+            this.txtNightCount = new TextBox();
+            this.lblGuestCount = new Label();
+            this.txtGuestCount = new TextBox();
+            this.grpServices = new GroupBox();
+            this.chkBreakfast = new CheckBox();
+            this.chkTransfer = new CheckBox();
+            this.chkSpa = new CheckBox();
+            this.chkLateCheckout = new CheckBox();
+            this.grpNotes = new GroupBox();
+            this.rtbNotes = new RichTextBox();
+            this.grpSummary = new GroupBox();
+            this.pnlSummaryTitle = new Panel();
+            this.lblSummaryTitle = new Label();
+            this.lblSummarySubtitle = new Label();
+            this.lblSummaryGuestName = new Label();
+            this.lblResultGuestName = new Label();
+            this.lblSummaryRoomType = new Label();
+            this.lblResultRoomType = new Label();
+            this.lblSummaryCheckIn = new Label();
+            this.lblResultCheckIn = new Label();
+            this.lblSummaryCheckOut = new Label();
+            this.lblResultCheckOut = new Label();
+            this.lblSummaryNightCount = new Label();
+            this.lblResultNightCount = new Label();
+            this.lblSummaryGuestCount = new Label();
+            this.lblResultGuestCount = new Label();
+            this.lblSummaryNightPrice = new Label();
+            this.lblResultNightPrice = new Label();
+            this.lblSummarySubtotal = new Label();
+            this.lblResultSubtotal = new Label();
+            this.lblSummaryDiscount = new Label();
+            this.lblResultDiscount = new Label();
+            this.lblSummaryTax = new Label();
+            this.lblResultTax = new Label();
+            this.lblDiscountRate = new Label();
+            this.txtDiscountRate = new TextBox();
+            this.pnlTotal = new Panel();
+            this.lblTotalTitle = new Label();
+            this.lblTotal = new Label();
+            this.pnlActions = new Panel();
+            this.btnNew = new Button();
+            this.btnSave = new Button();
+            this.btnPreview = new Button();
+            this.btnClear = new Button();
+            this.btnExit = new Button();
+            this.pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picHotel)).BeginInit();
+            this.grpGuestInformation.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picGuest)).BeginInit();
+            this.grpRoomPreference.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picRoom)).BeginInit();
+            this.grpReservation.SuspendLayout();
+            this.grpServices.SuspendLayout();
+            this.grpNotes.SuspendLayout();
+            this.grpSummary.SuspendLayout();
+            this.pnlSummaryTitle.SuspendLayout();
+            this.pnlTotal.SuspendLayout();
+            this.pnlActions.SuspendLayout();
+            this.SuspendLayout();
+
+            // pnlHeader
+            this.pnlHeader.Location = new Point(0, 0);
+            this.pnlHeader.Size = new Size(1100, 86);
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.TabIndex = 0;
+            this.pnlHeader.BackColor = Color.FromArgb(21, 52, 88);
+
+            // lblHotelName
+            this.lblHotelName.Location = new Point(22, 10);
+            this.lblHotelName.Size = new Size(650, 24);
+            this.lblHotelName.Name = "lblHotelName";
+            this.lblHotelName.TabIndex = 1;
+            this.lblHotelName.Text = "Grand Horizon Hotel";
+            this.lblHotelName.ForeColor = Color.White;
+            this.lblHotelName.Font = new Font("Georgia", 24F, FontStyle.Bold);
+            this.lblHotelName.AutoSize = true;
+
+            // lblSubtitle
+            this.lblSubtitle.Location = new Point(25, 49);
+            this.lblSubtitle.Size = new Size(600, 24);
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.TabIndex = 2;
+            this.lblSubtitle.Text = "R E Z E R V A S Y O N   S İ S T E M İ";
+            this.lblSubtitle.ForeColor = Color.FromArgb(230, 211, 163);
+            this.lblSubtitle.Font = new Font("Segoe UI", 11F);
+
+            // picHotel
+            this.picHotel.Location = new Point(822, 6);
+            this.picHotel.Size = new Size(260, 74);
+            this.picHotel.Name = "picHotel";
+            this.picHotel.TabIndex = 3;
+            this.picHotel.BackColor = Color.FromArgb(34, 86, 133);
+            this.picHotel.SizeMode = PictureBoxSizeMode.Zoom;
+            this.picHotel.TabStop = false;
+
+            // grpGuestInformation
+            this.grpGuestInformation.Location = new Point(14, 98);
+            this.grpGuestInformation.Size = new Size(408, 244);
+            this.grpGuestInformation.Name = "grpGuestInformation";
+            this.grpGuestInformation.TabIndex = 4;
+            this.grpGuestInformation.Text = "Misafir Bilgileri";
+            this.grpGuestInformation.BackColor = Color.White;
+            this.grpGuestInformation.ForeColor = Color.FromArgb(21, 52, 88);
+            this.grpGuestInformation.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpGuestInformation.TabStop = false;
+
+            // lblGuestName
+            this.lblGuestName.Location = new Point(12, 30);
+            this.lblGuestName.Size = new Size(104, 24);
+            this.lblGuestName.Name = "lblGuestName";
+            this.lblGuestName.TabIndex = 5;
+            this.lblGuestName.Text = "Ad Soyad:";
+            this.lblGuestName.Font = new Font("Segoe UI", 9F);
+            this.lblGuestName.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // txtGuestName
+            this.txtGuestName.Location = new Point(119, 30);
+            this.txtGuestName.Size = new Size(161, 25);
+            this.txtGuestName.Name = "txtGuestName";
+            this.txtGuestName.TabIndex = 6;
+            this.txtGuestName.Font = new Font("Segoe UI", 9F);
+            this.txtGuestName.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblIdentityNumber
+            this.lblIdentityNumber.Location = new Point(12, 64);
+            this.lblIdentityNumber.Size = new Size(104, 24);
+            this.lblIdentityNumber.Name = "lblIdentityNumber";
+            this.lblIdentityNumber.TabIndex = 7;
+            this.lblIdentityNumber.Text = "T.C. Kimlik No:";
+            this.lblIdentityNumber.Font = new Font("Segoe UI", 9F);
+            this.lblIdentityNumber.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // mskIdentityNumber
+            this.mskIdentityNumber.Location = new Point(119, 64);
+            this.mskIdentityNumber.Size = new Size(161, 25);
+            this.mskIdentityNumber.Name = "mskIdentityNumber";
+            this.mskIdentityNumber.TabIndex = 8;
+            this.mskIdentityNumber.Font = new Font("Segoe UI", 9F);
+            this.mskIdentityNumber.ForeColor = Color.FromArgb(30, 41, 59);
+            this.mskIdentityNumber.Mask = "00000000000";
+
+            // lblPhoneNumber
+            this.lblPhoneNumber.Location = new Point(12, 98);
+            this.lblPhoneNumber.Size = new Size(104, 24);
+            this.lblPhoneNumber.Name = "lblPhoneNumber";
+            this.lblPhoneNumber.TabIndex = 9;
+            this.lblPhoneNumber.Text = "Telefon:";
+            this.lblPhoneNumber.Font = new Font("Segoe UI", 9F);
+            this.lblPhoneNumber.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // mskPhoneNumber
+            this.mskPhoneNumber.Location = new Point(119, 98);
+            this.mskPhoneNumber.Size = new Size(161, 25);
+            this.mskPhoneNumber.Name = "mskPhoneNumber";
+            this.mskPhoneNumber.TabIndex = 10;
+            this.mskPhoneNumber.Font = new Font("Segoe UI", 9F);
+            this.mskPhoneNumber.ForeColor = Color.FromArgb(30, 41, 59);
+            this.mskPhoneNumber.Mask = "(999) 000 00 00";
+
+            // lblEmail
+            this.lblEmail.Location = new Point(12, 132);
+            this.lblEmail.Size = new Size(104, 24);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.TabIndex = 11;
+            this.lblEmail.Text = "E-posta:";
+            this.lblEmail.Font = new Font("Segoe UI", 9F);
+            this.lblEmail.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // txtEmail
+            this.txtEmail.Location = new Point(119, 132);
+            this.txtEmail.Size = new Size(161, 25);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.TabIndex = 12;
+            this.txtEmail.Font = new Font("Segoe UI", 9F);
+            this.txtEmail.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblGender
+            this.lblGender.Location = new Point(12, 166);
+            this.lblGender.Size = new Size(104, 24);
+            this.lblGender.Name = "lblGender";
+            this.lblGender.TabIndex = 13;
+            this.lblGender.Text = "Cinsiyet:";
+            this.lblGender.Font = new Font("Segoe UI", 9F);
+            this.lblGender.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // rdbMale
+            this.rdbMale.Location = new Point(119, 165);
+            this.rdbMale.Size = new Size(74, 24);
+            this.rdbMale.Name = "rdbMale";
+            this.rdbMale.TabIndex = 14;
+            this.rdbMale.Text = "Erkek";
+            this.rdbMale.Font = new Font("Segoe UI", 9F);
+            this.rdbMale.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // rdbFemale
+            this.rdbFemale.Location = new Point(195, 165);
+            this.rdbFemale.Size = new Size(80, 24);
+            this.rdbFemale.Name = "rdbFemale";
+            this.rdbFemale.TabIndex = 15;
+            this.rdbFemale.Text = "Kadın";
+            this.rdbFemale.Font = new Font("Segoe UI", 9F);
+            this.rdbFemale.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblBirthDate
+            this.lblBirthDate.Location = new Point(12, 200);
+            this.lblBirthDate.Size = new Size(104, 24);
+            this.lblBirthDate.Name = "lblBirthDate";
+            this.lblBirthDate.TabIndex = 16;
+            this.lblBirthDate.Text = "Doğum Tarihi:";
+            this.lblBirthDate.Font = new Font("Segoe UI", 9F);
+            this.lblBirthDate.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // dtpBirthDate
+            this.dtpBirthDate.Location = new Point(119, 200);
+            this.dtpBirthDate.Size = new Size(161, 25);
+            this.dtpBirthDate.Name = "dtpBirthDate";
+            this.dtpBirthDate.TabIndex = 17;
+            this.dtpBirthDate.Font = new Font("Segoe UI", 9F);
+            this.dtpBirthDate.ForeColor = Color.FromArgb(30, 41, 59);
+            this.dtpBirthDate.Format = DateTimePickerFormat.Short;
+
+            // picGuest
+            this.picGuest.Location = new Point(292, 30);
+            this.picGuest.Size = new Size(102, 102);
+            this.picGuest.Name = "picGuest";
+            this.picGuest.TabIndex = 18;
+            this.picGuest.BackColor = Color.FromArgb(241, 245, 249);
+            this.picGuest.BorderStyle = BorderStyle.FixedSingle;
+            this.picGuest.SizeMode = PictureBoxSizeMode.Zoom;
+            this.picGuest.TabStop = false;
+
+            // btnSelectPhoto
+            this.btnSelectPhoto.Location = new Point(292, 140);
+            this.btnSelectPhoto.Size = new Size(102, 29);
+            this.btnSelectPhoto.Name = "btnSelectPhoto";
+            this.btnSelectPhoto.TabIndex = 19;
+            this.btnSelectPhoto.Text = "Resim Seç";
+            this.btnSelectPhoto.BackColor = Color.FromArgb(34, 86, 133);
+            this.btnSelectPhoto.ForeColor = Color.White;
+            this.btnSelectPhoto.FlatStyle = FlatStyle.Flat;
+            this.btnSelectPhoto.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnSelectPhoto.UseVisualStyleBackColor = false;
+            this.btnSelectPhoto.FlatAppearance.BorderSize = 0;
+
+            // btnRemovePhoto
+            this.btnRemovePhoto.Location = new Point(292, 175);
+            this.btnRemovePhoto.Size = new Size(102, 29);
+            this.btnRemovePhoto.Name = "btnRemovePhoto";
+            this.btnRemovePhoto.TabIndex = 20;
+            this.btnRemovePhoto.Text = "Kaldır";
+            this.btnRemovePhoto.BackColor = Color.FromArgb(100, 116, 139);
+            this.btnRemovePhoto.ForeColor = Color.White;
+            this.btnRemovePhoto.FlatStyle = FlatStyle.Flat;
+            this.btnRemovePhoto.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnRemovePhoto.UseVisualStyleBackColor = false;
+            this.btnRemovePhoto.FlatAppearance.BorderSize = 0;
+
+            // grpRoomPreference
+            this.grpRoomPreference.Location = new Point(14, 352);
+            this.grpRoomPreference.Size = new Size(408, 232);
+            this.grpRoomPreference.Name = "grpRoomPreference";
+            this.grpRoomPreference.TabIndex = 21;
+            this.grpRoomPreference.Text = "Oda Tercihi";
+            this.grpRoomPreference.BackColor = Color.White;
+            this.grpRoomPreference.ForeColor = Color.FromArgb(21, 52, 88);
+            this.grpRoomPreference.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpRoomPreference.TabStop = false;
+
+            // lblRoomType
+            this.lblRoomType.Location = new Point(12, 30);
+            this.lblRoomType.Size = new Size(104, 24);
+            this.lblRoomType.Name = "lblRoomType";
+            this.lblRoomType.TabIndex = 22;
+            this.lblRoomType.Text = "Oda Tipi:";
+            this.lblRoomType.Font = new Font("Segoe UI", 9F);
+            this.lblRoomType.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // cmbRoomType
+            this.cmbRoomType.Location = new Point(119, 30);
+            this.cmbRoomType.Size = new Size(275, 25);
+            this.cmbRoomType.Name = "cmbRoomType";
+            this.cmbRoomType.TabIndex = 23;
+            this.cmbRoomType.Font = new Font("Segoe UI", 9F);
+            this.cmbRoomType.ForeColor = Color.FromArgb(30, 41, 59);
+            this.cmbRoomType.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbRoomType.Items.AddRange(new object[] { "Standart Oda", "Deluxe Oda", "Suit Oda", "Aile Odası" });
+
+            // lblRoomView
+            this.lblRoomView.Location = new Point(12, 63);
+            this.lblRoomView.Size = new Size(104, 24);
+            this.lblRoomView.Name = "lblRoomView";
+            this.lblRoomView.TabIndex = 24;
+            this.lblRoomView.Text = "Oda Manzarası:";
+            this.lblRoomView.Font = new Font("Segoe UI", 9F);
+            this.lblRoomView.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // cmbRoomView
+            this.cmbRoomView.Location = new Point(119, 63);
+            this.cmbRoomView.Size = new Size(275, 25);
+            this.cmbRoomView.Name = "cmbRoomView";
+            this.cmbRoomView.TabIndex = 25;
+            this.cmbRoomView.Font = new Font("Segoe UI", 9F);
+            this.cmbRoomView.ForeColor = Color.FromArgb(30, 41, 59);
+            this.cmbRoomView.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbRoomView.Items.AddRange(new object[] { "Şehir Manzarası", "Deniz Manzarası", "Bahçe Manzarası" });
+
+            // lblBedType
+            this.lblBedType.Location = new Point(12, 96);
+            this.lblBedType.Size = new Size(104, 24);
+            this.lblBedType.Name = "lblBedType";
+            this.lblBedType.TabIndex = 26;
+            this.lblBedType.Text = "Yatak Tipi:";
+            this.lblBedType.Font = new Font("Segoe UI", 9F);
+            this.lblBedType.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // rdbSingleBed
+            this.rdbSingleBed.Location = new Point(119, 96);
+            this.rdbSingleBed.Size = new Size(128, 24);
+            this.rdbSingleBed.Name = "rdbSingleBed";
+            this.rdbSingleBed.TabIndex = 27;
+            this.rdbSingleBed.Text = "Tek Kişilik";
+            this.rdbSingleBed.Font = new Font("Segoe UI", 9F);
+            this.rdbSingleBed.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // rdbDoubleBed
+            this.rdbDoubleBed.Location = new Point(249, 96);
+            this.rdbDoubleBed.Size = new Size(140, 24);
+            this.rdbDoubleBed.Name = "rdbDoubleBed";
+            this.rdbDoubleBed.TabIndex = 28;
+            this.rdbDoubleBed.Text = "Çift Kişilik";
+            this.rdbDoubleBed.Font = new Font("Segoe UI", 9F);
+            this.rdbDoubleBed.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // picRoom
+            this.picRoom.Location = new Point(12, 128);
+            this.picRoom.Size = new Size(166, 92);
+            this.picRoom.Name = "picRoom";
+            this.picRoom.TabIndex = 29;
+            this.picRoom.BackColor = Color.FromArgb(241, 245, 249);
+            this.picRoom.BorderStyle = BorderStyle.FixedSingle;
+            this.picRoom.SizeMode = PictureBoxSizeMode.Zoom;
+            this.picRoom.TabStop = false;
+
+            // lblRoomFeatures
+            this.lblRoomFeatures.Location = new Point(189, 124);
+            this.lblRoomFeatures.Size = new Size(205, 24);
+            this.lblRoomFeatures.Name = "lblRoomFeatures";
+            this.lblRoomFeatures.TabIndex = 30;
+            this.lblRoomFeatures.Text = "Oda Özellikleri";
+            this.lblRoomFeatures.Font = new Font("Segoe UI", 9F);
+            this.lblRoomFeatures.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lstRoomFeatures
+            this.lstRoomFeatures.Location = new Point(189, 148);
+            this.lstRoomFeatures.Size = new Size(205, 72);
+            this.lstRoomFeatures.Name = "lstRoomFeatures";
+            this.lstRoomFeatures.TabIndex = 31;
+            this.lstRoomFeatures.Font = new Font("Segoe UI", 9F);
+            this.lstRoomFeatures.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lstRoomFeatures.IntegralHeight = false;
+            this.lstRoomFeatures.Items.AddRange(new object[] { "Klima", "Minibar", "Ücretsiz Wi-Fi", "TV", "Saç Kurutma Makinesi", "Oda Servisi" });
+
+            // grpReservation
+            this.grpReservation.Location = new Point(432, 98);
+            this.grpReservation.Size = new Size(292, 174);
+            this.grpReservation.Name = "grpReservation";
+            this.grpReservation.TabIndex = 32;
+            this.grpReservation.Text = "Rezervasyon Bilgileri";
+            this.grpReservation.BackColor = Color.White;
+            this.grpReservation.ForeColor = Color.FromArgb(21, 52, 88);
+            this.grpReservation.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpReservation.TabStop = false;
+
+            // lblCheckIn
+            this.lblCheckIn.Location = new Point(12, 28);
+            this.lblCheckIn.Size = new Size(105, 24);
+            this.lblCheckIn.Name = "lblCheckIn";
+            this.lblCheckIn.TabIndex = 33;
+            this.lblCheckIn.Text = "Giriş Tarihi:";
+            this.lblCheckIn.Font = new Font("Segoe UI", 9F);
+            this.lblCheckIn.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // dtpCheckIn
+            this.dtpCheckIn.Location = new Point(120, 28);
+            this.dtpCheckIn.Size = new Size(158, 25);
+            this.dtpCheckIn.Name = "dtpCheckIn";
+            this.dtpCheckIn.TabIndex = 34;
+            this.dtpCheckIn.Font = new Font("Segoe UI", 9F);
+            this.dtpCheckIn.ForeColor = Color.FromArgb(30, 41, 59);
+            this.dtpCheckIn.Format = DateTimePickerFormat.Short;
+
+            // lblCheckOut
+            this.lblCheckOut.Location = new Point(12, 62);
+            this.lblCheckOut.Size = new Size(105, 24);
+            this.lblCheckOut.Name = "lblCheckOut";
+            this.lblCheckOut.TabIndex = 35;
+            this.lblCheckOut.Text = "Çıkış Tarihi:";
+            this.lblCheckOut.Font = new Font("Segoe UI", 9F);
+            this.lblCheckOut.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // dtpCheckOut
+            this.dtpCheckOut.Location = new Point(120, 62);
+            this.dtpCheckOut.Size = new Size(158, 25);
+            this.dtpCheckOut.Name = "dtpCheckOut";
+            this.dtpCheckOut.TabIndex = 36;
+            this.dtpCheckOut.Font = new Font("Segoe UI", 9F);
+            this.dtpCheckOut.ForeColor = Color.FromArgb(30, 41, 59);
+            this.dtpCheckOut.Format = DateTimePickerFormat.Short;
+
+            // lblNightCount
+            this.lblNightCount.Location = new Point(12, 96);
+            this.lblNightCount.Size = new Size(105, 24);
+            this.lblNightCount.Name = "lblNightCount";
+            this.lblNightCount.TabIndex = 37;
+            this.lblNightCount.Text = "Gece Sayısı:";
+            this.lblNightCount.Font = new Font("Segoe UI", 9F);
+            this.lblNightCount.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // txtNightCount
+            this.txtNightCount.Location = new Point(120, 96);
+            this.txtNightCount.Size = new Size(158, 25);
+            this.txtNightCount.Name = "txtNightCount";
+            this.txtNightCount.TabIndex = 38;
+            this.txtNightCount.Font = new Font("Segoe UI", 9F);
+            this.txtNightCount.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblGuestCount
+            this.lblGuestCount.Location = new Point(12, 130);
+            this.lblGuestCount.Size = new Size(105, 24);
+            this.lblGuestCount.Name = "lblGuestCount";
+            this.lblGuestCount.TabIndex = 39;
+            this.lblGuestCount.Text = "Kişi Sayısı:";
+            this.lblGuestCount.Font = new Font("Segoe UI", 9F);
+            this.lblGuestCount.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // txtGuestCount
+            this.txtGuestCount.Location = new Point(120, 130);
+            this.txtGuestCount.Size = new Size(158, 25);
+            this.txtGuestCount.Name = "txtGuestCount";
+            this.txtGuestCount.TabIndex = 40;
+            this.txtGuestCount.Font = new Font("Segoe UI", 9F);
+            this.txtGuestCount.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // grpServices
+            this.grpServices.Location = new Point(432, 282);
+            this.grpServices.Size = new Size(292, 146);
+            this.grpServices.Name = "grpServices";
+            this.grpServices.TabIndex = 41;
+            this.grpServices.Text = "Ek Hizmetler";
+            this.grpServices.BackColor = Color.White;
+            this.grpServices.ForeColor = Color.FromArgb(21, 52, 88);
+            this.grpServices.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpServices.TabStop = false;
+
+            // chkBreakfast
+            this.chkBreakfast.Location = new Point(14, 26);
+            this.chkBreakfast.Size = new Size(260, 24);
+            this.chkBreakfast.Name = "chkBreakfast";
+            this.chkBreakfast.TabIndex = 42;
+            this.chkBreakfast.Text = "Kahvaltı Dahil";
+            this.chkBreakfast.Font = new Font("Segoe UI", 9F);
+            this.chkBreakfast.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // chkTransfer
+            this.chkTransfer.Location = new Point(14, 53);
+            this.chkTransfer.Size = new Size(260, 24);
+            this.chkTransfer.Name = "chkTransfer";
+            this.chkTransfer.TabIndex = 43;
+            this.chkTransfer.Text = "Havalimanı Transferi";
+            this.chkTransfer.Font = new Font("Segoe UI", 9F);
+            this.chkTransfer.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // chkSpa
+            this.chkSpa.Location = new Point(14, 80);
+            this.chkSpa.Size = new Size(260, 24);
+            this.chkSpa.Name = "chkSpa";
+            this.chkSpa.TabIndex = 44;
+            this.chkSpa.Text = "Spa & Wellness";
+            this.chkSpa.Font = new Font("Segoe UI", 9F);
+            this.chkSpa.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // chkLateCheckout
+            this.chkLateCheckout.Location = new Point(14, 107);
+            this.chkLateCheckout.Size = new Size(260, 24);
+            this.chkLateCheckout.Name = "chkLateCheckout";
+            this.chkLateCheckout.TabIndex = 45;
+            this.chkLateCheckout.Text = "Geç Çıkış (14:00)";
+            this.chkLateCheckout.Font = new Font("Segoe UI", 9F);
+            this.chkLateCheckout.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // grpNotes
+            this.grpNotes.Location = new Point(432, 438);
+            this.grpNotes.Size = new Size(292, 146);
+            this.grpNotes.Name = "grpNotes";
+            this.grpNotes.TabIndex = 46;
+            this.grpNotes.Text = "Özel Notlar";
+            this.grpNotes.BackColor = Color.White;
+            this.grpNotes.ForeColor = Color.FromArgb(21, 52, 88);
+            this.grpNotes.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpNotes.TabStop = false;
+
+            // rtbNotes
+            this.rtbNotes.Location = new Point(12, 28);
+            this.rtbNotes.Size = new Size(266, 104);
+            this.rtbNotes.Name = "rtbNotes";
+            this.rtbNotes.TabIndex = 47;
+            this.rtbNotes.Font = new Font("Segoe UI", 9F);
+            this.rtbNotes.ForeColor = Color.FromArgb(30, 41, 59);
+            this.rtbNotes.BorderStyle = BorderStyle.FixedSingle;
+
+            // grpSummary
+            this.grpSummary.Location = new Point(734, 98);
+            this.grpSummary.Size = new Size(352, 486);
+            this.grpSummary.Name = "grpSummary";
+            this.grpSummary.TabIndex = 48;
+            this.grpSummary.Text = "Rezervasyon Özeti";
+            this.grpSummary.BackColor = Color.White;
+            this.grpSummary.ForeColor = Color.FromArgb(21, 52, 88);
+            this.grpSummary.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.grpSummary.TabStop = false;
+
+            // pnlSummaryTitle
+            this.pnlSummaryTitle.Location = new Point(12, 28);
+            this.pnlSummaryTitle.Size = new Size(328, 53);
+            this.pnlSummaryTitle.Name = "pnlSummaryTitle";
+            this.pnlSummaryTitle.TabIndex = 49;
+            this.pnlSummaryTitle.BackColor = Color.FromArgb(250, 240, 216);
+
+            // lblSummaryTitle
+            this.lblSummaryTitle.Location = new Point(10, 7);
+            this.lblSummaryTitle.Size = new Size(305, 24);
+            this.lblSummaryTitle.Name = "lblSummaryTitle";
+            this.lblSummaryTitle.TabIndex = 50;
+            this.lblSummaryTitle.Text = "Grand Horizon Hotel";
+            this.lblSummaryTitle.Font = new Font("Segoe UI", 13F, FontStyle.Bold);
+            this.lblSummaryTitle.ForeColor = Color.FromArgb(21, 52, 88);
+
+            // lblSummarySubtitle
+            this.lblSummarySubtitle.Location = new Point(10, 29);
+            this.lblSummarySubtitle.Size = new Size(305, 24);
+            this.lblSummarySubtitle.Name = "lblSummarySubtitle";
+            this.lblSummarySubtitle.TabIndex = 51;
+            this.lblSummarySubtitle.Text = "Rezervasyon Bilgileri";
+            this.lblSummarySubtitle.Font = new Font("Segoe UI", 9F);
+            this.lblSummarySubtitle.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblSummaryGuestName
+            this.lblSummaryGuestName.Location = new Point(14, 91);
+            this.lblSummaryGuestName.Size = new Size(115, 24);
+            this.lblSummaryGuestName.Name = "lblSummaryGuestName";
+            this.lblSummaryGuestName.TabIndex = 52;
+            this.lblSummaryGuestName.Text = "Misafir:";
+            this.lblSummaryGuestName.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryGuestName.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultGuestName
+            this.lblResultGuestName.Location = new Point(130, 91);
+            this.lblResultGuestName.Size = new Size(205, 24);
+            this.lblResultGuestName.Name = "lblResultGuestName";
+            this.lblResultGuestName.TabIndex = 53;
+            this.lblResultGuestName.Text = "—";
+            this.lblResultGuestName.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultGuestName.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultGuestName.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultGuestName.AutoEllipsis = true;
+
+            // lblSummaryRoomType
+            this.lblSummaryRoomType.Location = new Point(14, 119);
+            this.lblSummaryRoomType.Size = new Size(115, 24);
+            this.lblSummaryRoomType.Name = "lblSummaryRoomType";
+            this.lblSummaryRoomType.TabIndex = 54;
+            this.lblSummaryRoomType.Text = "Oda Tipi:";
+            this.lblSummaryRoomType.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryRoomType.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultRoomType
+            this.lblResultRoomType.Location = new Point(130, 119);
+            this.lblResultRoomType.Size = new Size(205, 24);
+            this.lblResultRoomType.Name = "lblResultRoomType";
+            this.lblResultRoomType.TabIndex = 55;
+            this.lblResultRoomType.Text = "—";
+            this.lblResultRoomType.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultRoomType.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultRoomType.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultRoomType.AutoEllipsis = true;
+
+            // lblSummaryCheckIn
+            this.lblSummaryCheckIn.Location = new Point(14, 147);
+            this.lblSummaryCheckIn.Size = new Size(115, 24);
+            this.lblSummaryCheckIn.Name = "lblSummaryCheckIn";
+            this.lblSummaryCheckIn.TabIndex = 56;
+            this.lblSummaryCheckIn.Text = "Giriş Tarihi:";
+            this.lblSummaryCheckIn.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryCheckIn.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultCheckIn
+            this.lblResultCheckIn.Location = new Point(130, 147);
+            this.lblResultCheckIn.Size = new Size(205, 24);
+            this.lblResultCheckIn.Name = "lblResultCheckIn";
+            this.lblResultCheckIn.TabIndex = 57;
+            this.lblResultCheckIn.Text = "—";
+            this.lblResultCheckIn.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultCheckIn.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultCheckIn.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultCheckIn.AutoEllipsis = true;
+
+            // lblSummaryCheckOut
+            this.lblSummaryCheckOut.Location = new Point(14, 175);
+            this.lblSummaryCheckOut.Size = new Size(115, 24);
+            this.lblSummaryCheckOut.Name = "lblSummaryCheckOut";
+            this.lblSummaryCheckOut.TabIndex = 58;
+            this.lblSummaryCheckOut.Text = "Çıkış Tarihi:";
+            this.lblSummaryCheckOut.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryCheckOut.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultCheckOut
+            this.lblResultCheckOut.Location = new Point(130, 175);
+            this.lblResultCheckOut.Size = new Size(205, 24);
+            this.lblResultCheckOut.Name = "lblResultCheckOut";
+            this.lblResultCheckOut.TabIndex = 59;
+            this.lblResultCheckOut.Text = "—";
+            this.lblResultCheckOut.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultCheckOut.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultCheckOut.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultCheckOut.AutoEllipsis = true;
+
+            // lblSummaryNightCount
+            this.lblSummaryNightCount.Location = new Point(14, 203);
+            this.lblSummaryNightCount.Size = new Size(115, 24);
+            this.lblSummaryNightCount.Name = "lblSummaryNightCount";
+            this.lblSummaryNightCount.TabIndex = 60;
+            this.lblSummaryNightCount.Text = "Gece Sayısı:";
+            this.lblSummaryNightCount.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryNightCount.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultNightCount
+            this.lblResultNightCount.Location = new Point(130, 203);
+            this.lblResultNightCount.Size = new Size(205, 24);
+            this.lblResultNightCount.Name = "lblResultNightCount";
+            this.lblResultNightCount.TabIndex = 61;
+            this.lblResultNightCount.Text = "—";
+            this.lblResultNightCount.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultNightCount.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultNightCount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultNightCount.AutoEllipsis = true;
+
+            // lblSummaryGuestCount
+            this.lblSummaryGuestCount.Location = new Point(14, 231);
+            this.lblSummaryGuestCount.Size = new Size(115, 24);
+            this.lblSummaryGuestCount.Name = "lblSummaryGuestCount";
+            this.lblSummaryGuestCount.TabIndex = 62;
+            this.lblSummaryGuestCount.Text = "Kişi Sayısı:";
+            this.lblSummaryGuestCount.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryGuestCount.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultGuestCount
+            this.lblResultGuestCount.Location = new Point(130, 231);
+            this.lblResultGuestCount.Size = new Size(205, 24);
+            this.lblResultGuestCount.Name = "lblResultGuestCount";
+            this.lblResultGuestCount.TabIndex = 63;
+            this.lblResultGuestCount.Text = "—";
+            this.lblResultGuestCount.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultGuestCount.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultGuestCount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultGuestCount.AutoEllipsis = true;
+
+            // lblSummaryNightPrice
+            this.lblSummaryNightPrice.Location = new Point(14, 259);
+            this.lblSummaryNightPrice.Size = new Size(115, 24);
+            this.lblSummaryNightPrice.Name = "lblSummaryNightPrice";
+            this.lblSummaryNightPrice.TabIndex = 64;
+            this.lblSummaryNightPrice.Text = "Gecelik Fiyat:";
+            this.lblSummaryNightPrice.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryNightPrice.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultNightPrice
+            this.lblResultNightPrice.Location = new Point(130, 259);
+            this.lblResultNightPrice.Size = new Size(205, 24);
+            this.lblResultNightPrice.Name = "lblResultNightPrice";
+            this.lblResultNightPrice.TabIndex = 65;
+            this.lblResultNightPrice.Text = "0,00 TL";
+            this.lblResultNightPrice.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultNightPrice.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultNightPrice.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultNightPrice.AutoEllipsis = true;
+
+            // lblSummarySubtotal
+            this.lblSummarySubtotal.Location = new Point(14, 287);
+            this.lblSummarySubtotal.Size = new Size(115, 24);
+            this.lblSummarySubtotal.Name = "lblSummarySubtotal";
+            this.lblSummarySubtotal.TabIndex = 66;
+            this.lblSummarySubtotal.Text = "Ara Toplam:";
+            this.lblSummarySubtotal.Font = new Font("Segoe UI", 9F);
+            this.lblSummarySubtotal.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultSubtotal
+            this.lblResultSubtotal.Location = new Point(130, 287);
+            this.lblResultSubtotal.Size = new Size(205, 24);
+            this.lblResultSubtotal.Name = "lblResultSubtotal";
+            this.lblResultSubtotal.TabIndex = 67;
+            this.lblResultSubtotal.Text = "0,00 TL";
+            this.lblResultSubtotal.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultSubtotal.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultSubtotal.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultSubtotal.AutoEllipsis = true;
+
+            // lblSummaryDiscount
+            this.lblSummaryDiscount.Location = new Point(14, 315);
+            this.lblSummaryDiscount.Size = new Size(115, 24);
+            this.lblSummaryDiscount.Name = "lblSummaryDiscount";
+            this.lblSummaryDiscount.TabIndex = 68;
+            this.lblSummaryDiscount.Text = "İndirim Tutarı:";
+            this.lblSummaryDiscount.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryDiscount.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultDiscount
+            this.lblResultDiscount.Location = new Point(130, 315);
+            this.lblResultDiscount.Size = new Size(205, 24);
+            this.lblResultDiscount.Name = "lblResultDiscount";
+            this.lblResultDiscount.TabIndex = 69;
+            this.lblResultDiscount.Text = "0,00 TL";
+            this.lblResultDiscount.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultDiscount.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultDiscount.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultDiscount.AutoEllipsis = true;
+
+            // lblSummaryTax
+            this.lblSummaryTax.Location = new Point(14, 343);
+            this.lblSummaryTax.Size = new Size(115, 24);
+            this.lblSummaryTax.Name = "lblSummaryTax";
+            this.lblSummaryTax.TabIndex = 70;
+            this.lblSummaryTax.Text = "KDV:";
+            this.lblSummaryTax.Font = new Font("Segoe UI", 9F);
+            this.lblSummaryTax.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // lblResultTax
+            this.lblResultTax.Location = new Point(130, 343);
+            this.lblResultTax.Size = new Size(205, 24);
+            this.lblResultTax.Name = "lblResultTax";
+            this.lblResultTax.TabIndex = 71;
+            this.lblResultTax.Text = "0,00 TL";
+            this.lblResultTax.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.lblResultTax.ForeColor = Color.FromArgb(30, 41, 59);
+            this.lblResultTax.TextAlign = ContentAlignment.MiddleRight;
+            this.lblResultTax.AutoEllipsis = true;
+
+            // lblDiscountRate
+            this.lblDiscountRate.Location = new Point(14, 375);
+            this.lblDiscountRate.Size = new Size(150, 24);
+            this.lblDiscountRate.Name = "lblDiscountRate";
+            this.lblDiscountRate.TabIndex = 72;
+            this.lblDiscountRate.Text = "İndirim Oranı (%):";
+            this.lblDiscountRate.Font = new Font("Segoe UI", 9F);
+            this.lblDiscountRate.ForeColor = Color.FromArgb(30, 41, 59);
+
+            // txtDiscountRate
+            this.txtDiscountRate.Location = new Point(227, 375);
+            this.txtDiscountRate.Size = new Size(108, 25);
+            this.txtDiscountRate.Name = "txtDiscountRate";
+            this.txtDiscountRate.TabIndex = 73;
+            this.txtDiscountRate.Font = new Font("Segoe UI", 9F);
+            this.txtDiscountRate.ForeColor = Color.FromArgb(30, 41, 59);
+            this.txtDiscountRate.Text = "0";
+
+            // pnlTotal
+            this.pnlTotal.Location = new Point(12, 414);
+            this.pnlTotal.Size = new Size(328, 48);
+            this.pnlTotal.Name = "pnlTotal";
+            this.pnlTotal.TabIndex = 74;
+            this.pnlTotal.BackColor = Color.FromArgb(21, 52, 88);
+
+            // lblTotalTitle
+            this.lblTotalTitle.Location = new Point(10, 12);
+            this.lblTotalTitle.Size = new Size(155, 24);
+            this.lblTotalTitle.Name = "lblTotalTitle";
+            this.lblTotalTitle.TabIndex = 75;
+            this.lblTotalTitle.Text = "Genel Toplam:";
+            this.lblTotalTitle.ForeColor = Color.White;
+            this.lblTotalTitle.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+
+            // lblTotal
+            this.lblTotal.Location = new Point(165, 12);
+            this.lblTotal.Size = new Size(153, 24);
+            this.lblTotal.Name = "lblTotal";
+            this.lblTotal.TabIndex = 76;
+            this.lblTotal.Text = "0,00 TL";
+            this.lblTotal.ForeColor = Color.White;
+            this.lblTotal.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            this.lblTotal.TextAlign = ContentAlignment.MiddleRight;
+
+            // pnlActions
+            this.pnlActions.Location = new Point(0, 596);
+            this.pnlActions.Size = new Size(1100, 54);
+            this.pnlActions.Name = "pnlActions";
+            this.pnlActions.TabIndex = 77;
+            this.pnlActions.BackColor = Color.FromArgb(226, 232, 240);
+
+            // btnNew
+            this.btnNew.Location = new Point(14, 8);
+            this.btnNew.Size = new Size(190, 38);
+            this.btnNew.Name = "btnNew";
+            this.btnNew.TabIndex = 78;
+            this.btnNew.Text = "Yeni Rezervasyon";
+            this.btnNew.BackColor = Color.FromArgb(22, 125, 76);
+            this.btnNew.ForeColor = Color.White;
+            this.btnNew.FlatStyle = FlatStyle.Flat;
+            this.btnNew.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnNew.UseVisualStyleBackColor = false;
+            this.btnNew.FlatAppearance.BorderSize = 0;
+
+            // btnSave
+            this.btnSave.Location = new Point(214, 8);
+            this.btnSave.Size = new Size(190, 38);
+            this.btnSave.Name = "btnSave";
+            this.btnSave.TabIndex = 79;
+            this.btnSave.Text = "Kaydet";
+            this.btnSave.BackColor = Color.FromArgb(34, 86, 133);
+            this.btnSave.ForeColor = Color.White;
+            this.btnSave.FlatStyle = FlatStyle.Flat;
+            this.btnSave.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnSave.UseVisualStyleBackColor = false;
+            this.btnSave.FlatAppearance.BorderSize = 0;
+
+            // btnPreview
+            this.btnPreview.Location = new Point(414, 8);
+            this.btnPreview.Size = new Size(250, 38);
+            this.btnPreview.Name = "btnPreview";
+            this.btnPreview.TabIndex = 80;
+            this.btnPreview.Text = "Rezervasyon Özeti";
+            this.btnPreview.BackColor = Color.FromArgb(109, 70, 150);
+            this.btnPreview.ForeColor = Color.White;
+            this.btnPreview.FlatStyle = FlatStyle.Flat;
+            this.btnPreview.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnPreview.UseVisualStyleBackColor = false;
+            this.btnPreview.FlatAppearance.BorderSize = 0;
+
+            // btnClear
+            this.btnClear.Location = new Point(674, 8);
+            this.btnClear.Size = new Size(200, 38);
+            this.btnClear.Name = "btnClear";
+            this.btnClear.TabIndex = 81;
+            this.btnClear.Text = "Temizle";
+            this.btnClear.BackColor = Color.FromArgb(100, 116, 139);
+            this.btnClear.ForeColor = Color.White;
+            this.btnClear.FlatStyle = FlatStyle.Flat;
+            this.btnClear.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.FlatAppearance.BorderSize = 0;
+
+            // btnExit
+            this.btnExit.Location = new Point(884, 8);
+            this.btnExit.Size = new Size(202, 38);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.TabIndex = 82;
+            this.btnExit.Text = "Çıkış";
+            this.btnExit.BackColor = Color.FromArgb(180, 45, 45);
+            this.btnExit.ForeColor = Color.White;
+            this.btnExit.FlatStyle = FlatStyle.Flat;
+            this.btnExit.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.btnExit.UseVisualStyleBackColor = false;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+            this.Controls.Add(this.pnlHeader);
+            this.pnlHeader.Controls.Add(this.lblHotelName);
+            this.pnlHeader.Controls.Add(this.lblSubtitle);
+            this.pnlHeader.Controls.Add(this.picHotel);
+            this.Controls.Add(this.grpGuestInformation);
+            this.grpGuestInformation.Controls.Add(this.lblGuestName);
+            this.grpGuestInformation.Controls.Add(this.txtGuestName);
+            this.grpGuestInformation.Controls.Add(this.lblIdentityNumber);
+            this.grpGuestInformation.Controls.Add(this.mskIdentityNumber);
+            this.grpGuestInformation.Controls.Add(this.lblPhoneNumber);
+            this.grpGuestInformation.Controls.Add(this.mskPhoneNumber);
+            this.grpGuestInformation.Controls.Add(this.lblEmail);
+            this.grpGuestInformation.Controls.Add(this.txtEmail);
+            this.grpGuestInformation.Controls.Add(this.lblGender);
+            this.grpGuestInformation.Controls.Add(this.rdbMale);
+            this.grpGuestInformation.Controls.Add(this.rdbFemale);
+            this.grpGuestInformation.Controls.Add(this.lblBirthDate);
+            this.grpGuestInformation.Controls.Add(this.dtpBirthDate);
+            this.grpGuestInformation.Controls.Add(this.picGuest);
+            this.grpGuestInformation.Controls.Add(this.btnSelectPhoto);
+            this.grpGuestInformation.Controls.Add(this.btnRemovePhoto);
+            this.Controls.Add(this.grpRoomPreference);
+            this.grpRoomPreference.Controls.Add(this.lblRoomType);
+            this.grpRoomPreference.Controls.Add(this.cmbRoomType);
+            this.grpRoomPreference.Controls.Add(this.lblRoomView);
+            this.grpRoomPreference.Controls.Add(this.cmbRoomView);
+            this.grpRoomPreference.Controls.Add(this.lblBedType);
+            this.grpRoomPreference.Controls.Add(this.rdbSingleBed);
+            this.grpRoomPreference.Controls.Add(this.rdbDoubleBed);
+            this.grpRoomPreference.Controls.Add(this.picRoom);
+            this.grpRoomPreference.Controls.Add(this.lblRoomFeatures);
+            this.grpRoomPreference.Controls.Add(this.lstRoomFeatures);
+            this.Controls.Add(this.grpReservation);
+            this.grpReservation.Controls.Add(this.lblCheckIn);
+            this.grpReservation.Controls.Add(this.dtpCheckIn);
+            this.grpReservation.Controls.Add(this.lblCheckOut);
+            this.grpReservation.Controls.Add(this.dtpCheckOut);
+            this.grpReservation.Controls.Add(this.lblNightCount);
+            this.grpReservation.Controls.Add(this.txtNightCount);
+            this.grpReservation.Controls.Add(this.lblGuestCount);
+            this.grpReservation.Controls.Add(this.txtGuestCount);
+            this.Controls.Add(this.grpServices);
+            this.grpServices.Controls.Add(this.chkBreakfast);
+            this.grpServices.Controls.Add(this.chkTransfer);
+            this.grpServices.Controls.Add(this.chkSpa);
+            this.grpServices.Controls.Add(this.chkLateCheckout);
+            this.Controls.Add(this.grpNotes);
+            this.grpNotes.Controls.Add(this.rtbNotes);
+            this.Controls.Add(this.grpSummary);
+            this.grpSummary.Controls.Add(this.pnlSummaryTitle);
+            this.pnlSummaryTitle.Controls.Add(this.lblSummaryTitle);
+            this.pnlSummaryTitle.Controls.Add(this.lblSummarySubtitle);
+            this.grpSummary.Controls.Add(this.lblSummaryGuestName);
+            this.grpSummary.Controls.Add(this.lblResultGuestName);
+            this.grpSummary.Controls.Add(this.lblSummaryRoomType);
+            this.grpSummary.Controls.Add(this.lblResultRoomType);
+            this.grpSummary.Controls.Add(this.lblSummaryCheckIn);
+            this.grpSummary.Controls.Add(this.lblResultCheckIn);
+            this.grpSummary.Controls.Add(this.lblSummaryCheckOut);
+            this.grpSummary.Controls.Add(this.lblResultCheckOut);
+            this.grpSummary.Controls.Add(this.lblSummaryNightCount);
+            this.grpSummary.Controls.Add(this.lblResultNightCount);
+            this.grpSummary.Controls.Add(this.lblSummaryGuestCount);
+            this.grpSummary.Controls.Add(this.lblResultGuestCount);
+            this.grpSummary.Controls.Add(this.lblSummaryNightPrice);
+            this.grpSummary.Controls.Add(this.lblResultNightPrice);
+            this.grpSummary.Controls.Add(this.lblSummarySubtotal);
+            this.grpSummary.Controls.Add(this.lblResultSubtotal);
+            this.grpSummary.Controls.Add(this.lblSummaryDiscount);
+            this.grpSummary.Controls.Add(this.lblResultDiscount);
+            this.grpSummary.Controls.Add(this.lblSummaryTax);
+            this.grpSummary.Controls.Add(this.lblResultTax);
+            this.grpSummary.Controls.Add(this.lblDiscountRate);
+            this.grpSummary.Controls.Add(this.txtDiscountRate);
+            this.grpSummary.Controls.Add(this.pnlTotal);
+            this.pnlTotal.Controls.Add(this.lblTotalTitle);
+            this.pnlTotal.Controls.Add(this.lblTotal);
+            this.Controls.Add(this.pnlActions);
+            this.pnlActions.Controls.Add(this.btnNew);
+            this.pnlActions.Controls.Add(this.btnSave);
+            this.pnlActions.Controls.Add(this.btnPreview);
+            this.pnlActions.Controls.Add(this.btnClear);
+            this.pnlActions.Controls.Add(this.btnExit);
+
+            this.AutoScaleDimensions = new SizeF(96F, 96F);
+            this.AutoScaleMode = AutoScaleMode.Dpi;
+            this.AutoScroll = true;
+            this.BackColor = Color.FromArgb(241, 245, 249);
+            this.ClientSize = new Size(1100, 650);
+            this.Font = new Font("Segoe UI", 9F);
+            this.Name = "FrmHotelReservation";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "Grand Horizon Hotel – Rezervasyon";
+            this.pnlActions.ResumeLayout(false);
+            this.pnlActions.PerformLayout();
+            this.pnlTotal.ResumeLayout(false);
+            this.pnlTotal.PerformLayout();
+            this.pnlSummaryTitle.ResumeLayout(false);
+            this.pnlSummaryTitle.PerformLayout();
+            this.grpSummary.ResumeLayout(false);
+            this.grpSummary.PerformLayout();
+            this.grpNotes.ResumeLayout(false);
+            this.grpNotes.PerformLayout();
+            this.grpServices.ResumeLayout(false);
+            this.grpServices.PerformLayout();
+            this.grpReservation.ResumeLayout(false);
+            this.grpReservation.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picRoom)).EndInit();
+            this.grpRoomPreference.ResumeLayout(false);
+            this.grpRoomPreference.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picGuest)).EndInit();
+            this.grpGuestInformation.ResumeLayout(false);
+            this.grpGuestInformation.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picHotel)).EndInit();
+            this.pnlHeader.ResumeLayout(false);
+            this.pnlHeader.PerformLayout();
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Panel pnlHeader;
+        private Label lblHotelName;
+        private Label lblSubtitle;
+        private PictureBox picHotel;
+        private GroupBox grpGuestInformation;
+        private Label lblGuestName;
+        private TextBox txtGuestName;
+        private Label lblIdentityNumber;
+        private MaskedTextBox mskIdentityNumber;
+        private Label lblPhoneNumber;
+        private MaskedTextBox mskPhoneNumber;
+        private Label lblEmail;
+        private TextBox txtEmail;
+        private Label lblGender;
+        private RadioButton rdbMale;
+        private RadioButton rdbFemale;
+        private Label lblBirthDate;
+        private DateTimePicker dtpBirthDate;
+        private PictureBox picGuest;
+        private Button btnSelectPhoto;
+        private Button btnRemovePhoto;
+        private GroupBox grpRoomPreference;
+        private Label lblRoomType;
+        private ComboBox cmbRoomType;
+        private Label lblRoomView;
+        private ComboBox cmbRoomView;
+        private Label lblBedType;
+        private RadioButton rdbSingleBed;
+        private RadioButton rdbDoubleBed;
+        private PictureBox picRoom;
+        private Label lblRoomFeatures;
+        private ListBox lstRoomFeatures;
+        private GroupBox grpReservation;
+        private Label lblCheckIn;
+        private DateTimePicker dtpCheckIn;
+        private Label lblCheckOut;
+        private DateTimePicker dtpCheckOut;
+        private Label lblNightCount;
+        private TextBox txtNightCount;
+        private Label lblGuestCount;
+        private TextBox txtGuestCount;
+        private GroupBox grpServices;
+        private CheckBox chkBreakfast;
+        private CheckBox chkTransfer;
+        private CheckBox chkSpa;
+        private CheckBox chkLateCheckout;
+        private GroupBox grpNotes;
+        private RichTextBox rtbNotes;
+        private GroupBox grpSummary;
+        private Panel pnlSummaryTitle;
+        private Label lblSummaryTitle;
+        private Label lblSummarySubtitle;
+        private Label lblSummaryGuestName;
+        private Label lblResultGuestName;
+        private Label lblSummaryRoomType;
+        private Label lblResultRoomType;
+        private Label lblSummaryCheckIn;
+        private Label lblResultCheckIn;
+        private Label lblSummaryCheckOut;
+        private Label lblResultCheckOut;
+        private Label lblSummaryNightCount;
+        private Label lblResultNightCount;
+        private Label lblSummaryGuestCount;
+        private Label lblResultGuestCount;
+        private Label lblSummaryNightPrice;
+        private Label lblResultNightPrice;
+        private Label lblSummarySubtotal;
+        private Label lblResultSubtotal;
+        private Label lblSummaryDiscount;
+        private Label lblResultDiscount;
+        private Label lblSummaryTax;
+        private Label lblResultTax;
+        private Label lblDiscountRate;
+        private TextBox txtDiscountRate;
+        private Panel pnlTotal;
+        private Label lblTotalTitle;
+        private Label lblTotal;
+        private Panel pnlActions;
+        private Button btnNew;
+        private Button btnSave;
+        private Button btnPreview;
+        private Button btnClear;
+        private Button btnExit;
+    }
+}

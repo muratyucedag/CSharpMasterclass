@@ -1,0 +1,838 @@
+﻿namespace Module01_BasicControls
+{
+    partial class FrmPassengerRegistration
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+                components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.SuspendLayout();
+            this.pnlHeader = new System.Windows.Forms.Panel();
+            this.pnlHeader.Location = new System.Drawing.Point(0, 0);
+            this.pnlHeader.Size = new System.Drawing.Size(1224, 101);
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(16, 47, 88);
+            this.Controls.Add(this.pnlHeader);
+
+            this.lblHeader = new System.Windows.Forms.Label();
+            this.lblHeader.Location = new System.Drawing.Point(20, 12);
+            this.lblHeader.Size = new System.Drawing.Size(722, 44);
+            this.lblHeader.Name = "lblHeader";
+            this.lblHeader.Text = "Havayolu Bilet ve Yolcu İşlemleri";
+            this.lblHeader.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.lblHeader.Font = new System.Drawing.Font("Segoe UI", 21F, System.Drawing.FontStyle.Bold);
+            this.lblHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlHeader.Controls.Add(this.lblHeader);
+
+            this.lblSubtitle = new System.Windows.Forms.Label();
+            this.lblSubtitle.Location = new System.Drawing.Point(22, 58);
+            this.lblSubtitle.Size = new System.Drawing.Size(722, 28);
+            this.lblSubtitle.Name = "lblSubtitle";
+            this.lblSubtitle.Text = "Yolcu Kayıt, Bilet Oluşturma ve Rezervasyon";
+            this.lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(220, 235, 250);
+            this.lblSubtitle.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            this.lblSubtitle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlHeader.Controls.Add(this.lblSubtitle);
+
+            this.picAirport = new System.Windows.Forms.PictureBox();
+            this.picAirport.Location = new System.Drawing.Point(850, 7);
+            this.picAirport.Size = new System.Drawing.Size(357, 86);
+            this.picAirport.Name = "picAirport";
+            this.picAirport.BackColor = System.Drawing.Color.FromArgb(33, 75, 119);
+            this.picAirport.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pnlHeader.Controls.Add(this.picAirport);
+
+            this.pnlSidebar = new System.Windows.Forms.Panel();
+            this.pnlSidebar.Location = new System.Drawing.Point(0, 101);
+            this.pnlSidebar.Size = new System.Drawing.Size(191, 487);
+            this.pnlSidebar.Name = "pnlSidebar";
+            this.pnlSidebar.BackColor = System.Drawing.Color.FromArgb(18, 52, 91);
+            this.Controls.Add(this.pnlSidebar);
+
+            this.btnPassenger = new System.Windows.Forms.Button();
+            this.btnPassenger.Location = new System.Drawing.Point(8, 37);
+            this.btnPassenger.Size = new System.Drawing.Size(174, 44);
+            this.btnPassenger.Name = "btnPassenger";
+            this.btnPassenger.Text = "Yolcu ve Bilet İşlemleri";
+            this.btnPassenger.BackColor = System.Drawing.Color.FromArgb(7, 153, 173);
+            this.btnPassenger.ForeColor = System.Drawing.Color.White;
+            this.btnPassenger.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnPassenger.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnPassenger.FlatAppearance.BorderSize = 0;
+            this.btnPassenger.UseVisualStyleBackColor = false;
+            this.btnPassenger.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlSidebar.Controls.Add(this.btnPassenger);
+
+            this.btnFlightBoard = new System.Windows.Forms.Button();
+            this.btnFlightBoard.Location = new System.Drawing.Point(8, 90);
+            this.btnFlightBoard.Size = new System.Drawing.Size(174, 44);
+            this.btnFlightBoard.Name = "btnFlightBoard";
+            this.btnFlightBoard.Text = "Uçuş Bilgi Ekranı";
+            this.btnFlightBoard.BackColor = System.Drawing.Color.FromArgb(33, 75, 119);
+            this.btnFlightBoard.ForeColor = System.Drawing.Color.White;
+            this.btnFlightBoard.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnFlightBoard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnFlightBoard.FlatAppearance.BorderSize = 0;
+            this.btnFlightBoard.UseVisualStyleBackColor = false;
+            this.btnFlightBoard.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlSidebar.Controls.Add(this.btnFlightBoard);
+
+
+
+            this.btnExit = new System.Windows.Forms.Button();
+            this.btnExit.Location = new System.Drawing.Point(8, 144);
+            this.btnExit.Size = new System.Drawing.Size(174, 44);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Text = "Çıkış";
+            this.btnExit.BackColor = System.Drawing.Color.FromArgb(33, 75, 119);
+            this.btnExit.ForeColor = System.Drawing.Color.White;
+            this.btnExit.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnExit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+            this.btnExit.UseVisualStyleBackColor = false;
+            this.btnExit.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlSidebar.Controls.Add(this.btnExit);
+
+            this.lblSidebarFooter = new System.Windows.Forms.Label();
+            this.lblSidebarFooter.Location = new System.Drawing.Point(15, 435);
+            this.lblSidebarFooter.Size = new System.Drawing.Size(162, 37);
+            this.lblSidebarFooter.Name = "lblSidebarFooter";
+            this.lblSidebarFooter.Text = "AIRPORT SERVICES";
+            this.lblSidebarFooter.ForeColor = System.Drawing.Color.FromArgb(187, 212, 238);
+            this.lblSidebarFooter.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblSidebarFooter.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlSidebar.Controls.Add(this.lblSidebarFooter);
+
+            this.pnlContent = new System.Windows.Forms.Panel();
+            this.pnlContent.Location = new System.Drawing.Point(191, 101);
+            this.pnlContent.Size = new System.Drawing.Size(1033, 487);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.Controls.Add(this.pnlContent);
+
+            this.grpPassenger = new System.Windows.Forms.GroupBox();
+            this.grpPassenger.Location = new System.Drawing.Point(12, 9);
+            this.grpPassenger.Size = new System.Drawing.Size(416, 239);
+            this.grpPassenger.Name = "grpPassenger";
+            this.grpPassenger.Text = "Yolcu Bilgileri";
+            this.grpPassenger.ForeColor = System.Drawing.Color.FromArgb(18, 55, 107);
+            this.grpPassenger.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.grpPassenger.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.pnlContent.Controls.Add(this.grpPassenger);
+
+            this.lblPassengerName = new System.Windows.Forms.Label();
+            this.lblPassengerName.Location = new System.Drawing.Point(10, 29);
+            this.lblPassengerName.Size = new System.Drawing.Size(106, 25);
+            this.lblPassengerName.Name = "lblPassengerName";
+            this.lblPassengerName.Text = "Ad Soyad:";
+            this.lblPassengerName.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblPassengerName.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblPassengerName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpPassenger.Controls.Add(this.lblPassengerName);
+
+            this.txtPassengerName = new System.Windows.Forms.TextBox();
+            this.txtPassengerName.Location = new System.Drawing.Point(119, 29);
+            this.txtPassengerName.Size = new System.Drawing.Size(174, 25);
+            this.txtPassengerName.Name = "txtPassengerName";
+            this.txtPassengerName.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.txtPassengerName.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.grpPassenger.Controls.Add(this.txtPassengerName);
+
+            this.lblIdentityNumber = new System.Windows.Forms.Label();
+            this.lblIdentityNumber.Location = new System.Drawing.Point(10, 62);
+            this.lblIdentityNumber.Size = new System.Drawing.Size(106, 25);
+            this.lblIdentityNumber.Name = "lblIdentityNumber";
+            this.lblIdentityNumber.Text = "T.C. Kimlik No:";
+            this.lblIdentityNumber.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblIdentityNumber.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblIdentityNumber.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpPassenger.Controls.Add(this.lblIdentityNumber);
+
+            this.mskIdentityNumber = new System.Windows.Forms.MaskedTextBox();
+            this.mskIdentityNumber.Location = new System.Drawing.Point(119, 62);
+            this.mskIdentityNumber.Size = new System.Drawing.Size(174, 25);
+            this.mskIdentityNumber.Name = "mskIdentityNumber";
+            this.mskIdentityNumber.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.mskIdentityNumber.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.mskIdentityNumber.Mask = "00000000000";
+            this.grpPassenger.Controls.Add(this.mskIdentityNumber);
+
+            this.lblPhoneNumber = new System.Windows.Forms.Label();
+            this.lblPhoneNumber.Location = new System.Drawing.Point(10, 94);
+            this.lblPhoneNumber.Size = new System.Drawing.Size(106, 25);
+            this.lblPhoneNumber.Name = "lblPhoneNumber";
+            this.lblPhoneNumber.Text = "Telefon:";
+            this.lblPhoneNumber.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblPhoneNumber.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblPhoneNumber.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpPassenger.Controls.Add(this.lblPhoneNumber);
+
+            this.mskPhoneNumber = new System.Windows.Forms.MaskedTextBox();
+            this.mskPhoneNumber.Location = new System.Drawing.Point(119, 94);
+            this.mskPhoneNumber.Size = new System.Drawing.Size(174, 25);
+            this.mskPhoneNumber.Name = "mskPhoneNumber";
+            this.mskPhoneNumber.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.mskPhoneNumber.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.mskPhoneNumber.Mask = "(000) 000 00 00";
+            this.grpPassenger.Controls.Add(this.mskPhoneNumber);
+
+            this.lblEmail = new System.Windows.Forms.Label();
+            this.lblEmail.Location = new System.Drawing.Point(10, 126);
+            this.lblEmail.Size = new System.Drawing.Size(106, 25);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.Text = "E-Posta:";
+            this.lblEmail.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblEmail.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblEmail.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpPassenger.Controls.Add(this.lblEmail);
+
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.txtEmail.Location = new System.Drawing.Point(119, 126);
+            this.txtEmail.Size = new System.Drawing.Size(174, 25);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.txtEmail.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.grpPassenger.Controls.Add(this.txtEmail);
+
+            this.lblBirthDate = new System.Windows.Forms.Label();
+            this.lblBirthDate.Location = new System.Drawing.Point(10, 158);
+            this.lblBirthDate.Size = new System.Drawing.Size(106, 25);
+            this.lblBirthDate.Name = "lblBirthDate";
+            this.lblBirthDate.Text = "Doğum Tarihi:";
+            this.lblBirthDate.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblBirthDate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblBirthDate.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpPassenger.Controls.Add(this.lblBirthDate);
+
+            this.dtpBirthDate = new System.Windows.Forms.DateTimePicker();
+            this.dtpBirthDate.Location = new System.Drawing.Point(119, 158);
+            this.dtpBirthDate.Size = new System.Drawing.Size(174, 26);
+            this.dtpBirthDate.Name = "dtpBirthDate";
+            this.dtpBirthDate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.dtpBirthDate.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.dtpBirthDate.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpBirthDate.CustomFormat = "dd.MM.yyyy";
+            this.dtpBirthDate.ShowUpDown = false;
+            this.grpPassenger.Controls.Add(this.dtpBirthDate);
+
+            this.dtpBirthDate.ShowCheckBox = true;
+            this.dtpBirthDate.Checked = false;
+            this.lblGender = new System.Windows.Forms.Label();
+            this.lblGender.Location = new System.Drawing.Point(10, 192);
+            this.lblGender.Size = new System.Drawing.Size(106, 25);
+            this.lblGender.Name = "lblGender";
+            this.lblGender.Text = "Cinsiyet:";
+            this.lblGender.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblGender.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblGender.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpPassenger.Controls.Add(this.lblGender);
+
+            this.rdbMale = new System.Windows.Forms.RadioButton();
+            this.rdbMale.Location = new System.Drawing.Point(119, 192);
+            this.rdbMale.Size = new System.Drawing.Size(76, 25);
+            this.rdbMale.Name = "rdbMale";
+            this.rdbMale.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.rdbMale.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.rdbMale.Text = "Erkek";
+            this.grpPassenger.Controls.Add(this.rdbMale);
+
+            this.rdbFemale = new System.Windows.Forms.RadioButton();
+            this.rdbFemale.Location = new System.Drawing.Point(200, 192);
+            this.rdbFemale.Size = new System.Drawing.Size(85, 25);
+            this.rdbFemale.Name = "rdbFemale";
+            this.rdbFemale.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.rdbFemale.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.rdbFemale.Text = "Kadın";
+            this.grpPassenger.Controls.Add(this.rdbFemale);
+
+            this.picPassenger = new System.Windows.Forms.PictureBox();
+            this.picPassenger.Location = new System.Drawing.Point(304, 28);
+            this.picPassenger.Size = new System.Drawing.Size(102, 104);
+            this.picPassenger.Name = "picPassenger";
+            this.picPassenger.BackColor = System.Drawing.Color.FromArgb(229, 237, 245);
+            this.picPassenger.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.picPassenger.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.grpPassenger.Controls.Add(this.picPassenger);
+
+            this.btnSelectPhoto = new System.Windows.Forms.Button();
+            this.btnSelectPhoto.Location = new System.Drawing.Point(304, 139);
+            this.btnSelectPhoto.Size = new System.Drawing.Size(102, 32);
+            this.btnSelectPhoto.Name = "btnSelectPhoto";
+            this.btnSelectPhoto.Text = "Resim Seç";
+            this.btnSelectPhoto.BackColor = System.Drawing.Color.FromArgb(18, 101, 181);
+            this.btnSelectPhoto.ForeColor = System.Drawing.Color.White;
+            this.btnSelectPhoto.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnSelectPhoto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSelectPhoto.FlatAppearance.BorderSize = 0;
+            this.btnSelectPhoto.UseVisualStyleBackColor = false;
+            this.btnSelectPhoto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.grpPassenger.Controls.Add(this.btnSelectPhoto);
+
+            this.btnRemovePhoto = new System.Windows.Forms.Button();
+            this.btnRemovePhoto.Location = new System.Drawing.Point(304, 177);
+            this.btnRemovePhoto.Size = new System.Drawing.Size(102, 32);
+            this.btnRemovePhoto.Name = "btnRemovePhoto";
+            this.btnRemovePhoto.Text = "Kaldır";
+            this.btnRemovePhoto.BackColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.btnRemovePhoto.ForeColor = System.Drawing.Color.White;
+            this.btnRemovePhoto.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnRemovePhoto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRemovePhoto.FlatAppearance.BorderSize = 0;
+            this.btnRemovePhoto.UseVisualStyleBackColor = false;
+            this.btnRemovePhoto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.grpPassenger.Controls.Add(this.btnRemovePhoto);
+
+            this.grpFlight = new System.Windows.Forms.GroupBox();
+            this.grpFlight.Location = new System.Drawing.Point(439, 9);
+            this.grpFlight.Size = new System.Drawing.Size(310, 239);
+            this.grpFlight.Name = "grpFlight";
+            this.grpFlight.Text = "Uçuş Bilgileri";
+            this.grpFlight.ForeColor = System.Drawing.Color.FromArgb(18, 55, 107);
+            this.grpFlight.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.grpFlight.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.pnlContent.Controls.Add(this.grpFlight);
+
+            this.lblFlightCode = new System.Windows.Forms.Label();
+            this.lblFlightCode.Location = new System.Drawing.Point(10, 28);
+            this.lblFlightCode.Size = new System.Drawing.Size(98, 25);
+            this.lblFlightCode.Name = "lblFlightCode";
+            this.lblFlightCode.Text = "Uçuş Kodu:";
+            this.lblFlightCode.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblFlightCode.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblFlightCode.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpFlight.Controls.Add(this.lblFlightCode);
+
+            this.lblDeparture = new System.Windows.Forms.Label();
+            this.lblDeparture.Location = new System.Drawing.Point(10, 60);
+            this.lblDeparture.Size = new System.Drawing.Size(98, 25);
+            this.lblDeparture.Name = "lblDeparture";
+            this.lblDeparture.Text = "Kalkış:";
+            this.lblDeparture.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblDeparture.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblDeparture.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpFlight.Controls.Add(this.lblDeparture);
+
+            this.lblDestination = new System.Windows.Forms.Label();
+            this.lblDestination.Location = new System.Drawing.Point(10, 92);
+            this.lblDestination.Size = new System.Drawing.Size(98, 25);
+            this.lblDestination.Name = "lblDestination";
+            this.lblDestination.Text = "Varış:";
+            this.lblDestination.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblDestination.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblDestination.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpFlight.Controls.Add(this.lblDestination);
+
+            this.lblFlightDate = new System.Windows.Forms.Label();
+            this.lblFlightDate.Location = new System.Drawing.Point(10, 124);
+            this.lblFlightDate.Size = new System.Drawing.Size(98, 25);
+            this.lblFlightDate.Name = "lblFlightDate";
+            this.lblFlightDate.Text = "Uçuş Tarihi:";
+            this.lblFlightDate.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblFlightDate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblFlightDate.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpFlight.Controls.Add(this.lblFlightDate);
+
+            this.lblFlightTime = new System.Windows.Forms.Label();
+            this.lblFlightTime.Location = new System.Drawing.Point(10, 156);
+            this.lblFlightTime.Size = new System.Drawing.Size(98, 25);
+            this.lblFlightTime.Name = "lblFlightTime";
+            this.lblFlightTime.Text = "Uçuş Saati:";
+            this.lblFlightTime.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblFlightTime.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblFlightTime.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpFlight.Controls.Add(this.lblFlightTime);
+
+            this.lblFlightClass = new System.Windows.Forms.Label();
+            this.lblFlightClass.Location = new System.Drawing.Point(10, 189);
+            this.lblFlightClass.Size = new System.Drawing.Size(98, 25);
+            this.lblFlightClass.Name = "lblFlightClass";
+            this.lblFlightClass.Text = "Sınıf:";
+            this.lblFlightClass.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblFlightClass.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblFlightClass.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpFlight.Controls.Add(this.lblFlightClass);
+
+            this.txtFlightCode = new System.Windows.Forms.TextBox();
+            this.txtFlightCode.Location = new System.Drawing.Point(110, 28);
+            this.txtFlightCode.Size = new System.Drawing.Size(187, 25);
+            this.txtFlightCode.Name = "txtFlightCode";
+            this.txtFlightCode.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.txtFlightCode.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.grpFlight.Controls.Add(this.txtFlightCode);
+
+            this.cmbDeparture = new System.Windows.Forms.ComboBox();
+            this.cmbDeparture.Location = new System.Drawing.Point(110, 60);
+            this.cmbDeparture.Size = new System.Drawing.Size(187, 26);
+            this.cmbDeparture.Name = "cmbDeparture";
+            this.cmbDeparture.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.cmbDeparture.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.cmbDeparture.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.grpFlight.Controls.Add(this.cmbDeparture);
+
+            this.cmbDeparture.Items.AddRange(new object[] {"Seçiniz...", "İstanbul (IST)", "Ankara (ESB)", "İzmir (ADB)", "Antalya (AYT)"});
+            this.cmbDeparture.SelectedIndex = 0;
+            this.cmbDestination = new System.Windows.Forms.ComboBox();
+            this.cmbDestination.Location = new System.Drawing.Point(110, 92);
+            this.cmbDestination.Size = new System.Drawing.Size(187, 26);
+            this.cmbDestination.Name = "cmbDestination";
+            this.cmbDestination.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.cmbDestination.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.cmbDestination.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.grpFlight.Controls.Add(this.cmbDestination);
+
+            this.cmbDestination.Items.AddRange(new object[] {"Seçiniz...", "İstanbul (IST)", "Ankara (ESB)", "İzmir (ADB)", "Antalya (AYT)"});
+            this.cmbDestination.SelectedIndex = 0;
+            this.dtpFlightDate = new System.Windows.Forms.DateTimePicker();
+            this.dtpFlightDate.Location = new System.Drawing.Point(110, 124);
+            this.dtpFlightDate.Size = new System.Drawing.Size(187, 26);
+            this.dtpFlightDate.Name = "dtpFlightDate";
+            this.dtpFlightDate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.dtpFlightDate.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.dtpFlightDate.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpFlightDate.CustomFormat = "dd.MM.yyyy";
+            this.dtpFlightDate.ShowUpDown = false;
+            this.grpFlight.Controls.Add(this.dtpFlightDate);
+
+            this.dtpFlightTime = new System.Windows.Forms.DateTimePicker();
+            this.dtpFlightTime.Location = new System.Drawing.Point(110, 156);
+            this.dtpFlightTime.Size = new System.Drawing.Size(187, 26);
+            this.dtpFlightTime.Name = "dtpFlightTime";
+            this.dtpFlightTime.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.dtpFlightTime.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.dtpFlightTime.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpFlightTime.CustomFormat = "HH:mm";
+            this.dtpFlightTime.ShowUpDown = true;
+            this.grpFlight.Controls.Add(this.dtpFlightTime);
+
+            this.cmbFlightClass = new System.Windows.Forms.ComboBox();
+            this.cmbFlightClass.Location = new System.Drawing.Point(110, 189);
+            this.cmbFlightClass.Size = new System.Drawing.Size(187, 26);
+            this.cmbFlightClass.Name = "cmbFlightClass";
+            this.cmbFlightClass.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.cmbFlightClass.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.cmbFlightClass.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.grpFlight.Controls.Add(this.cmbFlightClass);
+
+            this.cmbFlightClass.Items.AddRange(new object[] {"Ekonomi", "Business", "First Class"});
+            this.cmbFlightClass.SelectedIndex = 0;
+            this.grpServices = new System.Windows.Forms.GroupBox();
+            this.grpServices.Location = new System.Drawing.Point(759, 9);
+            this.grpServices.Size = new System.Drawing.Size(262, 152);
+            this.grpServices.Name = "grpServices";
+            this.grpServices.Text = "Ek Hizmetler";
+            this.grpServices.ForeColor = System.Drawing.Color.FromArgb(18, 55, 107);
+            this.grpServices.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.grpServices.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.pnlContent.Controls.Add(this.grpServices);
+
+            this.chkExtraBaggage = new System.Windows.Forms.CheckBox();
+            this.chkExtraBaggage.Location = new System.Drawing.Point(13, 28);
+            this.chkExtraBaggage.Size = new System.Drawing.Size(230, 25);
+            this.chkExtraBaggage.Name = "chkExtraBaggage";
+            this.chkExtraBaggage.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.chkExtraBaggage.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.chkExtraBaggage.Text = "Ek Bagaj (20 kg)";
+            this.grpServices.Controls.Add(this.chkExtraBaggage);
+
+            this.chkSpecialMeal = new System.Windows.Forms.CheckBox();
+            this.chkSpecialMeal.Location = new System.Drawing.Point(13, 55);
+            this.chkSpecialMeal.Size = new System.Drawing.Size(230, 25);
+            this.chkSpecialMeal.Name = "chkSpecialMeal";
+            this.chkSpecialMeal.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.chkSpecialMeal.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.chkSpecialMeal.Text = "Özel Yemek";
+            this.grpServices.Controls.Add(this.chkSpecialMeal);
+
+            this.chkSeatSelection = new System.Windows.Forms.CheckBox();
+            this.chkSeatSelection.Location = new System.Drawing.Point(13, 83);
+            this.chkSeatSelection.Size = new System.Drawing.Size(230, 25);
+            this.chkSeatSelection.Name = "chkSeatSelection";
+            this.chkSeatSelection.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.chkSeatSelection.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.chkSeatSelection.Text = "Koltuk Seçimi";
+            this.grpServices.Controls.Add(this.chkSeatSelection);
+
+            this.chkFastTrack = new System.Windows.Forms.CheckBox();
+            this.chkFastTrack.Location = new System.Drawing.Point(13, 110);
+            this.chkFastTrack.Size = new System.Drawing.Size(230, 25);
+            this.chkFastTrack.Name = "chkFastTrack";
+            this.chkFastTrack.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.chkFastTrack.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.chkFastTrack.Text = "Hızlı Geçiş (Fast Track)";
+            this.grpServices.Controls.Add(this.chkFastTrack);
+
+            this.grpSeat = new System.Windows.Forms.GroupBox();
+            this.grpSeat.Location = new System.Drawing.Point(759, 167);
+            this.grpSeat.Size = new System.Drawing.Size(262, 82);
+            this.grpSeat.Name = "grpSeat";
+            this.grpSeat.Text = "Koltuk Seçimi";
+            this.grpSeat.ForeColor = System.Drawing.Color.FromArgb(18, 55, 107);
+            this.grpSeat.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.grpSeat.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.pnlContent.Controls.Add(this.grpSeat);
+
+            this.lblSeat = new System.Windows.Forms.Label();
+            this.lblSeat.Location = new System.Drawing.Point(10, 32);
+            this.lblSeat.Size = new System.Drawing.Size(85, 25);
+            this.lblSeat.Name = "lblSeat";
+            this.lblSeat.Text = "Koltuk No:";
+            this.lblSeat.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblSeat.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblSeat.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpSeat.Controls.Add(this.lblSeat);
+
+            this.cmbSeat = new System.Windows.Forms.ComboBox();
+            this.cmbSeat.Location = new System.Drawing.Point(98, 32);
+            this.cmbSeat.Size = new System.Drawing.Size(151, 26);
+            this.cmbSeat.Name = "cmbSeat";
+            this.cmbSeat.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.cmbSeat.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.cmbSeat.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.grpSeat.Controls.Add(this.cmbSeat);
+
+            this.cmbSeat.Items.AddRange(new object[] {"Seçiniz...", "12A", "12B", "12C", "4C", "21B"});
+            this.cmbSeat.SelectedIndex = 0;
+            this.grpNotes = new System.Windows.Forms.GroupBox();
+            this.grpNotes.Location = new System.Drawing.Point(12, 258);
+            this.grpNotes.Size = new System.Drawing.Size(416, 161);
+            this.grpNotes.Name = "grpNotes";
+            this.grpNotes.Text = "Açıklama ve Notlar";
+            this.grpNotes.ForeColor = System.Drawing.Color.FromArgb(18, 55, 107);
+            this.grpNotes.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.grpNotes.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.pnlContent.Controls.Add(this.grpNotes);
+
+            this.rtbNotes = new System.Windows.Forms.RichTextBox();
+            this.rtbNotes.Location = new System.Drawing.Point(10, 28);
+            this.rtbNotes.Size = new System.Drawing.Size(396, 121);
+            this.rtbNotes.Name = "rtbNotes";
+            this.rtbNotes.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.rtbNotes.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.rtbNotes.Text = "";
+            this.rtbNotes.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.grpNotes.Controls.Add(this.rtbNotes);
+
+            this.grpTicket = new System.Windows.Forms.GroupBox();
+            this.grpTicket.Location = new System.Drawing.Point(439, 258);
+            this.grpTicket.Size = new System.Drawing.Size(582, 161);
+            this.grpTicket.Name = "grpTicket";
+            this.grpTicket.Text = "Bilet Bilgileri";
+            this.grpTicket.ForeColor = System.Drawing.Color.FromArgb(18, 55, 107);
+            this.grpTicket.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.grpTicket.BackColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.pnlContent.Controls.Add(this.grpTicket);
+
+            this.lblTicketNumber = new System.Windows.Forms.Label();
+            this.lblTicketNumber.Location = new System.Drawing.Point(10, 28);
+            this.lblTicketNumber.Size = new System.Drawing.Size(102, 25);
+            this.lblTicketNumber.Name = "lblTicketNumber";
+            this.lblTicketNumber.Text = "Bilet No:";
+            this.lblTicketNumber.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblTicketNumber.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblTicketNumber.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpTicket.Controls.Add(this.lblTicketNumber);
+
+            this.lblTicketPrice = new System.Windows.Forms.Label();
+            this.lblTicketPrice.Location = new System.Drawing.Point(10, 60);
+            this.lblTicketPrice.Size = new System.Drawing.Size(102, 25);
+            this.lblTicketPrice.Name = "lblTicketPrice";
+            this.lblTicketPrice.Text = "Bilet Fiyatı:";
+            this.lblTicketPrice.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblTicketPrice.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblTicketPrice.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpTicket.Controls.Add(this.lblTicketPrice);
+
+            this.lblDiscountRate = new System.Windows.Forms.Label();
+            this.lblDiscountRate.Location = new System.Drawing.Point(10, 92);
+            this.lblDiscountRate.Size = new System.Drawing.Size(102, 25);
+            this.lblDiscountRate.Name = "lblDiscountRate";
+            this.lblDiscountRate.Text = "İndirim Oranı:";
+            this.lblDiscountRate.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblDiscountRate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblDiscountRate.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpTicket.Controls.Add(this.lblDiscountRate);
+
+            this.mskTicketNumber = new System.Windows.Forms.MaskedTextBox();
+            this.mskTicketNumber.Location = new System.Drawing.Point(117, 28);
+            this.mskTicketNumber.Size = new System.Drawing.Size(153, 25);
+            this.mskTicketNumber.Name = "mskTicketNumber";
+            this.mskTicketNumber.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.mskTicketNumber.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.mskTicketNumber.Mask = "0000 0000 0000";
+            this.grpTicket.Controls.Add(this.mskTicketNumber);
+
+            this.txtTicketPrice = new System.Windows.Forms.TextBox();
+            this.txtTicketPrice.Location = new System.Drawing.Point(117, 60);
+            this.txtTicketPrice.Size = new System.Drawing.Size(153, 25);
+            this.txtTicketPrice.Name = "txtTicketPrice";
+            this.txtTicketPrice.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.txtTicketPrice.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.grpTicket.Controls.Add(this.txtTicketPrice);
+
+            this.txtDiscountRate = new System.Windows.Forms.TextBox();
+            this.txtDiscountRate.Location = new System.Drawing.Point(117, 92);
+            this.txtDiscountRate.Size = new System.Drawing.Size(68, 25);
+            this.txtDiscountRate.Name = "txtDiscountRate";
+            this.txtDiscountRate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.txtDiscountRate.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.txtDiscountRate.Text = "0";
+            this.grpTicket.Controls.Add(this.txtDiscountRate);
+
+            this.lblPercent = new System.Windows.Forms.Label();
+            this.lblPercent.Location = new System.Drawing.Point(190, 92);
+            this.lblPercent.Size = new System.Drawing.Size(26, 25);
+            this.lblPercent.Name = "lblPercent";
+            this.lblPercent.Text = "%";
+            this.lblPercent.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblPercent.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblPercent.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.grpTicket.Controls.Add(this.lblPercent);
+
+            this.chkTaxIncluded = new System.Windows.Forms.CheckBox();
+            this.chkTaxIncluded.Location = new System.Drawing.Point(10, 124);
+            this.chkTaxIncluded.Size = new System.Drawing.Size(187, 25);
+            this.chkTaxIncluded.Name = "chkTaxIncluded";
+            this.chkTaxIncluded.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.chkTaxIncluded.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.chkTaxIncluded.Text = "KDV Dahil";
+            this.grpTicket.Controls.Add(this.chkTaxIncluded);
+
+            this.pnlTotals = new System.Windows.Forms.Panel();
+            this.pnlTotals.Location = new System.Drawing.Point(285, 24);
+            this.pnlTotals.Size = new System.Drawing.Size(285, 125);
+            this.pnlTotals.Name = "pnlTotals";
+            this.pnlTotals.BackColor = System.Drawing.Color.FromArgb(234, 240, 247);
+            this.grpTicket.Controls.Add(this.pnlTotals);
+
+            this.lblSubtotal = new System.Windows.Forms.Label();
+            this.lblSubtotal.Location = new System.Drawing.Point(8, 3);
+            this.lblSubtotal.Size = new System.Drawing.Size(136, 28);
+            this.lblSubtotal.Name = "lblSubtotal";
+            this.lblSubtotal.Text = "Ara Toplam:";
+            this.lblSubtotal.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblSubtotal.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblSubtotal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlTotals.Controls.Add(this.lblSubtotal);
+
+            this.lblSubtotalValue = new System.Windows.Forms.Label();
+            this.lblSubtotalValue.Location = new System.Drawing.Point(153, 3);
+            this.lblSubtotalValue.Size = new System.Drawing.Size(123, 28);
+            this.lblSubtotalValue.Name = "lblSubtotalValue";
+            this.lblSubtotalValue.Text = "0,00 TL";
+            this.lblSubtotalValue.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblSubtotalValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblSubtotalValue.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlTotals.Controls.Add(this.lblSubtotalValue);
+
+            this.lblSubtotalValue.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblDiscount = new System.Windows.Forms.Label();
+            this.lblDiscount.Location = new System.Drawing.Point(8, 33);
+            this.lblDiscount.Size = new System.Drawing.Size(136, 28);
+            this.lblDiscount.Name = "lblDiscount";
+            this.lblDiscount.Text = "İndirim:";
+            this.lblDiscount.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblDiscount.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblDiscount.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlTotals.Controls.Add(this.lblDiscount);
+
+            this.lblDiscountValue = new System.Windows.Forms.Label();
+            this.lblDiscountValue.Location = new System.Drawing.Point(153, 33);
+            this.lblDiscountValue.Size = new System.Drawing.Size(123, 28);
+            this.lblDiscountValue.Name = "lblDiscountValue";
+            this.lblDiscountValue.Text = "0,00 TL";
+            this.lblDiscountValue.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblDiscountValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblDiscountValue.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlTotals.Controls.Add(this.lblDiscountValue);
+
+            this.lblDiscountValue.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblTax = new System.Windows.Forms.Label();
+            this.lblTax.Location = new System.Drawing.Point(8, 63);
+            this.lblTax.Size = new System.Drawing.Size(136, 28);
+            this.lblTax.Name = "lblTax";
+            this.lblTax.Text = "KDV (%20):";
+            this.lblTax.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblTax.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular);
+            this.lblTax.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlTotals.Controls.Add(this.lblTax);
+
+            this.lblTaxValue = new System.Windows.Forms.Label();
+            this.lblTaxValue.Location = new System.Drawing.Point(153, 63);
+            this.lblTaxValue.Size = new System.Drawing.Size(123, 28);
+            this.lblTaxValue.Name = "lblTaxValue";
+            this.lblTaxValue.Text = "0,00 TL";
+            this.lblTaxValue.ForeColor = System.Drawing.Color.FromArgb(36, 54, 75);
+            this.lblTaxValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblTaxValue.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlTotals.Controls.Add(this.lblTaxValue);
+
+            this.lblTaxValue.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.pnlGrandTotal = new System.Windows.Forms.Panel();
+            this.pnlGrandTotal.Location = new System.Drawing.Point(0, 94);
+            this.pnlGrandTotal.Size = new System.Drawing.Size(285, 31);
+            this.pnlGrandTotal.Name = "pnlGrandTotal";
+            this.pnlGrandTotal.BackColor = System.Drawing.Color.FromArgb(7, 86, 164);
+            this.pnlTotals.Controls.Add(this.pnlGrandTotal);
+
+            this.lblGrandTotal = new System.Windows.Forms.Label();
+            this.lblGrandTotal.Location = new System.Drawing.Point(8, 0);
+            this.lblGrandTotal.Size = new System.Drawing.Size(128, 31);
+            this.lblGrandTotal.Name = "lblGrandTotal";
+            this.lblGrandTotal.Text = "Genel Toplam:";
+            this.lblGrandTotal.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.lblGrandTotal.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblGrandTotal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlGrandTotal.Controls.Add(this.lblGrandTotal);
+
+            this.lblGrandTotalValue = new System.Windows.Forms.Label();
+            this.lblGrandTotalValue.Location = new System.Drawing.Point(153, 0);
+            this.lblGrandTotalValue.Size = new System.Drawing.Size(123, 31);
+            this.lblGrandTotalValue.Name = "lblGrandTotalValue";
+            this.lblGrandTotalValue.Text = "0,00 TL";
+            this.lblGrandTotalValue.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255);
+            this.lblGrandTotalValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.lblGrandTotalValue.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.pnlGrandTotal.Controls.Add(this.lblGrandTotalValue);
+
+            this.lblGrandTotalValue.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnNew = new System.Windows.Forms.Button();
+            this.btnNew.Location = new System.Drawing.Point(25, 432);
+            this.btnNew.Size = new System.Drawing.Size(290, 40);
+            this.btnNew.Name = "btnNew";
+            this.btnNew.Text = "Yeni Kayıt";
+            this.btnNew.BackColor = System.Drawing.Color.FromArgb(22, 132, 66);
+            this.btnNew.ForeColor = System.Drawing.Color.White;
+            this.btnNew.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnNew.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNew.FlatAppearance.BorderSize = 0;
+            this.btnNew.UseVisualStyleBackColor = false;
+            this.btnNew.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlContent.Controls.Add(this.btnNew);
+
+            this.btnSave = new System.Windows.Forms.Button();
+            this.btnSave.Location = new System.Drawing.Point(365, 432);
+            this.btnSave.Size = new System.Drawing.Size(290, 40);
+            this.btnSave.Name = "btnSave";
+            this.btnSave.Text = "Kaydet";
+            this.btnSave.BackColor = System.Drawing.Color.FromArgb(8, 115, 204);
+            this.btnSave.ForeColor = System.Drawing.Color.White;
+            this.btnSave.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSave.FlatAppearance.BorderSize = 0;
+            this.btnSave.UseVisualStyleBackColor = false;
+            this.btnSave.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlContent.Controls.Add(this.btnSave);
+
+
+
+            this.btnClear = new System.Windows.Forms.Button();
+            this.btnClear.Location = new System.Drawing.Point(705, 432);
+            this.btnClear.Size = new System.Drawing.Size(290, 40);
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Text = "Temizle";
+            this.btnClear.BackColor = System.Drawing.Color.FromArgb(100, 116, 139);
+            this.btnClear.ForeColor = System.Drawing.Color.White;
+            this.btnClear.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pnlContent.Controls.Add(this.btnClear);
+
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.AutoScroll = true;
+            this.BackColor = System.Drawing.Color.FromArgb(241, 245, 249);
+            this.ClientSize = new System.Drawing.Size(1224, 588);
+            this.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.Name = "FrmPassengerRegistration";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Yolcu ve Bilet Kayıt Sistemi";
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel pnlHeader;
+        private System.Windows.Forms.Label lblHeader;
+        private System.Windows.Forms.Label lblSubtitle;
+        private System.Windows.Forms.PictureBox picAirport;
+        private System.Windows.Forms.Panel pnlSidebar;
+        private System.Windows.Forms.Button btnPassenger;
+        private System.Windows.Forms.Button btnFlightBoard;
+        private System.Windows.Forms.Button btnExit;
+        private System.Windows.Forms.Label lblSidebarFooter;
+        private System.Windows.Forms.Panel pnlContent;
+        private System.Windows.Forms.GroupBox grpPassenger;
+        private System.Windows.Forms.Label lblPassengerName;
+        private System.Windows.Forms.TextBox txtPassengerName;
+        private System.Windows.Forms.Label lblIdentityNumber;
+        private System.Windows.Forms.MaskedTextBox mskIdentityNumber;
+        private System.Windows.Forms.Label lblPhoneNumber;
+        private System.Windows.Forms.MaskedTextBox mskPhoneNumber;
+        private System.Windows.Forms.Label lblEmail;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.Label lblBirthDate;
+        private System.Windows.Forms.DateTimePicker dtpBirthDate;
+        private System.Windows.Forms.Label lblGender;
+        private System.Windows.Forms.RadioButton rdbMale;
+        private System.Windows.Forms.RadioButton rdbFemale;
+        private System.Windows.Forms.PictureBox picPassenger;
+        private System.Windows.Forms.Button btnSelectPhoto;
+        private System.Windows.Forms.Button btnRemovePhoto;
+        private System.Windows.Forms.GroupBox grpFlight;
+        private System.Windows.Forms.Label lblFlightCode;
+        private System.Windows.Forms.Label lblDeparture;
+        private System.Windows.Forms.Label lblDestination;
+        private System.Windows.Forms.Label lblFlightDate;
+        private System.Windows.Forms.Label lblFlightTime;
+        private System.Windows.Forms.Label lblFlightClass;
+        private System.Windows.Forms.TextBox txtFlightCode;
+        private System.Windows.Forms.ComboBox cmbDeparture;
+        private System.Windows.Forms.ComboBox cmbDestination;
+        private System.Windows.Forms.DateTimePicker dtpFlightDate;
+        private System.Windows.Forms.DateTimePicker dtpFlightTime;
+        private System.Windows.Forms.ComboBox cmbFlightClass;
+        private System.Windows.Forms.GroupBox grpServices;
+        private System.Windows.Forms.CheckBox chkExtraBaggage;
+        private System.Windows.Forms.CheckBox chkSpecialMeal;
+        private System.Windows.Forms.CheckBox chkSeatSelection;
+        private System.Windows.Forms.CheckBox chkFastTrack;
+        private System.Windows.Forms.GroupBox grpSeat;
+        private System.Windows.Forms.Label lblSeat;
+        private System.Windows.Forms.ComboBox cmbSeat;
+        private System.Windows.Forms.GroupBox grpNotes;
+        private System.Windows.Forms.RichTextBox rtbNotes;
+        private System.Windows.Forms.GroupBox grpTicket;
+        private System.Windows.Forms.Label lblTicketNumber;
+        private System.Windows.Forms.Label lblTicketPrice;
+        private System.Windows.Forms.Label lblDiscountRate;
+        private System.Windows.Forms.MaskedTextBox mskTicketNumber;
+        private System.Windows.Forms.TextBox txtTicketPrice;
+        private System.Windows.Forms.TextBox txtDiscountRate;
+        private System.Windows.Forms.Label lblPercent;
+        private System.Windows.Forms.CheckBox chkTaxIncluded;
+        private System.Windows.Forms.Panel pnlTotals;
+        private System.Windows.Forms.Label lblSubtotal;
+        private System.Windows.Forms.Label lblSubtotalValue;
+        private System.Windows.Forms.Label lblDiscount;
+        private System.Windows.Forms.Label lblDiscountValue;
+        private System.Windows.Forms.Label lblTax;
+        private System.Windows.Forms.Label lblTaxValue;
+        private System.Windows.Forms.Panel pnlGrandTotal;
+        private System.Windows.Forms.Label lblGrandTotal;
+        private System.Windows.Forms.Label lblGrandTotalValue;
+        private System.Windows.Forms.Button btnNew;
+        private System.Windows.Forms.Button btnSave;
+        private System.Windows.Forms.Button btnClear;
+    }
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Module01_BasicControls/Module01_BasicControls.csproj" Id="dcf5575f-f61c-4dde-8476-6904d44d915e" />
+  <Project Path="Module02_BasicOutputOperations/Module02_BasicOutputOperations.csproj" Id="378d531a-ae4c-4021-8042-d3fcb19ab349" />
+  <Project Path="Module03_Variables/Module03_Variables.csproj" Id="c9c0cb1d-e9a2-41ac-90fb-f9850fb720d9" />
+  <Project Path="Module04_ConditionalStatements/Module04_ConditionalStatements.csproj" Id="efcda21e-b899-4152-aee5-03627c026477" />
+  <Project Path="Module05_Loops/Module05_Loops.csproj" Id="81132e56-82c9-4087-bef9-8862ff45a219" />
+</Solution>

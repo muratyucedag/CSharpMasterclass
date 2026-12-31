@@ -1,0 +1,297 @@
+﻿using System.Drawing;
+using System.Windows.Forms;
+
+namespace Module04_ConditionalStatements
+{
+    partial class FrmFastFoodLogin
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.pnlBrand = new Panel();
+            this.pnlAccent = new Panel();
+            this.lblBrand = new Label();
+            this.lblBrandSubtitle = new Label();
+            this.lblStaffOnly = new Label();
+            this.pnlLogin = new Panel();
+            this.lblHeading = new Label();
+            this.lblUsername = new Label();
+            this.txtUsername = new TextBox();
+            this.lblPassword = new Label();
+            this.txtPassword = new TextBox();
+            this.chkShowPassword = new CheckBox();
+            this.lblRole = new Label();
+            this.cmbRole = new ComboBox();
+            this.lblLoginStatus = new Label();
+            this.btnLogin = new Button();
+            this.btnExit = new Button();
+            this.pnlBrand.SuspendLayout();
+            this.pnlAccent.SuspendLayout();
+            this.pnlLogin.SuspendLayout();
+            this.SuspendLayout();
+
+            // pnlBrand
+            this.pnlBrand.Name = "pnlBrand";
+            this.pnlBrand.Location = new Point(0, 0);
+            this.pnlBrand.Size = new Size(310, 440);
+            this.pnlBrand.TabIndex = 0;
+            this.pnlBrand.BackColor = Color.FromArgb(35, 39, 35);
+            this.pnlBrand.TabStop = false;
+
+            // pnlAccent
+            this.pnlAccent.Name = "pnlAccent";
+            this.pnlAccent.Location = new Point(0, 0);
+            this.pnlAccent.Size = new Size(310, 9);
+            this.pnlAccent.TabIndex = 0;
+            this.pnlAccent.BackColor = Color.FromArgb(224, 88, 39);
+            this.pnlAccent.TabStop = false;
+
+            // lblBrand
+            this.lblBrand.Name = "lblBrand";
+            this.lblBrand.Location = new Point(28, 104);
+            this.lblBrand.Size = new Size(254, 126);
+            this.lblBrand.TabIndex = 1;
+            this.lblBrand.Text = "BUN &\nBITE";
+            this.lblBrand.Font = new Font("Segoe UI", 37F, FontStyle.Bold);
+            this.lblBrand.ForeColor = Color.White;
+            this.lblBrand.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBrand.AutoSize = false;
+            this.lblBrand.TabStop = false;
+
+            // lblBrandSubtitle
+            this.lblBrandSubtitle.Name = "lblBrandSubtitle";
+            this.lblBrandSubtitle.Location = new Point(30, 244);
+            this.lblBrandSubtitle.Size = new Size(250, 54);
+            this.lblBrandSubtitle.TabIndex = 2;
+            this.lblBrandSubtitle.Text = "Sipariş ve Kampanya\nYönetim Sistemi";
+            this.lblBrandSubtitle.Font = new Font("Segoe UI", 13F, FontStyle.Regular);
+            this.lblBrandSubtitle.ForeColor = Color.FromArgb(247, 181, 133);
+            this.lblBrandSubtitle.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblBrandSubtitle.AutoSize = false;
+            this.lblBrandSubtitle.TabStop = false;
+
+            // lblStaffOnly
+            this.lblStaffOnly.Name = "lblStaffOnly";
+            this.lblStaffOnly.Location = new Point(30, 381);
+            this.lblStaffOnly.Size = new Size(250, 27);
+            this.lblStaffOnly.TabIndex = 3;
+            this.lblStaffOnly.Text = "Personel kullanımına özeldir.";
+            this.lblStaffOnly.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.lblStaffOnly.ForeColor = Color.FromArgb(205, 205, 199);
+            this.lblStaffOnly.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblStaffOnly.AutoSize = false;
+            this.lblStaffOnly.TabStop = false;
+
+            // pnlLogin
+            this.pnlLogin.Name = "pnlLogin";
+            this.pnlLogin.Location = new Point(310, 0);
+            this.pnlLogin.Size = new Size(490, 440);
+            this.pnlLogin.TabIndex = 1;
+            this.pnlLogin.BackColor = Color.White;
+            this.pnlLogin.TabStop = false;
+
+            // lblHeading
+            this.lblHeading.Name = "lblHeading";
+            this.lblHeading.Location = new Point(38, 25);
+            this.lblHeading.Size = new Size(414, 43);
+            this.lblHeading.TabIndex = 0;
+            this.lblHeading.Text = "Personel Girişi";
+            this.lblHeading.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
+            this.lblHeading.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblHeading.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblHeading.AutoSize = false;
+            this.lblHeading.TabStop = false;
+
+            // lblUsername
+            this.lblUsername.Name = "lblUsername";
+            this.lblUsername.Location = new Point(38, 85);
+            this.lblUsername.Size = new Size(414, 22);
+            this.lblUsername.TabIndex = 1;
+            this.lblUsername.Text = "Kullanıcı adı";
+            this.lblUsername.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblUsername.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblUsername.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblUsername.AutoSize = false;
+            this.lblUsername.TabStop = false;
+
+            // txtUsername
+            this.txtUsername.Name = "txtUsername";
+            this.txtUsername.Location = new Point(38, 110);
+            this.txtUsername.Size = new Size(414, 26);
+            this.txtUsername.TabIndex = 2;
+            this.txtUsername.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtUsername.ForeColor = Color.FromArgb(44, 44, 40);
+            this.txtUsername.BackColor = Color.White;
+            this.txtUsername.Text = "";
+
+            // lblPassword
+            this.lblPassword.Name = "lblPassword";
+            this.lblPassword.Location = new Point(38, 150);
+            this.lblPassword.Size = new Size(414, 22);
+            this.lblPassword.TabIndex = 3;
+            this.lblPassword.Text = "Şifre";
+            this.lblPassword.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblPassword.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblPassword.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblPassword.AutoSize = false;
+            this.lblPassword.TabStop = false;
+
+            // txtPassword
+            this.txtPassword.Name = "txtPassword";
+            this.txtPassword.Location = new Point(38, 175);
+            this.txtPassword.Size = new Size(414, 26);
+            this.txtPassword.TabIndex = 4;
+            this.txtPassword.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.txtPassword.ForeColor = Color.FromArgb(44, 44, 40);
+            this.txtPassword.BackColor = Color.White;
+            this.txtPassword.Text = "";
+            this.txtPassword.UseSystemPasswordChar = true;
+
+            // chkShowPassword
+            this.chkShowPassword.Name = "chkShowPassword";
+            this.chkShowPassword.Location = new Point(38, 207);
+            this.chkShowPassword.Size = new Size(414, 24);
+            this.chkShowPassword.TabIndex = 5;
+            this.chkShowPassword.Text = "Şifreyi göster";
+            this.chkShowPassword.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.chkShowPassword.ForeColor = Color.FromArgb(44, 44, 40);
+            this.chkShowPassword.Checked = false;
+            this.chkShowPassword.UseVisualStyleBackColor = true;
+
+            // lblRole
+            this.lblRole.Name = "lblRole";
+            this.lblRole.Location = new Point(38, 244);
+            this.lblRole.Size = new Size(414, 22);
+            this.lblRole.TabIndex = 6;
+            this.lblRole.Text = "Personel rolü";
+            this.lblRole.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.lblRole.ForeColor = Color.FromArgb(44, 44, 40);
+            this.lblRole.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblRole.AutoSize = false;
+            this.lblRole.TabStop = false;
+
+            // cmbRole
+            this.cmbRole.Name = "cmbRole";
+            this.cmbRole.Location = new Point(38, 269);
+            this.cmbRole.Size = new Size(414, 26);
+            this.cmbRole.TabIndex = 7;
+            this.cmbRole.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
+            this.cmbRole.ForeColor = Color.FromArgb(44, 44, 40);
+            this.cmbRole.BackColor = Color.White;
+            this.cmbRole.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbRole.Items.AddRange(new object[] { "Kasiyer", "Müdür" });
+            this.cmbRole.SelectedIndex = 0;
+
+            // lblLoginStatus
+            this.lblLoginStatus.Name = "lblLoginStatus";
+            this.lblLoginStatus.Location = new Point(38, 305);
+            this.lblLoginStatus.Size = new Size(414, 30);
+            this.lblLoginStatus.TabIndex = 8;
+            this.lblLoginStatus.Text = "";
+            this.lblLoginStatus.Font = new Font("Segoe UI", 9F, FontStyle.Regular);
+            this.lblLoginStatus.ForeColor = Color.FromArgb(176, 62, 24);
+            this.lblLoginStatus.TextAlign = ContentAlignment.MiddleLeft;
+            this.lblLoginStatus.AutoSize = false;
+            this.lblLoginStatus.TabStop = false;
+
+            // btnLogin
+            this.btnLogin.Name = "btnLogin";
+            this.btnLogin.Location = new Point(38, 344);
+            this.btnLogin.Size = new Size(414, 42);
+            this.btnLogin.TabIndex = 9;
+            this.btnLogin.Text = "Giriş Yap";
+            this.btnLogin.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnLogin.BackColor = Color.FromArgb(176, 62, 24);
+            this.btnLogin.ForeColor = Color.White;
+            this.btnLogin.FlatStyle = FlatStyle.Flat;
+            this.btnLogin.UseVisualStyleBackColor = false;
+            this.btnLogin.Cursor = Cursors.Hand;
+            this.btnLogin.FlatAppearance.BorderSize = 0;
+
+            // btnExit
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Location = new Point(38, 394);
+            this.btnExit.Size = new Size(414, 32);
+            this.btnExit.TabIndex = 10;
+            this.btnExit.Text = "Çıkış";
+            this.btnExit.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.btnExit.BackColor = Color.FromArgb(35, 39, 35);
+            this.btnExit.ForeColor = Color.White;
+            this.btnExit.FlatStyle = FlatStyle.Flat;
+            this.btnExit.UseVisualStyleBackColor = false;
+            this.btnExit.Cursor = Cursors.Hand;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+
+            this.Controls.Add(this.pnlBrand);
+            this.pnlBrand.Controls.Add(this.pnlAccent);
+            this.pnlBrand.Controls.Add(this.lblBrand);
+            this.pnlBrand.Controls.Add(this.lblBrandSubtitle);
+            this.pnlBrand.Controls.Add(this.lblStaffOnly);
+            this.Controls.Add(this.pnlLogin);
+            this.pnlLogin.Controls.Add(this.lblHeading);
+            this.pnlLogin.Controls.Add(this.lblUsername);
+            this.pnlLogin.Controls.Add(this.txtUsername);
+            this.pnlLogin.Controls.Add(this.lblPassword);
+            this.pnlLogin.Controls.Add(this.txtPassword);
+            this.pnlLogin.Controls.Add(this.chkShowPassword);
+            this.pnlLogin.Controls.Add(this.lblRole);
+            this.pnlLogin.Controls.Add(this.cmbRole);
+            this.pnlLogin.Controls.Add(this.lblLoginStatus);
+            this.pnlLogin.Controls.Add(this.btnLogin);
+            this.pnlLogin.Controls.Add(this.btnExit);
+
+            // FrmFastFoodLogin
+            this.AutoScaleDimensions = new SizeF(96F, 96F);
+            this.AutoScaleMode = AutoScaleMode.Dpi;
+            this.AutoScroll = true;
+            this.BackColor = Color.FromArgb(246, 244, 240);
+            this.ClientSize = new Size(800, 440);
+            this.Font = new Font("Segoe UI", 9F);
+            this.Name = "FrmFastFoodLogin";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "Bun & Bite | Personel Girişi";
+            this.FormBorderStyle = FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.AcceptButton = this.btnLogin;
+            this.pnlLogin.ResumeLayout(false);
+            this.pnlLogin.PerformLayout();
+            this.pnlAccent.ResumeLayout(false);
+            this.pnlAccent.PerformLayout();
+            this.pnlBrand.ResumeLayout(false);
+            this.pnlBrand.PerformLayout();
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Panel pnlBrand;
+        private Panel pnlAccent;
+        private Label lblBrand;
+        private Label lblBrandSubtitle;
+        private Label lblStaffOnly;
+        private Panel pnlLogin;
+        private Label lblHeading;
+        private Label lblUsername;
+        private TextBox txtUsername;
+        private Label lblPassword;
+        private TextBox txtPassword;
+        private CheckBox chkShowPassword;
+        private Label lblRole;
+        private ComboBox cmbRole;
+        private Label lblLoginStatus;
+        private Button btnLogin;
+        private Button btnExit;
+    }
+}
